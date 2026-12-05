@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:26:55.271007+00:00",
+  "generated_at": "2026-12-05T15:17:40.130672+00:00",
   "queries": [
     "directeur général",
     "directeur de business unit",
@@ -1531,122 +1531,6 @@
       "employeurHandiEngage": false
     },
     {
-      "id": "216GKRK",
-      "intitule": "DIRECTEUR GÉNÉRAL OPÉRATIONNEL ADJOINT (H/F)",
-      "description": "Dans le cadre du développement de la société POK, vous serez en charge d'assister le directeur général opérationnel dans les divers aspects de son activité.  \n\nPoste à pourvoir dès que possible\n\nVos Missions :\nAssistance au directeur général opérationnel dans ses missions au quotidien\nSuivi de projets au moyen ou long terme (renouvellement du parc machine, gestion des stocks, création de nouveaux ateliers ou de postes etc)\nRéorganisation de la supply chain afin de réduire coûts et des délais\nAugmentation de la productivité\nRéorganisation du travail\nMise en place d'objectifs par équipe\n\nVotre Profil :\nBonne communication\nLecture de plans\nBonnes connaissances en logistique\nIntérêt des techniques de montage et bonnes connaissances en mécanique\nCapacités managériales, savoir s'imposer\nOrganisé et précis\nPlanificateur\n\nVos avantages :\nPrimes (sur objectif si applicable, à la signature si applicable, présence, cooptation)\nWelcome pack\nAccord de participation aux bénéfices\nComité d'entreprise - achats à prix réduit\nParticipation à la complémentaire santé\nParticipation au transport domicile/travail à partir de 10km jusqu'à 55km pour un trajet par jour\nPrise en charge du transport en commun domicile/travail à 100% jusqu'à 55km pour un trajet par jour\nChargement gratuit à des bornes pour vélo électrique, moto électrique et voiture électrique\nConvention de la métallurgie (prime d'ancienneté, jours d'ancienneté)\nUne prévoyance dont 43% de la cotisation est prise en charge par l'employeur\nEpargne salariale\nAide à la mobilité (action logement)\nProcessus d'intégration\nFormation interne et externe, continue\nAccompagnement vers la polyvalence\nInteraction avec de nombreux services\nPromotion interne\nPossibilité d'évolution (direction)\nUne voiture est à disposition pour les déplacements entre bâtiments et visites fournisseurs\n\nAutres informations :\nDépartement : Production et logistique\nType de contrat : Contrat à durée indéterminée (CDI), Temps plein\nDurée du contrat : indéterminée\nDate de début : dès que possible\nDéplacement : à Nogent-sur-Seine et ponctuellement clients, fournisseurs et partenaires\nTélétravail : non\nPoste ouvert aux personnes en situation de handicap",
-      "dateCreation": "2026-11-10T08:32:32.943Z",
-      "dateActualisation": "2026-11-10T08:32:33.373Z",
-      "lieuTravail": {
-        "libelle": "10 - NOGENT SUR SEINE",
-        "latitude": 48.492518,
-        "longitude": 3.498124,
-        "codePostal": "10400",
-        "commune": "10268"
-      },
-      "romeCode": "M1301",
-      "romeLibelle": "Dirigeant / Dirigeante d'entreprise privée",
-      "appellationlibelle": "Directeur(trice) général(e) adjoint(e) grande entreprise",
-      "entreprise": {
-        "nom": "POK",
-        "description": "POK® est l'un des leaders européens dans la fabrication de matériels de lutte contre l'incendie. Rejoignez-nous pour accompagner notre croissance, relever de grands défis et découvrir une structure internationale. Nous sommes engagés et nous soutenons l'égalité. Nous respectons les différences et nous sommes en faveur de la diversité. Toutes les mesures d'hygiène et de sécurité préconisées par le gouvernement sont mises en place et évaluées régulièrement.",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "2 An(s)",
-      "langues": [
-        {
-          "libelle": "Anglais",
-          "exigence": "E"
-        }
-      ],
-      "permis": [
-        {
-          "libelle": "B - Véhicule léger",
-          "exigence": "E"
-        }
-      ],
-      "competences": [
-        {
-          "code": "300067",
-          "libelle": "Analyser, exploiter, structurer des données",
-          "exigence": "S"
-        },
-        {
-          "code": "300009",
-          "libelle": "Concevoir et piloter une politique de gestion des ressources humaines",
-          "exigence": "S"
-        },
-        {
-          "libelle": "Maîtrise d'Excel",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Compétences mécaniques",
-          "exigence": "E"
-        }
-      ],
-      "salaire": {
-        "commentaire": "à négocier selon le profil",
-        "complement1": "Primes",
-        "complement2": "Intéressement / participation",
-        "listeComplements": [
-          {
-            "code": "1",
-            "libelle": "Primes"
-          },
-          {
-            "code": "10",
-            "libelle": "Intéressement / participation"
-          },
-          {
-            "code": "5",
-            "libelle": "Hébergement"
-          },
-          {
-            "code": "14",
-            "libelle": "Indemnité transports"
-          },
-          {
-            "code": "9",
-            "libelle": "CSE"
-          }
-        ]
-      },
-      "dureeTravailLibelle": "39H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "nom": "POK - Mme Alexandra GRANDPIERRE",
-        "coordonnees1": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/216GKRK",
-        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/216GKRK"
-      },
-      "agence": {},
-      "nombrePostes": 1,
-      "deplacementCode": "2",
-      "deplacementLibelle": "Ponctuels",
-      "qualificationCode": "6",
-      "qualificationLibelle": "Employé qualifié",
-      "codeNAF": "28.14Z",
-      "secteurActivite": "28",
-      "secteurActiviteLibelle": "Fabrication d'autres articles de robinetterie",
-      "trancheEffectifEtab": "100 à 199 salariés",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216GKRK"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "39H/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
       "id": "215YMTH",
       "intitule": "Directeur Général des Services - H/F (H/F)",
       "description": "La Communauté de Communes Océan-Marais de Monts\n(Sur le littoral vendéen, 5 communes, 20 000 habitants)\n\nUne gouvernance à taille humaine, au service d'un territoire littoral attractif\nRecrute un(e) Directeur Général des Services - H/F\n\nPar voie statutaire ou contractuelle\nCatégorie A - emploi fonctionnel de Directeur Général des Services\n\nPourquoi rejoindre notre intercommunalité ?\n- Vous rejoignez une intercommunalité de projet, composée de 5 communes et de 20 000 habitants, engagée au service de ses communes membres, de ses habitants, de ses acteurs économiques et de ses visiteurs.\n- Vous évoluerez au sein d'un collectif de travail où la proximité, la coopération et la confiance contribuent à un environnement collaboratif, favorisant l'engagement, l'autonomie et le développement des compétences.\n\nSous l'autorité directe du Président de la Communauté de Communes, en lien étroit avec les Vice-Présidents, le Bureau communautaire, le Conseil communautaire et les maires des communes membres, vous contribuez à la définition et à la mise en œuvre des orientations stratégiques \nCollaborateur direct de l'exécutif communautaire, vous conseillez les élus, éclairez la décision, préparez les arbitrages et veillez à leur traduction opérationnelle dans l'administration. Vous accompagnez la conduite du projet de territoire et veillez à la cohérence entre les orientations politiques, les besoins des communes et l'action de l'administration.\nDans une organisation s'appuyant sur un DGA Performance chargé du pilotage et de la coordination opérationnelle, vous assurez la cohérence et l'articulation de l'action de la direction générale.\nVous êtes également un interlocuteur privilégié des communes membres et des partenaires institutionnels et contribuez à développer une gouvernance de proximité\nMissions \n- Conseil stratégique et appui aux élus : \no Conseiller le Président, les Vice-Présidents et les élus communautaires dans la définition des orientations stratégiques et la conduite du projet de territoire ;\no Recueillir, analyser et mettre en perspective les besoins exprimés par les communes membres et le territoire ;\no Piloter la déclinaison administrative et opérationnelle du projet de territoire et en assurer le suivi auprès de l'exécutif ; \no Apporter une expertise administrative, juridique et financière afin d'éclairer la décision publique \no Préparer les arbitrages de l'exécutif et assurer le suivi des décisions du Conseil et du Bureau communautaire ;\no Assurer une veille stratégique, réglementaire et institutionnelle.\n\n- Responsabilité générale de l'administration\no Assurer la responsabilité générale des services et garantir la cohérence de l'action administrative avec les orientations de l'exécutif ;\no Animer la direction générale et assurer l'articulation avec le DGA Performance en charge du pilotage et de la coordination opérationnelle ;\no Garantir la continuité, la qualité et l'efficience du service public intercommunal ;\no Veiller à la bonne circulation de l'information entre élus, communes, direction générale et services ;\no Accompagner les évolutions de l'administration en cohérence avec les orientations de l'exécutif.\n\n- Pilotage financier, juridique et sécurisation de l'action publique : \no Superviser la préparation et l'exécution budgétaires, le suivi financier et la prospective, en veillant à la préservation des équilibres financiers de la Communauté de Communes ;\no Piloter la recherche d'optimisation des ressources et accompagner l'exécutif dans ses arbitrages financiers ;\no Garantir la sécurité juridique des actes, procédures, contrats, marchés publics et décisions communautaires ;\no Assurer la maîtrise des risques administratifs, financiers et juridiques liés aux projets communautaires, aux compétences exercées et au fonctionnement de l'EPCI ;\no Mettre en place et suivre des outils de pilotage, de contrôle interne et de prospec",
@@ -1816,102 +1700,6 @@
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/215YHSM"
       },
       "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "35H/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "215WDCS",
-      "intitule": "Directeur Générale des services (H/F)",
-      "description": "Poste permanent à temps complet / Catégorie B expérimenté (rédacteur) ou A (attaché) / Fonctionnaire ou contractuel\n\nSion-les-Mines est une commune rurale de 1 700 habitants, à égale distance de Rennes et Nantes et à 18 km de Châteaubriant. Elle compte deux écoles (publique et privée), un cadre de vie agréable et une vraie vie locale. Le maire, présent chaque matin, et ses adjoints sont résolument humains, attachés à leur commune et soucieux d'un fonctionnement efficace au quotidien. Le conseil municipal est dynamique et porte des nombreux projets pour l'avenir.\n\nNous recherchons notre futur(e) Secrétaire Général(e) de Mairie : un(e) véritable binôme du maire, de confiance, structuré(e) et affirmé(e), qui saura conseiller les élus, fédérer les équipes et porter les dossiers avec rigueur.\n\nVos missions :\nSous l'autorité du maire, vous dirigez l'administration communale (16 agents, dont 2 administratifs) et garantissez son bon fonctionnement au quotidien.\n- Conseiller et accompagner le maire et les élus dans leurs projets : recherche de subventions, montage de marchés, sécurisation juridique des décisions.\n- Encadrer et coordonner une équipe pluridisciplinaire (administratif, scolaire et périscolaire, technique).\n- Préparer et suivre le budget et la comptabilité de la commune.\n- Piloter la gestion des ressources humaines : carrières, paie, absences, recrutements.\n- Préparer les conseils municipaux et les bureaux municipaux, assurer le suivi des délibérations et des actes.\n- Mener les chantiers prioritaires des 12 premiers mois : marchés d'assurance (dont la mutuelle) et appels d'offres, remise aux normes électriques des bâtiments communaux (travaux dès janvier 2027), création d'un conseil municipal des enfants, relance du CCAS.\n- Accompagner les projets structurants du mandat : lotissement, cœur de bourg, valorisation d'un site patrimonial de la commune.\n\nVotre profil :\nExpérience et compétences\n- Expérience confirmée en collectivité territoriale, idéalement de taille comparable, sur des fonctions de secrétaire général de mairie, de direction générale ou de direction administrative (catégorie B expérimenté ou A).\n- Maîtrise des fondamentaux budgétaires, comptables, juridiques et RH du secteur public, et des marchés publics\n- Capacité à manager une équipe pluridisciplinaire et à la fédérer\n\nQualités attendues\n- Fiabilité, transparence et franchise : vous dites les choses clairement, y compris aux élus\n- Leadership et répondant : vous savez conseiller, rappeler le cadre réglementaire, dire non lorsque c'est nécessaire et défendre vos dossiers ; vous êtes un(e) bon(ne) communicant(e)\n- Loyauté et sens du binôme : chacun à sa place, avec un discours commun face à l'extérieur\n- Recul et sens de l'écoute : vous aimez travailler avec les autres sans vous laisser submerger par les situations\n- Dynamisme, rigueur et sens de l'organisation ; vous savez demander de l'aide quand il le faut\n\nCe qu'il faut savoir avant de postuler\nLe poste est exigeant et très polyvalent, avec une grande autonomie et des élus qui attendent des dossiers structurés et une relation de confiance fondée sur la transparence. Disponibilité et amplitude horaire adaptées aux responsabilités, avec un bureau municipal tous les 15 jours en soirée (19h30).\nEn contrepartie, vous bénéficiez d'une vraie place auprès du maire, de projets concrets et visibles, d'un budget pour les mener, et d'un cadre de travail moderne et agréable : bureaux lumineux, outils informatiques récents (fibre, logiciels), salle de pause. Une journée d'accompagnement avec la DGS par intérim est prévue à votre arrivée, et un renfort administratif est à l'étude.\n\n- Poste : permanent, temps complet, avec encadrement d'une équipe de 16 agents\n- Statut : fonctionnaire (grades : rédacteur ou attaché) ou contractuel, à titre dérogatoire, \nCDD 1 an renouvelable\n- Congés : 25 jours + jours de fractionnement",
-      "dateCreation": "2026-10-30T10:26:39.319Z",
-      "dateActualisation": "2026-12-02T14:02:34.883Z",
-      "lieuTravail": {
-        "libelle": "44 - Sion-les-Mines",
-        "latitude": 47.734339,
-        "longitude": -1.589313,
-        "codePostal": "44590",
-        "commune": "44197"
-      },
-      "romeCode": "K1422",
-      "romeLibelle": "Directeur général / Directrice générale d'établissement public",
-      "appellationlibelle": "Directeur(trice) générale des services territoriaux",
-      "entreprise": {
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDD",
-      "typeContratLibelle": "CDD - 12 Mois",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "2 An(s) - En collectivité territoriales",
-      "experienceCommentaire": "En collectivité territoriales",
-      "competences": [
-        {
-          "code": "300009",
-          "libelle": "Concevoir et piloter une politique de gestion des ressources humaines",
-          "exigence": "S"
-        },
-        {
-          "code": "300337",
-          "libelle": "Définir la stratégie financière d'une structure",
-          "exigence": "S"
-        },
-        {
-          "libelle": "Capacité à manager une équipe pluridisciplinée",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Maîtrise des fondamentaux budgétaires, comptables",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Maîtrise des fondamentaux juridiques et RH",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Maîtrise fondamentaux des marchés publics",
-          "exigence": "E"
-        }
-      ],
-      "salaire": {
-        "libelle": "Mensuel de 3200.0 Euros à 3700.0 Euros - Grille indiciaire et expérience",
-        "commentaire": "Grille indiciaire et expérience",
-        "complement1": "Complémentaire santé",
-        "listeComplements": [
-          {
-            "code": "7",
-            "libelle": "Complémentaire santé"
-          }
-        ]
-      },
-      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "nom": "Agence France Travail SAUMUR",
-        "coordonnees1": "680 AVENUE FRANCOIS MITTERRAND",
-        "coordonnees2": "49400 Saumur",
-        "coordonnees3": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/215WDCS"
-      },
-      "agence": {
-        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/215WDCS"
-      },
-      "nombrePostes": 1,
-      "accessibleTH": false,
-      "qualificationCode": "9",
-      "qualificationLibelle": "Cadre",
-      "codeNAF": "70.22Z",
-      "secteurActivite": "70",
-      "secteurActiviteLibelle": "Conseil pour les affaires et autres conseils de gestion",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/215WDCS"
-      },
-      "offresManqueCandidats": true,
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en journée"
@@ -3648,6 +3436,69 @@
       "employeurHandiEngage": false
     },
     {
+      "id": "217HCFM",
+      "intitule": "Délégué Général H/F",
+      "description": "RamDam rassemble les professionnel-les de la création musicale jeune\npublic. Fondée en 2017, l'association fêtera ses 10 ans en 2027. Elle est\nsoutenue par le Ministère de la Culture, le Centre national de la musique\net la Sacem. Ses principales missions :\nRelier les professionnel-les de la filière musicale jeune public à\ntravers ses groupes de travail et ses rencontres professionnelles\nDéfendre la création musicale jeune public auprès des pouvoirs\npublics et des organisations professionnelles\nProduire et partager des ressources, à l'image du livre blanc\nGrand comme ça !, paru en 2026\nSensibiliser et former les professionnel-les par des ateliers et des\nformations\nRAISON D'ÊTRE DU POSTE\nVous faites vivre le projet de RamDam, réseau national de la création\nmusicale jeune public. Vous portez la parole du réseau auprès des\npouvoirs publics et des partenaires, animez la vie collective de ses\nmembres et sécurisez les moyens de son action. Le poste réunit une\nresponsabilité politique, une fonction d'animation et la conduite d'une\npetite structure.\nÉQUIPE ET LIAISONS FONCTIONNELLES\nVous êtes rattaché-e à la présidence, par délégation du conseil\nd'administration. Vous travaillez avec un-e chargé-e de production et de\ncommunication.\nEn interne : présidence, Bureau, conseil d'administration, équipe\nsalariée, adhérent-es et groupes de travail.\nEn externe : Ministère de la Culture, Centre national de la musique,\norganismes de gestion collective, réseaux et fédérations partenaires,\nréseaux européens, prestataires.\nDate limite de\ncandidature : 31 décembre 2026 /\nEntretiens à Paris : 22 janvier 2027\nDate limite de candidatures le 31 décembre 2026\nVOS MISSIONS - Votre temps de travail se répartit en cinq grandes missions. 1. Projet, plaidoyer et représentation - 30 %\nTraduire les orientations du conseil d'administration en feuille de route et en\nassurer la mise en œuvre\nPorter le plaidoyer du réseau auprès des pouvoirs publics et des organisations\nprofessionnelles\nPiloter les travaux de référence du réseau : publications, propositions, études,\nobservation\nEntretenir le dialogue avec les partenaires institutionnels\nReprésenter RamDam dans les événements, instances et réseaux\nprofessionnels\n2. Animation du réseau - 25 %\nCoordonner les activités du réseau\nConcevoir et organiser les rencontres professionnelles\nAppuyer et coordonner les groupes de travail, puis capitaliser leurs travaux\nAnimer les échanges et la communication interne entre les membres\n3. Gestion administrative, financière et humaine - 20 %\nAssurer le secrétariat de la gouvernance et des instances statutaires :\npréparation, procès-verbaux, délibérations\nEncadrer l'équipe salariée\nPréparer les budgets, suivre leur exécution et piloter la trésorerie\nSuivre la comptabilité et la facturation avec le comptable\nAssurer le suivi administratif, social et contractuel\n4. Développement et financements - 15 %\nRechercher des financements publics et privés\nDévelopper et suivre les partenariats\nConcevoir de nouvelles activités\n5. Valorisation et communication - 10 %\nÉlaborer et mettre en œuvre la stratégie de valorisation\nIdentifier de nouveaux formats et contenus de communication\nSuperviser le site internet\nSuivre, harmoniser et diffuser les publications\nPOUR CANDIDATER\nPROFIL\nVous justifiez d'une expérience en coordination de projet et d'une bonne\nconnaissance du secteur culturel. Vous savez animer des collectifs : faciliter les\néchanges, concevoir et organiser des rencontres professionnelles, faire aboutir\ndes groupes de travail et concilier des points de vue différents. Vous maîtrisez la\ngestion associative, du budget à la trésorerie, des dossiers de financement à la\nvie statutaire, ainsi que le cadre social de la CCNEAC. Votre anglais professionnel sera apprécié.\nUne connaissance du secteur de la création jeune public serait un atout ainsi qu'u\nexpérience dans un autre champ du spectacle vivant",
+      "dateCreation": "2026-12-04T16:57:54.819Z",
+      "dateActualisation": "2026-12-04T16:57:54.819Z",
+      "lieuTravail": {
+        "libelle": "69 - LYON",
+        "latitude": 45.767688,
+        "longitude": 4.835056,
+        "codePostal": "69001",
+        "commune": "69381"
+      },
+      "romeCode": "L1321",
+      "romeLibelle": "Directeur / Directrice de production de spectacles",
+      "appellationlibelle": "Administrateur(trice) délégué(e) du spectacle",
+      "entreprise": {
+        "nom": "RESEAU D'AIDE AUX MUSIQUES DEDIEES AUX M",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "3 An(s) - Sur poste similaire",
+      "experienceCommentaire": "Sur poste similaire",
+      "langues": [
+        {
+          "libelle": "Anglais",
+          "exigence": "S"
+        }
+      ],
+      "salaire": {
+        "commentaire": "Selon profil/expérience CCNEAC"
+      },
+      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {},
+      "agence": {},
+      "nombrePostes": 1,
+      "accessibleTH": false,
+      "deplacementCode": "2",
+      "deplacementLibelle": "Ponctuels Zone régionale",
+      "qualificationCode": "9",
+      "qualificationLibelle": "Cadre",
+      "codeNAF": "90.02Z",
+      "secteurActivite": "90",
+      "secteurActiviteLibelle": "Activités de soutien au spectacle vivant",
+      "trancheEffectifEtab": "1 ou 2 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217HCFM"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "35H/semaine\nTravail en journée"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
       "id": "216WHYJ",
       "intitule": "Directeur / Directrice d'établissement et services - DITEP (H/F)",
       "description": "1.Contexte et finalité\nAssociation du Groupe SOS, MLEZI MAORE est un acteur majeur de l'action sociale et médico-sociale à Mayotte, avec 13 directions et 40 dispositifs répartis sur tout le territoire. Au sein du secteur Handicap Autonomie, le DITEP Mar'Ylang est un lieu d'éducation et de soins, au double sens de « prendre soin » et de « soigner ». Il accueille en mixité 32 jeunes de tout le département présentant des troubles du comportement, orientés par la CDAPH de la MDPH.\n\nLe DITEP entre dans une phase de reconfiguration : son organisation, ses implantations immobilières et son projet d'établissement doivent faire l'objet d'une nouvelle configuration, et une éventuelle extension du dispositif est à l'étude. Vous serez la personne chargée de conduire cette transformation.\nVous assurez la direction globale du dispositif - stratégique, administrative et opérationnelle - et garantissez la qualité de l'accompagnement dans le respect de la réglementation et du projet d'établissement, dans le cadre du document unique de délégation qui vous est confié.\n\nMissions principales\n\n- Reconfiguration du dispositif : conduire la nouvelle configuration de l'organisation, des locaux et du projet d'établissement ; étudier et préparer, le cas échéant, l'extension du dispositif, en lien avec la direction générale et les fonctions support.\n\n- Projet et stratégie : élaborer et mettre en œuvre le projet d'établissement, en cohérence avec la politique de l'association et les politiques médico-sociales du territoire ; inscrire le dispositif dans la transformation de l'offre (programmation ARS, réforme SERAFIN-PH) ; répondre aux appels à projets et appels à manifestation d'intérêt de l'ARS et du Conseil départemental.\n\n- Qualité de l'accompagnement et droits des usagers : organiser les conditions d'accompagnement des jeunes et de leurs familles, veiller au respect de leurs droits, organiser et animer le conseil de la vie sociale et les groupes d'expression.\n\n- Qualité et évaluation : animer la démarche d'amélioration continue de la qualité et des pratiques professionnelles, conduire l'évaluation de l'établissement, établir le bilan d'activité et le rapport annuel de fonctionnement.\n\n- Ressources humaines : manager les équipes pluridisciplinaires avec les chefs de service, contribuer aux recrutements et au plan de développement des compétences, veiller au respect de la réglementation par les salariés, participer au CSE en tant que de besoin.\n\n- Gestion budgétaire et financière : élaborer le budget prévisionnel, suivre son exécution et l'utilisation des ressources, contribuer aux comptes administratifs, définir les investissements prioritaires, engager les dépenses dans la limite des délégations.\n\n- Sécurité et fonctionnement : veiller à la sécurité des personnes et des biens, faire respecter les règles d'hygiène et de sécurité, assurer le bon fonctionnement des sites et les relations avec les propriétaires.\n\n- Partenariats et territoire : développer le travail en réseau et les partenariats (MDPH, Éducation nationale, secteur sanitaire, ASE), coordonner la communication avec les acteurs internes et externes, promouvoir l'établissement et participer à l'élaboration des politiques territoriales.\n\nInterlocuteurs : direction générale et directions du siège, chefs de service et équipes du DITEP, représentants du personnel ; ARS et Conseil départemental de Mayotte, MDPH, Éducation nationale, partenaires",
@@ -3854,109 +3705,6 @@
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "215RJXY",
-      "intitule": "Directeur / Directrice des services déconcentrés de l'Administrat (H/F)",
-      "description": "La Protection Judiciaire de la Jeunesse est chargée de mettre en œuvre les dispositions relatives à la protection de l'enfance (enfance délinquante et enfance en danger) et d'assurer l'exécution et le suivi des mesures éducatives et des peines judiciaires qui concernent les mineurs et jeunes majeurs. Au sein d'un service territorial éducatif de milieu ouvert, les professionnels garantissent la continuité du parcours éducatif des jeunes confiés à la PJJ.\nEn qualité de directeur(rice) de service (DS), vous assurerez la direction pédagogique et administrative d'un service du secteur public composé de 2 unités de milieu ouvert. Vous intégrerez le collège de cadres de la direction territoriale Somme-Aisne, placé sous l'autorité du directeur territorial. \nVos missions seront les suivantes :\n-          Piloter et organiser l'activité de votre service et en définir les orientations. A ce titre, vous élaborerez, mettrez en œuvre et actualiserez le projet de service dans une démarche participative ;\n-          Sécuriser le fonctionnement du service par le contrôle interne et la maitrise des risques ;\n-          Garantir la qualité des interventions éducatives auprès des mineurs et de leurs familles en lien avec l'autorité judiciaire et les acteurs concourant aux politiques de la Protection Judiciaire de la Jeunesse ;\n-          Encadrer et animer l'équipe de direction composée de responsables d'unité éducative pour garantir l'organisation du travail, la continuité du service et l'animation des équipes pluridisciplinaires ;\n-          Manager les ressources humaines du service/établissement : détecter et valoriser les potentiels et les compétences, conduire les entretiens de recrutement des titulaires et des contractuels et proposer leur recrutement, analyser et communiquer les besoins de recrutement et de formation du service, garantir le cadre d'emploi des agents ;\n-          Assurer l'articulation et l'inscription des activités du service dans les politiques publiques et partenariales et représenter la PJJ sur délégation du/de la directeur(rice) territorial(e) dans les instances dédiées ;\n-          Rendre compte de l'activité du service et garantir le renseignement des outils de suivi ;\n-          Evaluer les besoins RH et financiers et assurer l'exécution de l'enveloppe budgétaire ;\n-          Assurer la responsabilité de chef d'établissement en matière de santé, de sécurité et de conditions de travail.\n\nVos interlocuteurs métiers\n\nLes magistrats, l'administration pénitentiaire, les élus locaux, les inspecteurs enfance du conseil départemental, les directeurs des missions locales, les directeurs d'établissements scolaires, les responsables du secteur du soin, les responsables du secteur associatif.\n\nConnaissances :\n\nOrientations stratégiques de la protection judiciaire de la jeunesse\nManagement\nDroit civil et droit pénal\nDroit public et de la fonction publique\nSciences sociales et humaines\nGestion budgétaire et comptable\nRéglementation en matière d'hygiène, de sécurité\net des conditions de travail\nMéthodologie et techniques de gestion de projet\nTechniques de conduite de réunion\n\nSavoir-faire :\n\nCoordonner, travailler en réseau\nAnalyser et décider\nPrendre en compte un contexte\nCommuniquer et écouter\nTravailler en équipe\nConduire le changement\nReprésenter\nGérer une situation de crise\nGérer un budget et prioriser\nRendre Compte\n\nSavoir-être:\n\nSens des responsabilités\nSens du service public\nRéactivité\nAisance relationnelle\n\nExpériences professionnelles antérieures souhaitées : Poste d'encadrement dans le domaine social",
-      "dateCreation": "2026-10-26T16:03:01.376Z",
-      "dateActualisation": "2026-11-27T10:43:22.176Z",
-      "lieuTravail": {
-        "libelle": "80 - AMIENS",
-        "latitude": 49.881668,
-        "longitude": 2.328603,
-        "codePostal": "80000",
-        "commune": "80021"
-      },
-      "romeCode": "K1422",
-      "romeLibelle": "Directeur général / Directrice générale d'établissement public",
-      "appellationlibelle": "Directeur(trice) services déconcentrés de l'Administration",
-      "entreprise": {
-        "nom": "DIRECTION TERRITORIALE PROTECTION JUDICI",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDD",
-      "typeContratLibelle": "CDD - 8 Mois",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "8 Mois",
-      "permis": [
-        {
-          "libelle": "B - Véhicule léger",
-          "exigence": "S"
-        }
-      ],
-      "competences": [
-        {
-          "code": "300009",
-          "libelle": "Concevoir et piloter une politique de gestion des ressources humaines",
-          "exigence": "S"
-        },
-        {
-          "code": "300337",
-          "libelle": "Définir la stratégie financière d'une structure",
-          "exigence": "S"
-        }
-      ],
-      "salaire": {
-        "libelle": "Mensuel de 2700.0 Euros à 3000.0 Euros",
-        "complement1": "Ordinateur portable",
-        "complement2": "Téléphone mobile",
-        "listeComplements": [
-          {
-            "code": "4",
-            "libelle": "Ordinateur portable"
-          },
-          {
-            "code": "3",
-            "libelle": "Téléphone mobile"
-          }
-        ]
-      },
-      "dureeTravailLibelle": "40H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "nom": "DIRECTION TERRITORIALE PROTECTION JUDICI - M. Pascal CARBILLET",
-        "coordonnees1": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/215RJXY",
-        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/215RJXY"
-      },
-      "agence": {},
-      "nombrePostes": 1,
-      "deplacementCode": "2",
-      "deplacementLibelle": "Ponctuels Zone départementale",
-      "qualificationCode": "9",
-      "qualificationLibelle": "Cadre",
-      "codeNAF": "84.23Z",
-      "secteurActivite": "84",
-      "secteurActiviteLibelle": "Justice",
-      "qualitesProfessionnelles": [
-        {
-          "libelle": "Inspirer, donner du sens",
-          "description": "Capacité à transmettre un message afin de susciter la réflexion et guider l'action."
-        },
-        {
-          "libelle": "Organiser son travail selon les priorités et les objectifs",
-          "description": "Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser."
-        },
-        {
-          "libelle": "Etre force de proposition",
-          "description": "Capacité à initier, imaginer des propositions nouvelles pour résoudre les problèmes identifiés ou améliorer une situation. Être proactif."
-        }
-      ],
-      "trancheEffectifEtab": "20 à 49 salariés",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/215RJXY"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "40H/semaine\nTravail en journée"
         ]
       },
       "entrepriseAdaptee": false,
@@ -5451,6 +5199,218 @@
       "employeurHandiEngage": false
     },
     {
+      "id": "217DRMT",
+      "intitule": "Infirmier général / Infirmière générale (H/F)",
+      "description": "Les interventions de la Maison d'enfants s'appuient sur des valeurs humanistes fortes. L'épanouissement de l'enfant en \"soulageant sa souffrance et en soignant ses blessures\", tout en respectant son histoire de vie, et en le soutenant quant à son devenir, est la finalité visée par l'association Notre Dame de Bethléem. Les parents, quelles que soient leurs difficultés, sont associés à l'accompagnement de leur enfant, selon les orientations définies par le magistrat.\n\nA Nantes, la Maison d'Enfants à Caractère Social (MECS) de Bethléem accueille jusqu'à 66 jeunes garçons et filles 4 à 16 ans.\n\n-Si vous souhaitez mettre à profit vos compétences et savoirs au profit d'une association historiquement implantée à Nantes;\n-Si vous désirez rejoindre une équipe pluridisciplinaire, dynamique, motivée et engagée;\n\nNous recherchons un-e infirmier-e (H/F) en CDI, à temps partiel 70%.\n\nQuelles sont vos missions ?\nEn binôme avec une collègue infirmière et avec l'aide d'un auxiliaire d'infirmerie, vous assurez un accompagnement individuel sur le champ de la santé,\nVous réalisez l'entretien d'accueil et d'orientation en informant et responsabilisant les jeunes dans leur parcours de santé,\nVous pratiquez des soins infirmiers et gérez les urgences de soins,\nVous participez à l'accompagnement de l'enfant dans l'accès aux droits contribuant à sa santé\nVous rédigez, dans le respect du secret médical, une information préoccupante transmise à la Cellule de Recueil des Informations Préoccupantes (CRIP) si l'état de santé physique et psychique du jeune se dégrade et génère un risque de danger,\nVous transmettez un rapport d'informations au juge ou une information préoccupante au président du Conseil départemental, relatant de la situation de refus de soins dès lors que ce dernier met en péril le développement de l'enfant,\nVous favorisez la mobilisation de l'enfant dans la prise en charge de sa santé,\nVous repérez les risques émergeants au cours de l'accompagnement et recherchez les raisons de leur apparition avec l'enfant,\nVous proposez des temps réguliers d'évaluation sur sa santé et son bien-être,\nVous rédigez le volet « Santé, bien être et prévention » à partir des informations recueillies auprès de l'enfant et après qu'il/elle ait donné son accord\nVous renseignez une partie relative à la qualité (quotidienne, sociale et citoyenne) et une autre relative aux éléments de l'accompagnement à la santé,\nVous participez à l'autonomisation globale de l'enfant en lui permettant d'acquérir les compétences et connaissances nécessaires à l'adoption de comportements favorables à sa santé tout au long de sa vie\nVous organisez et animez des ateliers collectifs de prévention et d'éducation à la santé sur l'hygiène de vie (sommeil, hygiène corporelle ), la nutrition et les activités physiques, les conduites à risque et les addictions, les accidents de la vie courante, la vie affective et sexuelle\nVous construisez des projets avec des partenaires extérieurs dont la compétence et les savoir-faire peuvent favoriser l'intérêt des jeunes à leur santé,\nVous sollicitez des professionnels du secteur sanitaire ou médico-social habitués à intervenir auprès de jeunes pour co-animer des temps d'informations (médecin, psychologue, puéricultrice, dermatologue, nutritionniste, cuisinier, psychomotricien, jardinier, esthéticien ).\n\nConditions:\n-Contrat à durée indéterminée\n-24:30 heures / hebdomadaires du lundi au vendredi (horaires à définir)\n-Grille de rémunération selon la Convention collective 66 (CCN 6 ) avec reprise de l'ancienneté selon les critères de la CCN.\n\nExpérience appréciée dans le champ de la protection de l'enfance\nDiplôme d'état d'infirmier (DEI) obligatoire\nPermis B obligatoire",
+      "dateCreation": "2026-12-02T15:51:40.597Z",
+      "dateActualisation": "2026-12-02T16:21:49.463Z",
+      "lieuTravail": {
+        "libelle": "44 - NANTES",
+        "latitude": 47.256794,
+        "longitude": -1.575958,
+        "codePostal": "44000",
+        "commune": "44109"
+      },
+      "romeCode": "J1502",
+      "romeLibelle": "Cadre de santé d'unité de soins ou de service paramédical",
+      "appellationlibelle": "Infirmier général / Infirmière générale",
+      "entreprise": {
+        "nom": "MAISON D ENFANTS ND DE BETHLEEM",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "D",
+      "experienceLibelle": "Débutant accepté",
+      "formations": [
+        {
+          "niveauLibelle": "Bac+3, Bac+4 ou équivalents",
+          "commentaire": "DE IDE",
+          "exigence": "E"
+        }
+      ],
+      "permis": [
+        {
+          "libelle": "B - Véhicule léger",
+          "exigence": "E"
+        }
+      ],
+      "competences": [
+        {
+          "code": "121814",
+          "libelle": "Protocoles de soins",
+          "exigence": "S"
+        },
+        {
+          "code": "121815",
+          "libelle": "Apporter un appui technique au personnel",
+          "exigence": "S"
+        },
+        {
+          "code": "300449",
+          "libelle": "Expliquer et faire respecter les règles et procédures",
+          "exigence": "S"
+        },
+        {
+          "code": "300243",
+          "libelle": "Contrôler les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE)",
+          "exigence": "S"
+        },
+        {
+          "code": "300058",
+          "libelle": "Concevoir des protocoles de soins",
+          "exigence": "S"
+        }
+      ],
+      "salaire": {
+        "commentaire": "Selon CCN 66",
+        "complement1": "CSE",
+        "listeComplements": [
+          {
+            "code": "9",
+            "libelle": "CSE"
+          }
+        ]
+      },
+      "dureeTravailLibelle": "Temps partiel - 24H30/semaine\nTravail en journée...",
+      "dureeTravailLibelleConverti": "Temps partiel",
+      "alternance": false,
+      "contact": {
+        "nom": "MAISON D ENFANTS ND DE BETHLEEM - Mme Catherine GRANGER",
+        "coordonnees1": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217DRMT",
+        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217DRMT"
+      },
+      "agence": {},
+      "nombrePostes": 1,
+      "deplacementCode": "2",
+      "deplacementLibelle": "Ponctuels Zone départementale",
+      "qualificationCode": "6",
+      "qualificationLibelle": "Employé qualifié",
+      "codeNAF": "87.90A",
+      "secteurActivite": "87",
+      "secteurActiviteLibelle": "Hébergement social pour enfants en difficultés",
+      "qualitesProfessionnelles": [
+        {
+          "libelle": "Etre à l'écoute, faire preuve d'empathie",
+          "description": "Capacité à écouter activement, réceptionner des informations et messages, faire preuve d'ouverture d'esprit et de diplomatie."
+        },
+        {
+          "libelle": "Faire preuve de rigueur et de précision",
+          "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
+        },
+        {
+          "libelle": "Faire preuve de réactivité",
+          "description": "Capacité à réagir rapidement face à des évènements et à des imprévus, en hiérarchisant les actions, en fonction de leur degré d'urgence / d'importance."
+        }
+      ],
+      "trancheEffectifEtab": "50 à 99 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217DRMT"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "Temps partiel - 24H30/semaine\nTravail en journée",
+          " Travail en horaires fixes"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
+      "id": "217BHMB",
+      "intitule": "Infirmier(e) en Médecine Générale (H/F)",
+      "description": "Rejoindre la Clinique Santé Atlantique, l'un des plus grands établissements de santé privés de France, c'est intégrer une structure reconnue pour son expertise, son dynamisme et son engagement au service des patients.\nAujourd'hui, notre service de médecine polyvalente, ouvert récemment, poursuit son développement et renforce ses équipes. Ce projet, construit collectivement depuis son ouverture, s'appuie sur des valeurs fortes : bienveillance, collaboration, excellence des soins et innovation organisationnelle.\nNous recherchons un(e) infirmier(e), en CDI, temps plein\nà pourvoir immédiatement\nAu sein du service de médecine polyvalente, vous assurez :\n\nL'évaluation, la surveillance et la prise en charge globale des patients.\nLa réalisation des soins infirmiers dans le respect des bonnes pratiques et des protocoles en vigueur.\nLa coordination avec l'équipe médicale et les différents intervenants du parcours patient.\nLa participation à l'éducation thérapeutique et à l'accompagnement des patients et de leurs proches.\nLa traçabilité des soins et le suivi du dossier patient informatisé.\nLa contribution à l'amélioration continue de la qualité et de la sécurité des soins.\n\nTravail en 12h, de jour\nProfil recherché :\n\nDiplôme d'Infirmier(e) Diplômé(e) d'État obligatoire.\nUne première expérience en médecine ou en service hospitalier est requis.\nEsprit d'équipe, autonomie, sens de l'initiative : vous êtes motivé(e) à faire bouger les lignes du soin\n\nCe que l'on vous offre :\n- Rémunération selon la convention collective de la FHP (Fédération de l'Hospitalisation Privée)\n- Prime SEGUR + prime 13e mois + prime exceptionnelle de 1 000€\n- Possibilité d'évoluer\n- Reprise d'ancienneté à 100%\n- Mutuelle favorable\n- Participation aux frais des transports en commun\nè Desservit par le busway C6 (porte F) et le busway C3 (porte A)\n- Possibilité d'accès au parking personnel\n- Self cuisiné sur place par notre chef avec prise en charge employeur\n- CSE intéressant avec des promotions sur les réservations de vacances, le cinéma etc...\nNos références :\nUn jour à Santé Atlantique : https://www.youtube.com/watch?v=ebzLs4hvTp4\nPlus d'infos sur notre site : https://www.elsan.care/fr&gt;\nNous menons une politique Diversité engagée. Afin de garantir l'équité de traitement et le respect de tous, tous nos postes sont ouverts aux personnes en situation de handicap\nSi vous êtes prêt-e à vivre une aventure professionnelle exceptionnelle, postulez maintenant !",
+      "dateCreation": "2026-11-30T17:31:30.224Z",
+      "dateActualisation": "2026-12-01T12:37:54.567Z",
+      "lieuTravail": {
+        "libelle": "44 - Saint-Herblain",
+        "latitude": 47.244068,
+        "longitude": -1.605885,
+        "codePostal": "44800",
+        "commune": "44162"
+      },
+      "romeCode": "J1502",
+      "romeLibelle": "Cadre de santé d'unité de soins ou de service paramédical",
+      "appellationlibelle": "Infirmier général / Infirmière générale",
+      "entreprise": {
+        "nom": "SANTE ATLANTIQUE",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "2 An(s)",
+      "formations": [
+        {
+          "codeFormation": "43448",
+          "domaineLibelle": "Infirmier",
+          "niveauLibelle": "Bac+3, Bac+4 ou équivalents",
+          "exigence": "E"
+        }
+      ],
+      "competences": [
+        {
+          "code": "121814",
+          "libelle": "Protocoles de soins",
+          "exigence": "S"
+        },
+        {
+          "code": "121815",
+          "libelle": "Apporter un appui technique au personnel",
+          "exigence": "S"
+        },
+        {
+          "code": "300449",
+          "libelle": "Expliquer et faire respecter les règles et procédures",
+          "exigence": "S"
+        },
+        {
+          "code": "300243",
+          "libelle": "Contrôler les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE)",
+          "exigence": "S"
+        },
+        {
+          "code": "300058",
+          "libelle": "Concevoir des protocoles de soins",
+          "exigence": "S"
+        }
+      ],
+      "salaire": {
+        "libelle": "Mensuel de 2260.0 Euros à 3045.0 Euros"
+      },
+      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {
+        "coordonnees1": "https://talents.groupe-elsan.com/fr/annonce/4714859-infirmiere-en-medecine-generale-44800-saint-herblain?s_o=France+Travail+JTMO&s_b=DigitalRecruiters",
+        "urlPostulation": "https://talents.groupe-elsan.com/fr/annonce/4714859-infirmiere-en-medecine-generale-44800-saint-herblain?s_o=France+Travail+JTMO&s_b=DigitalRecruiters"
+      },
+      "agence": {},
+      "nombrePostes": 1,
+      "qualificationCode": "7",
+      "qualificationLibelle": "Technicien",
+      "codeNAF": "86.10Z",
+      "secteurActivite": "86",
+      "secteurActiviteLibelle": "Activités hospitalières",
+      "trancheEffectifEtab": "500 à 999 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217BHMB"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "35H/semaine\nTravail en journée"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
       "id": "216TNMD",
       "intitule": "DIRECTEUR DE BUSINESS UNIT H/F",
       "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nContexte et Enjeux du Poste\nDans le cadre de la réorganisation de nos activités, nous recherchons notre Directeur de Business Unit Pôle connectique.\n\n\nRattaché au Directeur Général et membre du Comité de Direction, vous définissez et déployez la stratégie commerciale et opérationnelle de votre entité. Vous disposez d'une large autonomie dans le pilotage de votre activité et êtes pleinement responsable de sa performance économique, tant en matière de développement du chiffre d'affaires que de rentabilité.\n\n\nMissions \nDéveloppement commercial\n\n\nDéfinir et piloter la stratégie de développement des comptes stratégiques (grossistes et enseignes de distribution), en France, principalement, et à l'export, en mobilisant les équipes commerciales pour renforcer les partenariats et assurer une croissance durable et rentable.\n\n\nDéfinition de l'offre\n\n\nConstruire et faire évoluer l'offre produits en s'appuyant sur les expertises complémentaires des équipes (sourcing, Supply Chain, R&D, Design, opérations, marketing, commerce).\n\n\nMarketing opérationnel et Digital\n\n\nPiloter la stratégie de promotion de l'offre auprès des réseaux de distribution et sur les canaux digitaux, en coordonnant les actions marketing et en garantissant la qualité des données produits.\n\n\nManagement\n\n\nEncadrer, fédérer et accompagner une équipe pluridisciplinaire de 25 collaborateurs, en favorisant leur engagement, leur montée en compétence et l'atteinte des objectifs collectifs.\n\n\nComité de Direction\n\n\nContribuer activement aux orientations stratégiques de l'entreprise et aux décisions clés qui accompagnent son développement et sa performance.\n\n- Parcours commercial confirmé en gestion de grands comptes et réseaux de distribution B2B / B2C.\n\n\n- Expertise en connectique ou biens techniques fortement appréciée.\n\n\n- Capacité reconnue à mobiliser, fédérer et accompagner des équipes pluridisciplinaires.\n\n\n- Tempérament opérationnel, sens du terrain, culture du résultat et vision stratégique transversale.\n\n\n- Maitrise de l'anglais.\n\n\n- Mobilité pour présences régulières sur le site de Vendée et déplacements auprès des grands comptes (France et ponctuellement Europe).\n\n\nCe que nous proposons\n\n\n- Rémunération (Fixe + Variable) entre 80 et 100 K€\n\n\n- Statut Cadre Dirigeant / Forfait jours\n\n\n- Véhicule de fonction + téléphone + ordinateur portable\n\n\n- Tickets restaurant : 9 € (60 % pris en charge par l'employeur)\n\n\n- Protection sociale : mutuelle prise en charge à 50 % et prévoyance conventionnelle\n\n\n- Prime annuelle sur les résultats du Groupe\n\n\nPourquoi nous rejoindre ?\nRejoindre ERARD, c'est intégrer une PME industrielle française ancrée dans son territoire.\n\n\nVous rejoindrez une organisation structurée offrant un accompagnement à la prise de poste adapté pour maîtriser rapidement nos enjeux opérationnels et prendre pleinement la mesure du périmètre.",
@@ -5886,6 +5846,48 @@
             "nom": "ADSEARCH",
             "url": "https://api-v2-multidiff.xtramile.io/collect/665a17e906cd38b52cc259b4ea055b3b",
             "logo": "https://www.francetravail.fr/logos/img/partenaires/adsearch80.png"
+          }
+        ]
+      },
+      "contexteTravail": {},
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
+      "id": "9529366",
+      "intitule": "Business Unit Manager Associé (H/F)",
+      "description": "Notre client est un cabinet de conseil récemment ambitieux, en très fort croissance (O à 250 ETP en 3ans) proposant une offre polyvalente  avec une approche multidisciplinaire :\nCapacité à mobiliser des expertises IT, santé, ingénierie et finance selon les besoins :  \n\n- Santé pharmaceutique (BioEngineering, Biometry)\n - Transformation IT et réseaux/cloud\n - Ingénierie civile et BTP\n - Conseil en performance et achats\n \nAnimée par des valeurs fortes d'équilibre et d'écoresponsabilité, et portée par une communauté soudée, notre cleint vise à accompagner ses clients avec expertise sectorielle.\n\n\nLe poste : \n\nCabinet de conseil en forte croissance, centré sur la qualité de la relation avec ses consultants et ses clients, notre client accompagne des acteurs majeurs de différents secteurs dans leurs projets de transformation.\nVos missions\nRattaché-e à la Direction, vous contribuez à la croissance du cabinet en menant de front développement commercial, management d'équipe et pilotage économique :\n\n- Développer & gérer votre portefeuille clients : prospection active, qualification des besoins, propositions, négociation et signature des contrats, fidélisation.\n - Recruter, encadrer et animer votre équipe de consultants : sourcing, entretiens, onboarding, objectifs, gestion de carrière et engagement.\n - Piloter votre centre de profit : responsabilité du P&L, optimisation de la marge, suivi taux d'occupation/staffing, forecast & reporting.\n - Travailler en proximité avec la Direction pour structurer l'offre, garantir la qualité du delivery et la satisfaction client.\n \n\n\nProfil recherché : \n\nProfil recherché\n\n- Master 2 (ou équivalent) et - 5 ans d'expérience commerciale en ESN/Cabinet de conseil\n - Fibre entrepreneuriale, appétence pour un environnement start?up avec évolutions rapides.\n - Pugnacité, excellentes qualités relationnelles et sens du service.\n - Esprit d'équipe, autonomie, orientation résultats.\n \n",
+      "dateCreation": "2026-12-05T11:21:34.941Z",
+      "dateActualisation": "2026-12-05T11:21:34.941Z",
+      "lieuTravail": {
+        "libelle": "31 - Toulouse",
+        "codePostal": "31000",
+        "commune": "31555"
+      },
+      "romeCode": "M1706",
+      "romeLibelle": "Chef / Cheffe de promotion des ventes",
+      "appellationlibelle": "Responsable de la promotion des ventes",
+      "entreprise": {
+        "nom": "Red Hot Talents"
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "2 An(s)",
+      "salaire": {},
+      "complementExercice": "Temps plein",
+      "alternance": false,
+      "contact": {},
+      "nombrePostes": 1,
+      "origineOffre": {
+        "origine": "2",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9529366",
+        "partenaires": [
+          {
+            "nom": "PMEJOB",
+            "url": "https://www.jobposting.pro/emploi-2769921-120",
+            "logo": "https://www.francetravail.fr/logos/img/partenaires/pmejob80.png"
           }
         ]
       },
@@ -6980,6 +6982,53 @@
       "employeurHandiEngage": false
     },
     {
+      "id": "9533926",
+      "intitule": "Directeur d'Usine H/F - Industrie de Process",
+      "description": "Talents Executive (Groupe Linking Talents) est un cabinet de recrutement qui a pour vocation d'accompagner les entreprises dans la recherche de leurs cadres / cadres dirigeants.\n\nNotre client, acteur industriel majeur évoluant dans un environnement de production complexe et fortement réglementé, recherche son futur Directeur d'usine H/F pour piloter un site stratégique situé dans les Bouches-du-Rhône, regroupant près de 350 collaborateurs.\n\nDans un contexte d'amélioration continue de sa performance industrielle, l'entreprise souhaite impulser une nouvelle dynamique managériale et renforcer durablement ses standards d'excellence opérationnelle. Le poste présente des enjeux majeurs en matière de sécurité, de fiabilité des installations, de compétitivité économique et d'accompagnement du changement. \n\n        Rattaché à la Direction des Opérations, vous assurez la responsabilité globale du site et pilotez sa transformation en vous appuyant sur votre comité de direction.\n\nÀ ce titre, vos principales responsabilités sont les suivantes :\n\n    Sécurité et environnement : développer une culture HSE exigeante, renforcer la prévention des risques industriels et garantir la conformité réglementaire des installations, dans un environnement SEVESO seuil haut.\n    Performance industrielle : garantir l'atteinte des objectifs de production, améliorer la fiabilité et la disponibilité des équipements et piloter les programmes de maintenance ainsi que les arrêts techniques majeurs.\n    Compétitivité économique : définir et déployer des plans d'amélioration pluriannuels, optimiser les coûts fixes et variables, piloter les budgets et les investissements industriels (CAPEX).\n    Excellence opérationnelle : développer les démarches d'amélioration continue, renforcer la maîtrise des processus et déployer des standards de performance durables.\n    Management et transformation : fédérer et responsabiliser le comité de direction, développer les compétences managériales et accompagner l'évolution des pratiques et de l'organisation.\n    Relations sociales et institutionnelles : entretenir un dialogue constructif avec les partenaires sociaux et représenter le site auprès des différentes parties prenantes internes et externes.\n  \n De formation supérieure technique, idéalement ingénieur, vous justifiez d'une expérience significative en management industriel, acquise dans des environnements de process lourds et complexes : chimie, pétrochimie, raffinage, métallurgie ou secteurs présentant des contraintes industrielles comparables.\n\nVous disposez d'une expérience confirmée en direction d'usine ou en direction de production sur un site industriel d'envergure, avec des responsabilités opérationnelles et managériales significatives.\n\nUne expérience en environnement SEVESO est impérative, ainsi qu'une bonne maîtrise des exigences réglementaires (ICPE), de la sécurité des procédés et des problématiques de maintenance industrielle lourde.\n\nAu-delà de votre expertise industrielle, vous vous distinguez par un leadership affirmé, une forte présence terrain et une capacité démontrée à accompagner les transformations dans des environnements techniques et sociaux exigeants.\n\nDoté d'un véritable sens politique et d'une solide intelligence relationnelle, vous savez fédérer et responsabiliser vos équipes, conduire un dialogue social constructif et prendre des décisions dans des contextes sensibles.\n\nVotre exigence opérationnelle, votre culture du résultat et votre capacité à porter une vision claire et mobilisatrice seront déterminantes pour réussir dans cette fonction.\n\nCe que le poste offre\n\n    Un périmètre industriel stratégique au sein d'un groupe engagé dans une transformation ambitieuse.\n    Une réelle autonomie pour impulser une nouvelle dynamique managériale et conduire des projets industriels structurants.\n    Un rôle central dans l'amélioration de la culture sécurité, de la fiabilité des installations et de la compétitivité économique du site.\n    Un poste à fortes responsabilités, offrant des perspectives d'évolution vers des fonctions de direction industrielle élargies.\n    Une rémunération attractive, comprenant un salaire fixe, un bonus annuel et un véhicule de fonction.",
+      "dateCreation": "2026-12-05T14:33:42.322Z",
+      "dateActualisation": "2026-12-05T14:33:42.322Z",
+      "lieuTravail": {
+        "libelle": "69 - Lyon 8e Arrondissement",
+        "codePostal": "69008",
+        "commune": "69388"
+      },
+      "romeCode": "H2510",
+      "romeLibelle": "Directeur / Directrice de production industrielle",
+      "appellationlibelle": "Directeur / Directrice d'unité de production",
+      "entreprise": {
+        "nom": "Talents Executive"
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "15 An(s)",
+      "salaire": {},
+      "alternance": false,
+      "contact": {},
+      "nombrePostes": 1,
+      "qualificationCode": "9",
+      "qualificationLibelle": "Cadre",
+      "codeNAF": "70.22Z",
+      "secteurActivite": "70",
+      "secteurActiviteLibelle": "Conseil pour les affaires et autres conseils de gestion",
+      "trancheEffectifEtab": "50 à 99 salariés",
+      "origineOffre": {
+        "origine": "2",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9533926",
+        "partenaires": [
+          {
+            "nom": "TALENTPLUG",
+            "url": "http://app.mytalentplug.com/redirection.aspx?ojid=8E8lG/jl1G/67cOz8aiHQQ==",
+            "logo": "https://www.francetravail.fr/logos/img/partenaires/talentplug80.png"
+          }
+        ]
+      },
+      "contexteTravail": {},
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
       "id": "9279836",
       "intitule": "Directeur d'usine (H/F)",
       "description": "Notre client est un acteur industriel majeur. Il commercialise ses produits en France et à l'international sur différents segments de marchés\n\nSous la responsabilité du Directeur Général, le Directeur d'Usine assure le pilotage global de l'outil industriel et est responsable de la performance industrielle, humaine et organisationnelle du site.\n\nIl garantit la réalisation des objectifs de production en termes de sécurité, qualité, coûts, délais et productivité, tout en veillant à la satisfaction des clients et à la pérennité des équipements industriels.\n\nIl est le garant de la bonne utilisation des ressources humaines, techniques et financières mises à sa disposition.\n\nProfil \n\nDe formation technique supérieure (Bac+3 / ingénieur) vous justifiez d'une expérience significative en industrie de process et en management d'équipes de productions conséquentes. Vous maitrisez les outils de pilotage permettant d'optimiser la performance de votre périmètre.\n\nVous êtes à l'aise dans la gestion budgétaire et maitrisez les principes de qualité ISO et RSE\n",
@@ -7366,7 +7415,7 @@
       "intitule": "Responsable d'usine d'épuration des eaux (H/F)",
       "description": "Notre client situé à ORCHIES travaille dans le domaine de la collecte et du traitement des eaux usées.\nPourquoi rejoindre cette entreprise ?\nNotre client, une organisation à l'échelle humaine et leader de son secteur, offre des défis passionnants qui permettent à ses employés de s'épanouir pleinement.Quels défis captivants l'attendent dans votre rôle de mécanicien (F/H) ?\nRattaché(e) au Directeur du centre de travaux :\nEn tant que mécanicien (F/H), vous assurerez le bon fonctionnement des équipements par des interventions techniques variées et précises. Vous intervenait sur la maintenance de l'ensemble des pièces mécaniques relatives à la gestion de l'eau potable et de l'assainissement.\n\n- Exécuter des interventions de maintenance curative sur chantier et atelier en diagnostiquant et réparant des pompes et moteurs hydrauliques\n\n- Utiliser différentes techniques, telles que le tournage, sablage, usinage, fraisage et soudage, pour la réparation des équipements\n\n- Effectuer l'entretien régulier des machines de l'atelier, y compris les compresseurs, afin de garantir leur performance optimale\n\nVoici les détails de l'opportunité :\n- Contrat: Intérim\n- Durée: 3/mois\n- Salaire: 14.99 euros/heure\n\n\nEn nous rejoignant, vous bénéficierez des avantages Fast TT, incluant garantie de salaire, avantages sociaux et opportunités de formation, pour une expérience intérimaire exceptionnelle.",
       "dateCreation": "2026-12-02T08:55:01.887Z",
-      "dateActualisation": "2026-12-04T04:00:48.639Z",
+      "dateActualisation": "2026-12-05T04:01:03.222Z",
       "lieuTravail": {
         "libelle": "59 - Orchies",
         "codePostal": "59310",
@@ -7437,45 +7486,6 @@
             "nom": "AEROCONTACT",
             "url": "https://www.aerocontact.com/emploi-aeronautique/responsable-s-and-op-et-planification-usine-fh~1207497.html?fromref=poleemploi",
             "logo": "https://www.francetravail.fr/logos/img/partenaires/aerocontact80.png"
-          }
-        ]
-      },
-      "contexteTravail": {},
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "9455834",
-      "intitule": "Opérateur de fonderie H/F",
-      "description": "Pour l'un de nos clients spécialisé dans le secteur de la métallurgie, nous recherchons un-e Opérateur-rice polyvalent-e en fonderie (F/H) pour rejoindre une équipe de production et participer à la fabrication de pièces métalliques.\nVous aimez le travail manuel, les environnements industriels et les journées qui ne se ressemblent pas ? Ce poste est fait pour vous ! Selon votre affectation et les besoins de l'atelier, vous pourrez intervenir sur différentes étapes de fabrication et développer votre savoir-faire.\nVos missions au quotidien :\n- En fonction de votre poste et de l'activité de l'atelier, vous pourrez être amené-e à :\n- Préparer les moules, les équipements et les matières premières nécessaires à la production.\n- Participer aux opérations de fusion, de coulée et de moulage des métaux.\n- Réaliser le démoulage, l'ébarbage et les travaux de finition des pièces métalliques.\n- Intervenir sur différents postes de production selon les besoins de l'activité.\n- Vérifier visuellement la qualité et la conformité des pièces fabriquées.\n- Surveiller les équipements et signaler toute anomalie.\n- Assurer la manutention des pièces, le nettoyage et le rangement de votre poste de travail.\n- Appliquer les consignes de sécurité et les procédures propres à chaque poste.\nVous travaillerez en rythme 3x8, avec une alternance des équipes du matin, d'après-midi et de nuit, selon le planning défini par l'entreprise.\nConditions et avantages :\n+10 % de fin de mission +10 % congés payés\nCompte Épargne Temps accessible à tout moment\nAcompte de paie hebdomadaire possible\nAides FASTT (mutuelle, logement, garde d'enfants, etc.)\nApplication My Crit et avantages CSE",
-      "dateCreation": "2026-12-03T12:19:05.349Z",
-      "dateActualisation": "2026-12-03T12:19:05.349Z",
-      "lieuTravail": {
-        "libelle": "08 - Aubrives",
-        "codePostal": "08320",
-        "commune": "08028"
-      },
-      "romeCode": "H2510",
-      "romeLibelle": "Directeur / Directrice de production industrielle",
-      "appellationlibelle": "Responsable de fonderie",
-      "entreprise": {},
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "D",
-      "experienceLibelle": "Débutant accepté",
-      "salaire": {},
-      "alternance": false,
-      "contact": {},
-      "nombrePostes": 1,
-      "origineOffre": {
-        "origine": "2",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9455834",
-        "partenaires": [
-          {
-            "nom": "DIRECTEMPLOI",
-            "url": "https://www.directemploi.com/candidatOffre/57263602?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi",
-            "logo": "https://www.francetravail.fr/logos/img/partenaires/directemploi80.png"
           }
         ]
       },
@@ -7768,7 +7778,7 @@
       "intitule": "Chef de cour - Usine de Montluel (H/F)",
       "description": "Groupe cimentier français présent dans 12 pays, Vicat emploie près de 10 000 collaboratrices et collaborateurs et réalise un chiffre d'affaires consolidé de près de 4 milliards d'euros, dont 65 % à l'international.\n\nDans la lignée de Louis Vicat, inventeur du ciment artificiel en 1817, l'entreprise familiale, créée il y a 166 ans et résolument tournée vers l'avenir, développe une offre performante de matériaux, produits et services adaptée à l'évolution constante des métiers de la construction.\n\nCimenteries, carrières de granulats, centrales à béton, usines de produits de second œuvre : partout où il est implanté, le groupe Vicat s'attache au développement des territoires, de l'emploi local et au respect de l'environnement.\n\nGrâce à l'expertise technique, l'engagement et la passion de ses équipes, Vicat cultive, sur le long terme, des relations de confiance avec ses clients et partenaires. Contribuer aux évolutions dans l'art de construire avec nos clients, tel est l'objectif que nous visons tous les jours, sur tous les projets et tous les terrains.\n\nActeur reconnu de la transition énergétique et solidaire, et de l'économie circulaire, le Groupe agit pour un développement durable par des actions concrètes : axer notre R&D, nos investissements et nos process sur la décarbonation, diminuer nos consommations d'énergies, renforcer notre démarche d'économie circulaire, préserver la biodiversité et promouvoir l'égalité professionnelle, la diversité et l'inclusion sur nos lieux d'implantation, dans le respect des Objectifs de Développement Durable de l'ONU.\n\nVicat Matériaux Formulés, filiale du Groupe, est un acteur majeur de la chimie de la construction, spécialisé dans la production de mortiers industriels (carrelage, enduits de façade, mortiers de maçonnerie et spéciaux). \n\nAvec plus de 350 collaboratrices et collaborateurs répartis sur 7 sites industriels, 10 dépôts logistiques et le siège social situé à L'Isle-d'Abeau (38), Vicat Matériaux Formulés poursuit sa croissance et renforce son développement en s'appuyant sur l'innovation, la qualité et la proximité avec ses clients.\n\nDans le cadre de son développement, Vicat Matériaux Formulés recherche un Chef de Cour (H/F), basé(e) à Montluel (01).\n\nMissions : \n  Dans le respect des règles en vigueur en matière de Qualité, Sécurité et Environnement :\n- Organiser les flux de déplacements et de stationnement des véhicules de transport pénétrant sur le site, et des engins de manutention destinés aux opérations de logistique.\n- Gérer les chargements et déchargements au moyen de chariots élévateurs, des produits finis ou matières premières « palettisés ».\n- Contrôler les préparations, les chargements et les déchargements réalisés par d'autres membres de l'équipe.\n- Participer au rapport quotidien (reporting sur le fonctionnement de l'activité logistique)\n\nLe poste est rattaché au responsable d'exploitation du site.\n\nProfil\n          Niveau BEP / CAP.\n\n-       Expérience significative dans le domaine de la logistique, du transport et de la conduite des engins de manutention (une expérience en conduite de chariot double fourche ou de grosse capacité serait un plus).\n\n-       Pratique minimale mais indispensable de l'informatique, Excel (connaissance SAP serait un plus).\n\n-       Aptitude à la conduite des chariots élévateurs CACES 1/3/4/5.\n\n-       Rigueur.\n\n-       Autonomie.\n\n-       Autorité naturelle.\n\n-       Sens de la diplomatie.\n\n-       Esprit d'équipe et sens du service.\n\n-       Bonnes qualités relationnelles\nInformations complémentaires\n        Travail en journée « décalée », du lundi au vendredi, par épisode le samedi pour des opérations ponctuelles d'inventaire.\n        Logistique d'extérieur.\n        Basé à Montluel (01).\n        Poste à pourvoir rapidement.",
       "dateCreation": "2026-11-18T15:39:42.334Z",
-      "dateActualisation": "2026-11-30T14:04:42.753Z",
+      "dateActualisation": "2026-12-04T21:46:16.112Z",
       "lieuTravail": {
         "libelle": "01 - Montluel",
         "latitude": 45.853157,
@@ -7833,7 +7843,7 @@
         "origine": "1",
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216PKQX"
       },
-      "offresManqueCandidats": false,
+      "offresManqueCandidats": true,
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en horaires décalés"
@@ -8096,7 +8106,7 @@
       "intitule": "Chef d'exploitation d'usine d'incinération (H/F)",
       "description": "Description du poste :\n\nLyon (69)\nCDI / selon profil\nSecteur : Énergie - Biomasse - Valorisation énergétique\n\nPour le compte de l'un de nos clients, acteur majeur dans le domaine de l'énergie, nous recherchons un(e) Chef(fe) de quart pour assurer la conduite et la surveillance d'une installation industrielle de production d'énergie à partir de biomasse.\n\nVOS MISSIONS\n\nRattaché(e) au responsable d'exploitation, vous assurez notamment :\n\nLa conduite et la surveillance des installations depuis la salle de contrôle.\nLe suivi du bon fonctionnement des équipements et des paramètres d'exploitation.\nLa réalisation des rondes et contrôles terrain.\nLa détection et le traitement des anomalies et dysfonctionnements.\nLa coordination des interventions de maintenance avec les équipes concernées.\nLe respect des consignes de sécurité, qualité et environnement.\nLa gestion des situations d'urgence et des incidents d'exploitation.\nLa transmission des informations et le suivi de l'activité lors des changements de quart.\nLa participation à l'optimisation des performances de l'installation.\nPROFIL RECHERCHÉ\n\nNous recherchons impérativement un profil ayant une expérience en conduite d'installation industrielle, idéalement dans :\n\nune usine biomasse ;\nune unité d'incinération / valorisation énergétique des déchets ;\nune installation de production d'énergie ;\nun environnement industriel similaire.\n\nUne expérience acquise au sein d'acteurs de la valorisation énergétique ou de l'incinération est particulièrement appréciée.\n\nVous êtes rigoureux(se), réactif(ve), autonome et à l'aise avec le travail en 3x8 / horaires postés.\n\nUne expérience significative en conduite d'installation industrielle est indispensable pour ce poste.\n\nVous correspondez au profil ? Envoyez-nous votre CV pour échanger sur l'opportunité.",
       "dateCreation": "2026-09-10T03:28:19.190Z",
-      "dateActualisation": "2026-11-29T03:19:04.664Z",
+      "dateActualisation": "2026-12-05T03:20:04.425Z",
       "lieuTravail": {
         "libelle": "69 - Villeurbanne",
         "codePostal": "69100",
@@ -8271,141 +8281,6 @@
       "employeurHandiEngage": false
     },
     {
-      "id": "216KVPY",
-      "intitule": "Réf AR IPA    ING PROJET  AUTOMATICIEN ROBOTICIEN Exp.Usine (H/F)",
-      "description": "Réf AR IPA    INGENIEUR PROJET  AUTOMATICIEN ROBOTICIEN Exp. Installations en Usine\n PME  filiale d'un leader mondial de la construction aéronautique concevant, assemblant, installant et assurant la MCO de systèmes de robotisation (machines, outils, logiciels) à destination principalement de l'aéronautique et du spatial.\nConfrontée à une forte demande elle recherche des ingénieurs pour développer son pôle ingénierie\n\nMissions :\n Rapportant au Responsable du BE et dans le cadre de projets de customisation de Robots à 6 axes (Fanuc , Kuka ou Siemens) à adapter pour notamment réaliser l'inspection des voilures, de pièces en carbone, de positionnement,. et au sein d'une équipe pluri disciplinaire (ing méca, élec, systèmes, soft, supports,.), vous assurez le design et la conception de solutions robotisées, à savoir :\n- La réalisation de Grafcet\n- Le dimensionnement et la simulation du système automatisé\n- la définition et le choix des équipements\n- la définition du protocole\n- la réalisation de POC et le compte rendu \n- les études de faisabilité\n- le transfert de la réalisation et la documentation\n   \nCompétences :\n-  Bac +5 ingénieur automaticien -roboticien\n- Expérience minimum de 5 ans notamment en installation de lignes d'assemblages\n-  Pratique de la Gestion de Projets\n-  Maitrise de Step 7 - TIA Portal - Robot guide\n- Pratique de Ladder voire de langages structurés\n- Pratique de GRAFCET \n- Maitrise des environnements Fanuc et Siemens\n-  Connaissance du secteur aéro est un plus mais une expérience dans le ferroviaire ou l'automobile \n   peuvent être intéressantes.\n  -  Anglais bon niveau\n-  Communiquant contacts internes et clients\n-  Apporteur d'idées\n-  Dynamique \n-  Organisé\n-  Réactif\n-  Disponible pour déplacements ponctuels\n-  HABILITABLE SECRET DEFENSE = NATIONALITE FRANCAISE\n\nLieu de Travail :    Toulouse",
-      "dateCreation": "2026-11-14T23:30:20.034Z",
-      "dateActualisation": "2026-11-14T23:30:20.474Z",
-      "lieuTravail": {
-        "libelle": "31 - TOULOUSE",
-        "latitude": 43.63786,
-        "longitude": 1.464,
-        "codePostal": "31000",
-        "commune": "31555"
-      },
-      "romeCode": "H1208",
-      "romeLibelle": "Automaticien / Automaticienne en bureau d'études",
-      "appellationlibelle": "Automaticien / Automaticienne chef de projet",
-      "entreprise": {
-        "nom": "CIMEM",
-        "description": "Cabinet CIMEM\nRecrutement de Cadres expérimentés et de cadres Dirigeants",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "5 An(s)",
-      "competences": [
-        {
-          "code": "104552",
-          "libelle": "Régulation et instrumentation",
-          "exigence": "E"
-        },
-        {
-          "code": "104535",
-          "libelle": "Concevoir les spécifications de l'installation automatisée en fonction du cahier des charges",
-          "exigence": "E"
-        },
-        {
-          "code": "104537",
-          "libelle": "Paramétrer un programme d'automatisation pour un automate programmable",
-          "exigence": "E"
-        },
-        {
-          "code": "104536",
-          "libelle": "Réaliser l'analyse fonctionnelle de l'installation et la décliner en un programme d'automatisation",
-          "exigence": "E"
-        },
-        {
-          "code": "104540",
-          "libelle": "Vérifier le programme d'automatisation par une série de tests sur plate-forme d'essais, en atelier, sur site",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Ingénieur AUTOMATICIEN ROBOTIQUE",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Expériences en Installations en Usine",
-          "exigence": "E"
-        },
-        {
-          "libelle": "  Maitrise de Step 7 - TIA portal – Robot guide",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Pratique de GRAFCET ",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Anglais",
-          "exigence": "E"
-        },
-        {
-          "libelle": "NATIONALITE FRANCAISE",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Prtaique de la Machine Spéciale",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Pratique de Ladder ",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Maitrise des environnements Fanuc et Siemens",
-          "exigence": "E"
-        }
-      ],
-      "salaire": {
-        "libelle": "Annuel de 48000.0 Euros à 65000.0 Euros"
-      },
-      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "nom": "CIMEM - M. PIERRE BOUCHER",
-        "coordonnees1": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/216KVPY",
-        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/216KVPY"
-      },
-      "agence": {},
-      "nombrePostes": 1,
-      "qualificationCode": "9",
-      "qualificationLibelle": "Cadre",
-      "codeNAF": "70.22Z",
-      "secteurActivite": "70",
-      "secteurActiviteLibelle": "Conseil pour les affaires et autres conseils de gestion",
-      "qualitesProfessionnelles": [
-        {
-          "libelle": "Avoir l'esprit d'équipe",
-          "description": "Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés."
-        },
-        {
-          "libelle": "Faire preuve de créativité, d'inventivité",
-          "description": "Capacité à créer, imaginer quelque chose de nouveau (nouveau produit, nouvelle solution, …)."
-        },
-        {
-          "libelle": "Etre force de proposition",
-          "description": "Capacité à initier, imaginer des propositions nouvelles pour résoudre les problèmes identifiés ou améliorer une situation. Être proactif."
-        }
-      ],
-      "trancheEffectifEtab": "0 salarié (n'ayant pas d'effectif au 31/12 mais ayant employé des salariés au cours de l'année de référence)",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216KVPY"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "35H/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
       "id": "9324800",
       "intitule": "Responsable d'équipe Usine (F/H)",
       "description": "L'équipe usine du Service Pays d'Aix vous attend pour participer quotidiennement au bon fonctionnement d'un patrimoine diversifié d'installations d'assainissement (stations d'épuration dont La Pioline, postes de relevage) et d'eau potable (usine de production, réservoirs et poste de post-chloration).\nVos missions ?\nVeiller au respect des engagements contractuels, au maintien des conditions d'exploitation optimales des usines\nAssurer le respect des obligations réglementaires et des résultats de Veolia en matière de traitement des effluents, d'auto-surveillance, du bon écoulement des réseaux et de protection de l'environnement,\nManager son équipe pour l'organisation, la coordination et l'optimisation du travail,\nEtre l'interlocuteur privilégié, au quotidien, des services techniques de la collectivité et des communes,\nVeiller au respect de la politique QSSE Veolia Eau et du territoire, au niveau de l'équipe (réalisations de causeries sécurité, visites sécurité, audit comportementaux),\nContrôler l'exactitude de la traçabilité des interventions,\nRéaliser des reportings,\nMettre en œuvre des actions de performance, (économies réactifs, boues, actions sous-traitants ...) \nAppliquer et faire appliquer les règles en matière d'éthique et de conformité\nPoursuivre la dynamique d'amélioration continue (Lean) sur le terrain par l'animation de rituels (Gemba walks) et la résolution méthodique de problème avec l'équipe\nNous vous donnerons les moyens de travailler en toute sécurité, notre priorité au quotidien.\nL'astreinte vous amènera à intervenir en cas d'urgence pour assurer la continuité du service",
@@ -8436,48 +8311,6 @@
           {
             "nom": "DIRECTEMPLOI",
             "url": "https://www.directemploi.com/candidatOffre/57218544?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi",
-            "logo": "https://www.francetravail.fr/logos/img/partenaires/directemploi80.png"
-          }
-        ]
-      },
-      "contexteTravail": {},
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "9305635",
-      "intitule": "Ouvrier de production usine H/F",
-      "description": "Groupe MORGAN SERVICES à DRAGUIGNAN recherche Ouvrier de production usine H/FEMMES\n- Démarrage dés que possible\n- Poste : Ouvrier polyvalent production\n- Horaires : 06hh00 ou 14hh00 du lundi au vendredi\n- horaires 2x8\nLES HORAIRES CHANGENT CHAQUE SEMAINE MATIN ET APRES- MIDI semaine suivante",
-      "dateCreation": "2026-11-28T12:34:34.087Z",
-      "dateActualisation": "2026-11-28T12:34:34.087Z",
-      "lieuTravail": {
-        "libelle": "83 - Puget-sur-Argens",
-        "codePostal": "83480",
-        "commune": "83099"
-      },
-      "romeCode": "H2502",
-      "romeLibelle": "Responsable d'unité de production industrielle",
-      "appellationlibelle": "Ingénieur / Ingénieure chef d'atelier de production",
-      "entreprise": {},
-      "typeContrat": "MIS",
-      "typeContratLibelle": "Intérim - 18 Mois",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "D",
-      "experienceLibelle": "Débutant accepté",
-      "salaire": {},
-      "alternance": false,
-      "contact": {},
-      "nombrePostes": 1,
-      "codeNAF": "78.10Z",
-      "secteurActivite": "78",
-      "secteurActiviteLibelle": "Activités des agences de placement de main-d'œuvre",
-      "origineOffre": {
-        "origine": "2",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9305635",
-        "partenaires": [
-          {
-            "nom": "DIRECTEMPLOI",
-            "url": "https://www.directemploi.com/candidatOffre/57201903?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi",
             "logo": "https://www.francetravail.fr/logos/img/partenaires/directemploi80.png"
           }
         ]
@@ -9406,6 +9239,190 @@
         ]
       },
       "contexteTravail": {},
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
+      "id": "8618367",
+      "intitule": "Technicien usine Eau Potable (H/F)",
+      "description": "Au sein du territoire Essonne et pour son service local Eau Potable Seine Essonne, le technicien usine est placé sous l'autorité du responsable d'équipe et aura pour mission :\nprocéder à l'exploitation courante des forages, des réservoirs et des installations d'une usine de production d'eau potable (chloration, déferrisation, traitement du baryum) ;\nprocéder à l'entretien courant des matériels et équipements d'une usine de production d'eau potable ;\ndétecter les anomalies de fonctionnement sur les installations d'une usine de production d'eau potable, les signaler et proposer des actions correctives ;\nprocéder aux réglages des installations d'une usine de production d'eau potable ;\nmanœuvrer les équipements des installations d'une usine de production d'eau potable ;\nprélever des échantillons sur les installations d'eau ;\nréaliser sur site des tests simples de qualité d'eau potable ;\nparticiper aux visites périodiques des ouvrages ;\nassurer la surveillance des chantiers de travaux neufs et de renouvellements ;\nassurer la mise en sécurité des installations avant et pendant les chantiers (consignations, manoeuvres, .) ;\nassurer le suivi des procédures qualité et la vérification de leur mise en application sur le terrain ;\nassurer la traçabilité et l'enregistrement des actions menées ;\nréaliser la maintenance de 1er niveau sur les usines (forages, réservoirs, station de pompage, déferrisation) et en coordination le suivi des travaux réalisés par le Service Maintenance.\nassurer l'astreinte",
+      "dateCreation": "2026-11-06T13:44:44.003Z",
+      "dateActualisation": "2026-11-26T14:31:20.458Z",
+      "lieuTravail": {
+        "libelle": "91 - Étampes",
+        "codePostal": "91150",
+        "commune": "91223"
+      },
+      "romeCode": "K2316",
+      "romeLibelle": "Responsable d'usine de production d'eau potable",
+      "appellationlibelle": "Responsable d'usine de production d'eau potable",
+      "entreprise": {},
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "D",
+      "experienceLibelle": "Débutant accepté",
+      "salaire": {},
+      "alternance": false,
+      "contact": {},
+      "nombrePostes": 1,
+      "origineOffre": {
+        "origine": "2",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/8618367",
+        "partenaires": [
+          {
+            "nom": "DIRECTEMPLOI",
+            "url": "https://www.directemploi.com/candidatOffre/56393186?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi",
+            "logo": "https://www.francetravail.fr/logos/img/partenaires/directemploi80.png"
+          }
+        ]
+      },
+      "contexteTravail": {},
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
+      "id": "216ZGDK",
+      "intitule": "RESPONSABLE PRODUCTION (H/F)",
+      "description": "L'entreprise est spécialisée dans la découpe de viandes de volailles.\n\nVOS MISSIONS :\n- Manager et accompagner les équipes, assurer le suivi de la fabrication\n-Intervenir en renfort de votre équipe sur l'opérationnel en fonction des besoins.\n-Garantir le respect des impératifs de qualité, d'hygiène et de sécurité.\n-Réaliser et ajuster le planning de l'équipe et de l'atelier au quotidien.\n-Remonter les informations relatives à l'activité de l'entreprise.\n\nVOTRE PROFIL :\n- Formation en agroalimentaire ou expérience significative en production\n- Expérience en management d'équipe\n- Connaissance des normes d'hygiène et de sécurité\n- Sens de l'organisation, réactivité et leadership\n- Capacité à travailler sur le terrain\n\nAUTRE INFORMATION :\n- CDI après une période d'intérim.\n- Rémunération selon profil",
+      "dateCreation": "2026-11-30T08:29:28.927Z",
+      "dateActualisation": "2026-11-30T08:29:29.398Z",
+      "lieuTravail": {
+        "libelle": "32 - Seissan",
+        "latitude": 43.492716,
+        "longitude": 0.591903,
+        "codePostal": "32260",
+        "commune": "32426"
+      },
+      "romeCode": "K2316",
+      "romeLibelle": "Responsable d'usine de production d'eau potable",
+      "appellationlibelle": "Responsable d'usine de production d'eau potable",
+      "entreprise": {
+        "nom": "JOB & Vous",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "MIS",
+      "typeContratLibelle": "Intérim - 6 Mois",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "6 Mois",
+      "competences": [
+        {
+          "code": "100015",
+          "libelle": "Cadre réglementaire environnemental",
+          "exigence": "S"
+        },
+        {
+          "code": "300243",
+          "libelle": "Contrôler les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE)",
+          "exigence": "S"
+        },
+        {
+          "code": "105456",
+          "libelle": "Identifier des non-conformités",
+          "exigence": "S"
+        },
+        {
+          "code": "108770",
+          "libelle": "Vérifier le fonctionnement des équipements et des installations, identifier les anomalies et les actions préventives ou correctives",
+          "exigence": "S"
+        }
+      ],
+      "salaire": {
+        "libelle": "Mensuel de 2000.0 Euros à 2700.0 Euros"
+      },
+      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {},
+      "agence": {},
+      "nombrePostes": 1,
+      "qualificationCode": "4",
+      "qualificationLibelle": "Ouvrier qualifié (P3,P4,OHQ)",
+      "codeNAF": "78.20Z",
+      "secteurActivite": "78",
+      "secteurActiviteLibelle": "Activités des agences de travail temporaire",
+      "qualitesProfessionnelles": [
+        {
+          "libelle": "Faire preuve de leadership",
+          "description": "Capacité à mobiliser une équipe/des interlocuteurs et à les entraîner dans la poursuite d'un objectif partagé."
+        },
+        {
+          "libelle": "Faire preuve de rigueur et de précision",
+          "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
+        },
+        {
+          "libelle": "Organiser son travail selon les priorités et les objectifs",
+          "description": "Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser."
+        }
+      ],
+      "trancheEffectifEtab": "50 à 99 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216ZGDK"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "35H/semaine\nTravail en journée"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
+      "id": "217GYYS",
+      "intitule": "Directeur de Pôle Industriel F/H/X",
+      "description": "- Garantir le respect des standards de sécurité, qualité, performance et QVCT ;\n- Fédérer, développer et accompagner les équipes pour renforcer l'agilité et la montée en compétences ;\n- Piloter la planification et l'affectation de la charge en adéquation avec les capacités, les savoir-faire et les attentes clients ;\n- Animer la performance opérationnelle des ateliers et conduire les démarches d'amélioration continue ;\n- Assurer la bonne application des processus, contribuer aux projets stratégiques et être force de proposition sur les axes de progrès. - Manager de terrain avec une vision stratégique, vous bénéficiez d'un riche parcours dans l'industrie acquis dans un environnement multi-sites et avec une culture managériale forte ;\n - Reconnu pour vos qualités de leader et votre bienveillance vous êtes orienté résultats et amélioration continue ;\n - Vous êtes sensible aux valeurs qu'incarnent nos clients à travers la fabrication de produits de luxe made in France et les savoir-faire d'exception de nos équipes.",
+      "dateCreation": "2026-12-04T15:56:03.235Z",
+      "dateActualisation": "2026-12-04T15:56:03.450Z",
+      "lieuTravail": {
+        "libelle": "14 - Bourguébus",
+        "latitude": 49.121844,
+        "longitude": -0.296864,
+        "codePostal": "14540",
+        "commune": "14092"
+      },
+      "romeCode": "A1303",
+      "romeLibelle": "Ingénieur / Ingénieure d'études et de recherche agricoles",
+      "appellationlibelle": "Ingénieur / Ingénieure agronome",
+      "entreprise": {
+        "nom": "NORMANDIE COUTURE",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "10 An(s)",
+      "salaire": {
+        "libelle": "Annuel de 60000.0 Euros à 70000.0 Euros"
+      },
+      "dureeTravailLibelle": "39H/semaine\nTravail en journée",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {
+        "coordonnees1": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=1bb03c16-1734-4756-945d-db71db785886",
+        "urlPostulation": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=1bb03c16-1734-4756-945d-db71db785886"
+      },
+      "agence": {},
+      "nombrePostes": 1,
+      "qualificationCode": "9",
+      "qualificationLibelle": "Cadre",
+      "codeNAF": "14.13Z",
+      "secteurActivite": "14",
+      "secteurActiviteLibelle": "Fabrication de vêtements de dessus",
+      "trancheEffectifEtab": "50 à 99 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217GYYS"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "39H/semaine\nTravail en journée"
+        ]
+      },
       "entrepriseAdaptee": false,
       "employeurHandiEngage": false
     },
@@ -10980,97 +10997,54 @@
       "employeurHandiEngage": true
     },
     {
-      "id": "210TYSC",
-      "intitule": "Un / une Directeur de site de production (H/F)",
-      "description": "Sous l'autorité du Président du groupe avec qui vous êtes en étroite collaboration, vous avez en charge la responsabilité d'un site de production d'une vingtaine de personnes . \nVous managez en direct les ouvriers/employés d'ateliers/services logistiques, achat et parachèvement.\nVos missions sont les suivantes :\n- vous assurez la représentation du site vis-à-vis des autorités locales (DREAL, DIRECCTE)\n- vous faites appliquer la stratégie de l'entreprise\n- vous managez l'ensemble des collaborateurs et veillez à leur qualité de vie au travail\n- vous gérez les commandes, devis au niveau de la maintenance\n- vous supervisez le service qualité et optimisez la productivité en respectant les budgets d'investissements définis au préalable (normes, qualité, coûts, délais)\n- vous êtes l'interlocuteur privilégié de nos clients, notamment pour le compte de grands groupes industriels.\n\nProfil : Ingénieur de formation (mécanique ou matériaux). \nVous bénéficiez d'une expérience de 10 ans minimum dans le domaine industriel dont 3 ans minimum dans des fonctions de direction de site ou d'unités industrielles.\nVous êtes autonome et polyvalent et possédez une expérience significative dans le management de personnes. \nVotre aisance relationnelle et votre leadership sont vos atouts pour ce poste où les relations clients et collaborateurs sont omniprésentes.",
-      "dateCreation": "2026-07-06T14:29:38.076Z",
-      "dateActualisation": "2026-11-09T09:44:04.932Z",
+      "id": "217HHNS",
+      "intitule": "Directeur(trice) R&D F/H",
+      "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nNotre ambition : transformer les avancées technologiques en solutions qui changent la chirurgie.\n\n\nDans ce cadre, nous cherchons notre futur(e) Directeur(trice) R&D pour prendre les commandes de projets de développement produits et industriels ambitieux en implants orthopédiques, instrumentation, navigation et robotique chirurgicale.\n\n\nVotre mission : piloter, innover, impulser !\n\n\nMembre du Comité de Direction, vous donnez le cap et transformez les idées en réalisations concrètes:\n\n\n- transformer la roadmap en projets concrets et en résultats ;\n\n- piloter des projets R&D à forts enjeux, de la conception à la mise sur le marché ;\n\n- accélérer nos développements en robotique chirurgicale ;\n\n- fédérer et faciliter la collaboration entre R&D, Production, Qualité et Réglementaire ;\n\n- embarquer et faire grandir une équipe d'ingénieurs, de techniciens et d'experts.\n\nIngénieur(e) de formation, vous avez déjà piloté une équipe R&D dans des environnements industriels à haut niveau d'exigence, de traçabilité et de maîtrise des risques.\n\n\nVotre expérience idéale :\n\n\n- expérience confirmée en management d'équipes R&D et de projets multidisciplinaires ;\n\n- expérience des dispositifs médicaux de classe III ;\nmaîtrise du développement, de la validation et de l'industrialisation de produits à fortes contraintes réglementaires ;\n\n- une expérience en orthopédie, robotique ou environnement chirurgical serait un vrai plus ;\n\n- anglais professionnel indispensable.\n \n\n\nVous aimez la technologie, l'industrie et les défis qui ne sont pas déjà écrits ?\n\n\nRejoignez le mouvement !",
+      "dateCreation": "2026-12-05T00:02:03.946Z",
+      "dateActualisation": "2026-12-05T00:02:04.207Z",
       "lieuTravail": {
-        "libelle": "45 - BRIARE",
-        "latitude": 47.639561,
-        "longitude": 2.740831,
-        "codePostal": "45250",
-        "commune": "45053"
+        "libelle": "26 - Valence",
+        "latitude": 44.933273,
+        "longitude": 4.892158,
+        "codePostal": "26000",
+        "commune": "26362"
       },
-      "romeCode": "H2510",
-      "romeLibelle": "Directeur / Directrice de production industrielle",
-      "appellationlibelle": "Directeur / Directrice de production industrielle",
+      "romeCode": "H1206",
+      "romeLibelle": "Ingénieur / Ingénieure R&D en industrie",
+      "appellationlibelle": "Responsable recherche-développement en industrie",
       "entreprise": {
-        "nom": "EMAUX ET MOSAIQUES",
+        "nom": "AMPLITUDE SAS",
+        "description": "Fondée en 1997 à Valence, Amplitude est un leader mondial de la conception, du développement et de la fabrication d'implants orthopédiques.\n\n\nNous proposons une large gamme d'implants pour le genou et la hanche, ainsi que des solutions personnalisées pour répondre aux besoins spécifiques de chaque patient.\n\n\nPrésente sur l'ensemble des continents, Amplitude s'appuie sur une o",
+        "logo": "https://api.francetravail.fr/exp-rechercheoffre/v1/logo-entreprise/8b61b321-50d1-46e2-aa07-1d0fec6aff3f",
         "entrepriseAdaptee": false
       },
       "typeContrat": "CDI",
       "typeContratLibelle": "CDI",
       "natureContrat": "Contrat travail",
       "experienceExige": "E",
-      "experienceLibelle": "10 An(s)",
-      "formations": [
-        {
-          "niveauLibelle": "Bac+5 et plus ou équivalents",
-          "commentaire": "mécanique ou matériaux",
-          "exigence": "E"
-        }
-      ],
-      "langues": [
-        {
-          "libelle": "Anglais",
-          "exigence": "E"
-        }
-      ],
-      "competences": [
-        {
-          "code": "402038",
-          "libelle": "Animer et diriger les équipes de production",
-          "exigence": "S"
-        }
-      ],
+      "experienceLibelle": "1 An(s)",
       "salaire": {
-        "libelle": "Annuel de 50000.0 Euros à 60000.0 Euros",
-        "complement1": "Primes",
-        "complement2": "Titres restaurant / Prime de panier",
-        "listeComplements": [
-          {
-            "code": "1",
-            "libelle": "Primes"
-          },
-          {
-            "code": "6",
-            "libelle": "Titres restaurant / Prime de panier"
-          }
-        ]
+        "libelle": "Annuel de 90000.0 Euros à 100001.0 Euros"
       },
       "dureeTravailLibelle": "35H/semaine\nTravail en journée",
       "dureeTravailLibelleConverti": "Temps plein",
       "alternance": false,
-      "contact": {},
+      "contact": {
+        "nom": "AMPLITUDE SAS - X Morgane LANTELME",
+        "coordonnees1": "https://www.lindustrie-recrute.fr/candidat/offre/843484?utm_source=NQ==",
+        "urlPostulation": "https://www.lindustrie-recrute.fr/candidat/offre/843484?utm_source=NQ=="
+      },
       "agence": {},
       "nombrePostes": 1,
-      "accessibleTH": false,
-      "deplacementCode": "2",
-      "deplacementLibelle": "Ponctuels",
       "qualificationCode": "9",
       "qualificationLibelle": "Cadre",
-      "codeNAF": "08.99Z",
-      "secteurActivite": "08",
-      "secteurActiviteLibelle": "Autres activités extractives n.c.a.",
-      "qualitesProfessionnelles": [
-        {
-          "libelle": "Faire preuve de leadership",
-          "description": "Capacité à mobiliser une équipe/des interlocuteurs et à les entraîner dans la poursuite d'un objectif partagé."
-        },
-        {
-          "libelle": "Faire preuve de rigueur et de précision",
-          "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
-        },
-        {
-          "libelle": "Etre ouvert aux changements",
-          "description": "Capacité à s'adapter à des situations variées, à réagir à l'imprévu, gérer l'incertitude pour s'ajuster à des organisations, des collectifs de travail, des habitudes, des valeurs propres à l'entreprise."
-        }
-      ],
-      "trancheEffectifEtab": "10 à 19 salariés",
+      "codeNAF": "32.50A",
+      "secteurActivite": "32",
+      "secteurActiviteLibelle": "Fabrication de matériel médico-chirurgical et dentaire",
+      "trancheEffectifEtab": "100 à 199 salariés",
       "origineOffre": {
         "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/210TYSC"
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217HHNS"
       },
       "offresManqueCandidats": false,
       "contexteTravail": {
@@ -11329,64 +11303,6 @@
           "Port d'équipement de protection individuelle (EPI) : gants, chaussures, casque, protections auditives",
           "Exposition à de basses températures",
           "En atelier"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "216ZBGC",
-      "intitule": "DIRECTEUR(TRICE) DE SITE H/F ",
-      "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nVotre quotidien : \n\n\n- Suivre les affaires en cours (feuille de route) et s'assurer de leur bon avancement pour les différentes livraisons clients ;\n- Contrôler l'application des plans de charge et suivre les objectifs de fabrication ;\n- Définir la criticité des installations ;\n- Traiter les incidents ;\n- Proposer et mettre en place des plans de prévention et des actions correctives ;\n- Assurer les liaisons avec les services supports (BE, QHSE, ordonnancement, méthodes, process.) ;\n- Piloter les partenaires externes en veillant au respect du cahier des charges et faciliter les interventions des experts.\n\n\nLes détails du poste:\n\n\nHoraires : Travail de journée\nType de contrat : CDI\nSalaire : 42 à 60K€ en fonction du profil et de l'expérience\nAvantages : Statut Cadre, Véhicule de fonction, Primes de participation et d'intéressement.\n\nCe que vous devez maîtriser :\n\n\n- L'animation et la formation des équipes, l'organisation et la coordination de leurs activités et la gestion des incidents humains.\n- Le contrôle de l'application BPF.\n- Un solide bagage technique industriel et une compréhension des contraintes de la conception et de l'installation d'une nouvelle ligne de production.\n- Etant un véritable appui technique pour l'équipe, une prise de décisions justes et efficaces sera essentielle.\n\n\nFormations et expériences :\n\n\n- Un BAC+5 Master Génie Mécanique, un Diplôme d'Ingénieur(e) en Génie Industriel (ou équivalent) est requis.\n- Une expérience d'au moins 5 années à un poste similaire est essentielle.",
-      "dateCreation": "2026-11-28T00:02:05.218Z",
-      "dateActualisation": "2026-11-28T00:02:06.140Z",
-      "lieuTravail": {
-        "libelle": "40 - Hastingues",
-        "latitude": 43.534853,
-        "longitude": -1.149252,
-        "codePostal": "40300",
-        "commune": "40120"
-      },
-      "romeCode": "H2510",
-      "romeLibelle": "Directeur / Directrice de production industrielle",
-      "appellationlibelle": "Directeur / Directrice technique en production",
-      "entreprise": {
-        "nom": "AQUITAINE MAITRISE D OEUVRE",
-        "description": "ANDQO est aujourd'hui un groupe de 260 salariés regroupant des experts métiers et des spécialistes de la maintenance industrielle. Artisans de l'industrie, nous possédons 30 années d'expérience dans l'amélioration et le maintien en condition de systèmes industriels de performance.\nActeur de proximité, nous nous appuyons sur nos connaissances du territoire et notre savoir-faire",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "1 An(s)",
-      "salaire": {
-        "libelle": "Annuel de 40000.0 Euros à 60000.0 Euros"
-      },
-      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "nom": "AQUITAINE MAITRISE D OEUVRE - X Jérémy FOURNEAU",
-        "coordonnees1": "https://www.lindustrie-recrute.fr/candidat/offre/842755?utm_source=NQ==",
-        "urlPostulation": "https://www.lindustrie-recrute.fr/candidat/offre/842755?utm_source=NQ=="
-      },
-      "agence": {},
-      "nombrePostes": 1,
-      "qualificationCode": "9",
-      "qualificationLibelle": "Cadre",
-      "codeNAF": "33.12Z",
-      "secteurActivite": "33",
-      "secteurActiviteLibelle": "Réparation de machines et équipements mécaniques",
-      "trancheEffectifEtab": "100 à 199 salariés",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216ZBGC"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "35H/semaine\nTravail en journée"
         ]
       },
       "entrepriseAdaptee": false,
@@ -11678,93 +11594,6 @@
       "employeurHandiEngage": false
     },
     {
-      "id": "216WMGS",
-      "intitule": "Directeur des Opérations Groupe (H/F)",
-      "description": "Groupe familial multi-activités (énergie solaire, construction modulaire, rénovation énergétique, ingénierie, immobilier) en forte croissance. Pour structurer son développement et coordonner ses différentes Business Units, le groupe crée un poste stratégique de \"chef d'orchestre\".\n\nVotre Mission : Rattaché(e) à la Direction Générale, vous intervenez de manière transverse pour transformer la stratégie en résultats opérationnels. Votre rôle est d'être au cœur du terrain pour débloquer les situations, créer du lien et structurer la croissance sans bureaucratiser.\n\nVos 3 Priorités :\n\nFédérer et Dynamiser : Créer une dynamique collective, fluidifier les relations entre les équipes, accompagner les managers et résoudre les difficultés opérationnelles pour maintenir un rythme positif.\nPiloter les Business Units : Analyser le fonctionnement, les forces et les blocages de chaque activité pour construire et déployer des feuilles de route concrètes avec la Direction.\nOptimiser l'Organisation : Simplifier les circuits de décision, clarifier les responsabilités et mettre en place des outils de pilotage efficaces pour gagner en agilité.\nProfil Recherché :\n\nExpérience : Solide parcours en management et pilotage d'activités (secteurs technique, industriel, BTP ou énergétique de préférence).\nSoft Skills : Personnalité très opérationnelle, capable de passer de la stratégie au terrain. Leadership basé sur l'adhésion et la responsabilisation plutôt que sur l'autorité pure.\nCompétences : Sensibilité business et technico-commerciale, capacité à challenger une organisation tout en travaillant en étroite complémentarité avec la Direction.\nÉtat d'esprit : Esprit constructeur, goût pour les environnements entrepreneuriaux et les défis à bâtir.\nPourquoi nous rejoindre ? Un poste à fort impact, une grande autonomie et un accès direct à la Direction pour transformer une ambition de croissance en résultats concrets au sein de marchés porteurs.",
-      "dateCreation": "2026-11-25T15:35:13.402Z",
-      "dateActualisation": "2026-11-25T15:37:37.368Z",
-      "lieuTravail": {
-        "libelle": "15 - AURILLAC",
-        "latitude": 44.929961,
-        "longitude": 2.445463,
-        "codePostal": "15000",
-        "commune": "15014"
-      },
-      "romeCode": "H1512",
-      "romeLibelle": "Directeur / Directrice de zone en industrie pharmaceutique",
-      "appellationlibelle": "Directeur / Directrice des opérations régionales",
-      "entreprise": {
-        "nom": "HOLDING VERNIERE",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "5 An(s)",
-      "permis": [
-        {
-          "libelle": "B - Véhicule léger",
-          "exigence": "S"
-        }
-      ],
-      "competences": [
-        {
-          "code": "126019",
-          "libelle": "Renseigner des supports de suivi d'activité",
-          "exigence": "S"
-        },
-        {
-          "code": "300338",
-          "libelle": "Appliquer un cadre juridique ou réglementaire",
-          "exigence": "S"
-        },
-        {
-          "code": "300440",
-          "libelle": "Animer, coordonner une équipe",
-          "exigence": "S"
-        },
-        {
-          "code": "402000",
-          "libelle": "Faire preuve d'agilité dans son action selon les contextes",
-          "exigence": "S"
-        },
-        {
-          "code": "122509",
-          "libelle": "Mettre en place des partenariats stratégiques",
-          "exigence": "S"
-        }
-      ],
-      "salaire": {
-        "commentaire": "Selon expérience + Véhicule de fonction + Rémunération variable significative, directement liée aux résultats"
-      },
-      "dureeTravailLibelle": "39H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {},
-      "agence": {},
-      "nombrePostes": 1,
-      "accessibleTH": false,
-      "qualificationCode": "6",
-      "qualificationLibelle": "Employé qualifié",
-      "codeNAF": "64.20Z",
-      "secteurActivite": "64",
-      "secteurActiviteLibelle": "Activités des sociétés holding",
-      "trancheEffectifEtab": "1 ou 2 salariés",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216WMGS"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "39H/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
       "id": "216VVWD",
       "intitule": "Cofondateur et Directeur technique (H/F)",
       "description": "Notre client, une entreprise solidement établie, s'apprête à donner vie à une spin-off ambitieuse. Pour mener ce projet vers le succès, nous recherchons des esprits entrepreneurs, débordant d'idées et d'énergie, prêts à bâtir l'innovation de demain.\n\nNotre client recherche un/e Cofondateur/trice et Directeur/trice technique pour concevoir, développer et piloter sa stratégie technologique. En tant que moteur de l'innovation, vous serez responsable des choix technologiques, de la structuration des équipes et de la mise en œuvre des solutions techniques adaptées aux ambitions de l'entreprise.\n\nVision stratégique, expertise technique approfondie et capacité à bâtir une architecture scalable sont essentielles. Une opportunité unique pour un entrepreneur passionné, prêt à transformer une idée en succès technologique.",
@@ -11840,154 +11669,6 @@
       "contexteTravail": {
         "horaires": [
           "39H/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "216TRCF",
-      "intitule": "Directeur / Directrice de carrière (H/F)",
-      "description": "Provençale SA, 2ème fabricant européen de carbonate de calcium est une société aux valeurs familiales, mettant à la disposition des industriels une palette complète de produits destinés à des applications diverses et variées, exportés à travers le monde.\nDepuis 1950, nous développons nos produits pour répondre au mieux aux besoins de notre clientèle et nous nous sommes implantés : dans les Pyrénées-Orientales, Bourgogne-Franche-Comté, Gard et PACA.\n\nDescription du poste :\nVous serez responsable des sites de Courson-les-Carrières (89) et de Moret Loing et Orvanne (77).\nAu sein d'une équipe à taille humaine, vous êtes responsable de l'organisation générale des sites et de leur amélioration. Vous en supervisez et coordonnez les activités. Vous dépendez de la direction générale de l'entreprise.\n\nVos principales missions sont les suivantes : \n- Assurer le bon fonctionnement des activités des sites (production, technique, qualité, sécurité, environnement)\n- Décider de la suite à donner aux études, projets, devis et offres concernant tous travaux de votre compétence pour assurer la production\n- Gérer l'ensemble du personnel\n- Être responsable de la bonne mise en œuvre des procédures (dont sécurité, environnement, qualité et sécurité)\n- Proposer les investissements de matériel du site \n- Signer les habilitations des salariés (conduite d'engin, habilitation électrique, .)\n- Être responsable du suivi des indicateurs des sites\n\nProfil recherché :\nDe formation Ingénieur, ou de niveau BAC + 5, vous bénéficiez d'une expérience significative dans le secteur des carrières et/ou du traitement des minéraux industriels.\nVous disposez d'atouts comme l'esprit d'analyse, vous avez le goût pour le travail en équipe et communiquez avec aisance. Vous connaissez la réglementation technique et les bases de la règlementation concernant le droit du travail, la sécurité, l'environnement et l'hygiène. \n\nVotre rémunération :\nSalaire annuel brut de 70 à 90 k € brut\n+ retraite supplémentaire par capitalisation + œuvres du CSE + participation aux bénéfices + titres restaurant + 13ème mois + prime de vacances",
-      "dateCreation": "2026-11-24T09:17:18.887Z",
-      "dateActualisation": "2026-11-24T09:29:01.683Z",
-      "lieuTravail": {
-        "libelle": "89 - COURSON LES CARRIERES",
-        "latitude": 47.61395,
-        "longitude": 3.50026,
-        "codePostal": "89560",
-        "commune": "89125"
-      },
-      "romeCode": "H2510",
-      "romeLibelle": "Directeur / Directrice de production industrielle",
-      "appellationlibelle": "Directeur / Directrice de fabrication",
-      "entreprise": {
-        "nom": "PROVENCALE SA",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "3 An(s)",
-      "permis": [
-        {
-          "libelle": "B - Véhicule léger",
-          "exigence": "E"
-        }
-      ],
-      "competences": [
-        {
-          "code": "497426",
-          "libelle": "Sécurité et santé au travail en milieu industriel",
-          "exigence": "S"
-        },
-        {
-          "code": "497619",
-          "libelle": "Suivi des indicateurs de performance industrielle",
-          "exigence": "S"
-        },
-        {
-          "code": "485681",
-          "libelle": "Analyser les performances de production et proposer des améliorations",
-          "exigence": "S"
-        },
-        {
-          "code": "402038",
-          "libelle": "Animer et diriger les équipes de production",
-          "exigence": "S"
-        },
-        {
-          "code": "300255",
-          "libelle": "Contrôler la qualité et la conformité d'un produit",
-          "exigence": "S"
-        },
-        {
-          "code": "402127",
-          "libelle": "Diriger un service, une structure",
-          "exigence": "S"
-        },
-        {
-          "code": "402171",
-          "libelle": "Gérer les urgences et les imprévus en production",
-          "exigence": "S"
-        },
-        {
-          "code": "504753",
-          "libelle": "Mettre en œuvre des solutions technologiques pour optimiser la production",
-          "exigence": "S"
-        }
-      ],
-      "salaire": {
-        "libelle": "Annuel de 70000.0 Euros à 90000.0 Euros - Retraite supplémentaire par capitalisation + œuvres du CSE + participation aux bénéfices + titres restaurant + 13ème mois + prime de vacances",
-        "commentaire": "Retraite supplémentaire par capitalisation + œuvres du CSE + participation aux bénéfices + titres restaurant + 13ème mois + prime de vacances",
-        "complement1": "Indemnité transports",
-        "complement2": "Titres restaurant / Prime de panier",
-        "listeComplements": [
-          {
-            "code": "14",
-            "libelle": "Indemnité transports"
-          },
-          {
-            "code": "6",
-            "libelle": "Titres restaurant / Prime de panier"
-          },
-          {
-            "code": "9",
-            "libelle": "CSE"
-          },
-          {
-            "code": "10",
-            "libelle": "Intéressement / participation"
-          }
-        ]
-      },
-      "dureeTravailLibelle": "40H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "nom": "Agence France Travail AUXERRE BRICHERES",
-        "coordonnees1": "1 BOULEVARD LAFAYETTE",
-        "coordonnees2": "89000 Auxerre",
-        "coordonnees3": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/216TRCF"
-      },
-      "agence": {
-        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/216TRCF"
-      },
-      "nombrePostes": 1,
-      "deplacementCode": "3",
-      "deplacementLibelle": "Fréquents Zone régionale",
-      "qualificationCode": "9",
-      "qualificationLibelle": "Cadre",
-      "codeNAF": "23.99Z",
-      "secteurActivite": "23",
-      "secteurActiviteLibelle": "Fabrication d'autres produits minéraux non métalliques n.c.a.",
-      "qualitesProfessionnelles": [
-        {
-          "libelle": "Faire preuve de rigueur et de précision",
-          "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
-        },
-        {
-          "libelle": "Faire preuve d'autonomie",
-          "description": "Capacité à prendre en charge son activité sans devoir être encadré de façon continue (le cas échéant, à solliciter les autres acteurs de l'entreprise)."
-        },
-        {
-          "libelle": "Faire preuve de réactivité",
-          "description": "Capacité à réagir rapidement face à des évènements et à des imprévus, en hiérarchisant les actions, en fonction de leur degré d'urgence / d'importance."
-        }
-      ],
-      "trancheEffectifEtab": "3 à 5 salariés",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216TRCF"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "40H/semaine\nTravail en journée"
-        ],
-        "conditionsExercice": [
-          "En milieu industriel"
         ]
       },
       "entrepriseAdaptee": false,
@@ -13741,6 +13422,108 @@
       "employeurHandiEngage": false
     },
     {
+      "id": "210TYSC",
+      "intitule": "Un / une Directeur de site de production (H/F)",
+      "description": "Sous l'autorité du Président du groupe avec qui vous êtes en étroite collaboration, vous avez en charge la responsabilité d'un site de production d'une vingtaine de personnes . \nVous managez en direct les ouvriers/employés d'ateliers/services logistiques, achat et parachèvement.\nVos missions sont les suivantes :\n- vous assurez la représentation du site vis-à-vis des autorités locales (DREAL, DIRECCTE)\n- vous faites appliquer la stratégie de l'entreprise\n- vous managez l'ensemble des collaborateurs et veillez à leur qualité de vie au travail\n- vous gérez les commandes, devis au niveau de la maintenance\n- vous supervisez le service qualité et optimisez la productivité en respectant les budgets d'investissements définis au préalable (normes, qualité, coûts, délais)\n- vous êtes l'interlocuteur privilégié de nos clients, notamment pour le compte de grands groupes industriels.\n\nProfil : Ingénieur de formation (mécanique ou matériaux). \nVous bénéficiez d'une expérience de 10 ans minimum dans le domaine industriel dont 3 ans minimum dans des fonctions de direction de site ou d'unités industrielles.\nVous êtes autonome et polyvalent et possédez une expérience significative dans le management de personnes. \nVotre aisance relationnelle et votre leadership sont vos atouts pour ce poste où les relations clients et collaborateurs sont omniprésentes.",
+      "dateCreation": "2026-07-06T14:29:38.076Z",
+      "dateActualisation": "2026-11-09T09:44:04.932Z",
+      "lieuTravail": {
+        "libelle": "45 - BRIARE",
+        "latitude": 47.639561,
+        "longitude": 2.740831,
+        "codePostal": "45250",
+        "commune": "45053"
+      },
+      "romeCode": "H2510",
+      "romeLibelle": "Directeur / Directrice de production industrielle",
+      "appellationlibelle": "Directeur / Directrice de production industrielle",
+      "entreprise": {
+        "nom": "EMAUX ET MOSAIQUES",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "10 An(s)",
+      "formations": [
+        {
+          "niveauLibelle": "Bac+5 et plus ou équivalents",
+          "commentaire": "mécanique ou matériaux",
+          "exigence": "E"
+        }
+      ],
+      "langues": [
+        {
+          "libelle": "Anglais",
+          "exigence": "E"
+        }
+      ],
+      "competences": [
+        {
+          "code": "402038",
+          "libelle": "Animer et diriger les équipes de production",
+          "exigence": "S"
+        }
+      ],
+      "salaire": {
+        "libelle": "Annuel de 50000.0 Euros à 60000.0 Euros",
+        "complement1": "Primes",
+        "complement2": "Titres restaurant / Prime de panier",
+        "listeComplements": [
+          {
+            "code": "1",
+            "libelle": "Primes"
+          },
+          {
+            "code": "6",
+            "libelle": "Titres restaurant / Prime de panier"
+          }
+        ]
+      },
+      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {},
+      "agence": {},
+      "nombrePostes": 1,
+      "accessibleTH": false,
+      "deplacementCode": "2",
+      "deplacementLibelle": "Ponctuels",
+      "qualificationCode": "9",
+      "qualificationLibelle": "Cadre",
+      "codeNAF": "08.99Z",
+      "secteurActivite": "08",
+      "secteurActiviteLibelle": "Autres activités extractives n.c.a.",
+      "qualitesProfessionnelles": [
+        {
+          "libelle": "Faire preuve de leadership",
+          "description": "Capacité à mobiliser une équipe/des interlocuteurs et à les entraîner dans la poursuite d'un objectif partagé."
+        },
+        {
+          "libelle": "Faire preuve de rigueur et de précision",
+          "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
+        },
+        {
+          "libelle": "Etre ouvert aux changements",
+          "description": "Capacité à s'adapter à des situations variées, à réagir à l'imprévu, gérer l'incertitude pour s'ajuster à des organisations, des collectifs de travail, des habitudes, des valeurs propres à l'entreprise."
+        }
+      ],
+      "trancheEffectifEtab": "10 à 19 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/210TYSC"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "35H/semaine\nTravail en journée"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
       "id": "205XLYQ",
       "intitule": "Directeur technique (H/F)",
       "description": "Pour soutenir notre croissance et piloter l'excellence de notre production, \n\nVos Missions: Sous la direction générale, vous êtes le garant de la réussite technique et opérationnelle de nos projets. \n\nVos responsabilités couvrent l'ensemble de la chaîne de valeur: \n\n- Management du Bureau d'Études: Vous supervisez l'équipe de dessinateurs et calculateurs pour garantir un chiffrage précis et une conception optimale des structures.\n\n- Pilotage de la Production: Vous orchestrez l'activité de l'usine en optimisant l'utilisation de notre parc machine haute performance.\n\n- Gestion des Flux et Délais: Vous assurez la fluidité de l'approvisionnement des aciers (nuances S235, S275, S355) et veillez au respect de nos délais de fabrication rigoureux.\n\n- Qualité et Sécurité: Vous maintenez les standards de qualité QUALIBAT et veillez à la sécurité optimale des équipes en usine et sur chantier. \n\n- Interface Technique: Vous apportez vos conseils avisés aux chargés d'affaires et assurez le suivi logistique jusqu'à l'expédition directe sur chantier. \n\nPOSTE A POURVOIR FIN DU 2ND SEMESTRE 2026",
@@ -13916,57 +13699,164 @@
       "employeurHandiEngage": false
     },
     {
-      "id": "215MPBM",
-      "intitule": "RESPONSABLE DES OPERATIONS H/F",
-      "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nRattaché à DREVON TECHNOLOGIE, société spécialisée en mécanique de précision (tournage, fraisage, érosion-fil), dotée d'un outil de production moderne de plus de 20 machines dont 3 centres 5 axes robotisés et palettisés, vous occuperez le poste de Responsable des Opérations.\n\n\nVéritable chef d'orchestre industriel, vous structurez, pilotez et fiabilisez l'ensemble des flux du groupe : planification, méthodes, achats, approvisionnements, logistique, transport, sous-traitance, ADV et qualité opérationnelle. Ce poste pivot vous place au cœur de la performance : vous animez et développez vos équipes (15 à 20 collaborateurs), garantissez la fluidité des opérations et contribuez à la montée en puissance du groupe. Vous participez activement à la démarche qualité (ISO 9001 / EN 9100) et aux décisions d'investissement pour un parc machines toujours plus moderne et robotisé.\n\n\n \n\n- Expérience confirmée en tant que responsable des opérations d'une industrie dédiée à des secteurs exigeants.\n- Maîtrise planning / ordonnancement / transport.\n- Leadership naturel, sens de la relation client.\n- Rigueur, fiabilité, autonomie.\n- Capacité à absorber les urgences sans stress.\n- Participera au futur Comité de Direction\n- Maitrise de la langue Anglaise \n- Aisance avec outils ERP, Solidworks.",
-      "dateCreation": "2026-10-21T14:24:04.009Z",
-      "dateActualisation": "2026-11-16T14:31:31.244Z",
+      "id": "217HGPZ",
+      "intitule": "Responsable Bureau d'Études H/F",
+      "description": "\nResponsable Bureau d'Études H/F. \nÀ propos du poste. Dans le cadre de son développement, une entreprise industrielle à forte technicité, du secteur Aéronautique, recherche son futur Responsable Bureau d'Études H/F afin de piloter l'activité conception et coordonner les projets techniques de l'entreprise.\nRattaché(e) à la Direction Technique, vous êtes garant(e) de la performance du Bureau d'Études en matière de qualité, coûts et délais, tout en accompagnant la montée en compétence de votre équipe.\n\n\nVos principales missions. \n - Piloter les projets d'études techniques et garantir leur faisabilité au regard des exigences clients et des contraintes techniques.\n - Superviser et animer une équipe composée de concepteurs, projeteurs et dessinateurs.\n - Organiser la charge du Bureau d'Études et coordonner les prestataires externes.\n - Établir les plannings de conception et assurer le respect des jalons projets.\n - Déployer les processus de conception et suivre les indicateurs de performance. \n - Assurer la gestion des modifications techniques et mesurer leurs impacts.\n - Développer des solutions techniques innovantes et promouvoir une démarche d'amélioration continue.\n - Participer aux chiffrages, à la planification prévisionnelle et aux activités de certification. \n - Contribuer au pilotage budgétaire du service et aux projets d'investissement.\n\n\nVous possédez une solide expérience dans un environnement industriel exigeant et avez déjà encadré des équipes techniques sur des projets complexes.\n\n\nCompétences attendues. \n - Management d'équipes multi-projets et pluridisciplinaires.\n - Maîtrise des outils CAO, idéalement sous environnement Catia ou équivalent.\n - Connaissance des outils ERP et GPAO.\n - Capacités de pilotage budgétaire et d'amélioration continue.\n - Anglais technique professionnel.\n\nQualités personnelles. \n - Leadership naturel et sens de l'écoute.\n - Esprit d'analyse et de synthèse.\n - Rigueur et capacité à prendre des décisions.\n - Force de proposition et orientation résultats.\n - Goût du travail en équipe et de la collaboration transverse.\n\nCe que nous vous proposons. \n - Un poste stratégique avec un fort niveau d'autonomie.\n - L'opportunité d'intervenir sur des projets innovants à forte valeur ajoutée.\n - Un environnement industriel dynamique favorisant les initiatives et l'amélioration continue.\n - Des responsabilités managériales et techniques variées.\n\n",
+      "dateCreation": "2026-12-04T20:45:39.724Z",
+      "dateActualisation": "2026-12-04T20:45:39.987Z",
       "lieuTravail": {
-        "libelle": "38 - Saint-Étienne-de-Saint-Geoirs",
-        "latitude": 45.339953,
-        "longitude": 5.344088,
-        "codePostal": "38590",
-        "commune": "38384"
+        "libelle": "17 - Rochefort",
+        "latitude": 45.936774,
+        "longitude": -0.96272,
+        "codePostal": "17300",
+        "commune": "17299"
       },
-      "romeCode": "H2510",
-      "romeLibelle": "Directeur / Directrice de production industrielle",
-      "appellationlibelle": "Directeur industriel / Directrice industrielle",
+      "romeCode": "H1206",
+      "romeLibelle": "Ingénieur / Ingénieure R&D en industrie",
+      "appellationlibelle": "Directeur / Directrice de bureau d'études en industrie",
       "entreprise": {
-        "nom": "DREVON TECHNOLOGIE",
-        "description": "GROUPE DREVON - INDUSTRIE, PERFORMANCE, EXIGENCE\nLe Groupe DREVON est un acteur industriel complet, maîtrisant l'ensemble des métiers nécessaires pour transformer une matière brute en produit fini contrôlé et conforme aux standards des secteurs les plus exigeants. Cette intégration globale garantit fiabilité, réactivité, qualité et performance.\n\n\nLe groupe réunit plusieurs ent"
+        "nom": "ADECCO FRANCE",
+        "logo": "https://api.francetravail.fr/exp-rechercheoffre/v1/logo-entreprise/feb76b09-1763-4730-9245-f7a370f1b4d1",
+        "entrepriseAdaptee": false
       },
       "typeContrat": "CDI",
       "typeContratLibelle": "CDI",
       "natureContrat": "Contrat travail",
       "experienceExige": "E",
-      "experienceLibelle": "3 An(s)",
+      "experienceLibelle": "5 An(s)",
       "salaire": {
-        "commentaire": "Selon profil"
+        "commentaire": "Salaire selon profil"
       },
       "dureeTravailLibelle": "35H/semaine\nTravail en journée",
       "dureeTravailLibelleConverti": "Temps plein",
       "alternance": false,
       "contact": {
-        "nom": "DREVON TECHNOLOGIE - X AURELIE DREVON",
-        "coordonnees1": "https://www.lindustrie-recrute.fr/candidat/offre/835838?utm_source=NQ==",
-        "urlPostulation": "https://www.lindustrie-recrute.fr/candidat/offre/835838?utm_source=NQ=="
+        "nom": "ADECCO FRANCE - M. Quentin CARO",
+        "coordonnees1": "https://tnl2.jometer.com/v2/job?jz=5st1f0aed982cea480d356b3b381c233bb3ffAEADECAAAADAAAAAAAAAAAAAAAAEWLN2CU&utm_source=FranceTravail&utm_medium=jobboard&utm_campaign=Adecco_Organic&Source=30",
+        "urlPostulation": "https://tnl2.jometer.com/v2/job?jz=5st1f0aed982cea480d356b3b381c233bb3ffAEADECAAAADAAAAAAAAAAAAAAAAEWLN2CU&utm_source=FranceTravail&utm_medium=jobboard&utm_campaign=Adecco_Organic&Source=30"
       },
       "agence": {},
       "nombrePostes": 1,
       "qualificationCode": "9",
       "qualificationLibelle": "Cadre",
-      "codeNAF": "25.62B",
-      "secteurActivite": "25",
-      "secteurActiviteLibelle": "Mécanique industrielle",
-      "trancheEffectifEtab": "10 à 19 salariés",
+      "codeNAF": "78.20Z",
+      "secteurActivite": "78",
+      "secteurActiviteLibelle": "Activités des agences de travail temporaire",
+      "trancheEffectifEtab": "50 à 99 salariés",
       "origineOffre": {
         "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/215MPBM"
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217HGPZ"
       },
       "offresManqueCandidats": false,
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en journée"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
+      "id": "217GMWG",
+      "intitule": "Directeur d'exploitation (H/F)",
+      "description": "Nous recherchons un(e) Responsable d'exploitation pour assurer la gestion opérationnelle, technique et humaine de notre château. Rattaché(e) à la direction, vous managez cinq collaborateurs et coordonnez le prestataire événementiel. Véritable responsable de terrain, vous garantissez le bon fonctionnement du domaine et la qualité de l'expérience client\n\nVos missions :\n\n1. Gestion opérationnelle du domaine\n\nAssurer le bon fonctionnement quotidien du château\nOrganiser les activités et fluidifier l'exploitation\nContrôler la qualité, la propreté et la présentation du site\nAnticiper les besoins et proposer des améliorations\n\n2. Maintenance, entretien et suivi technique\n\nAssurer la maintenance préventive et corrective\nRéaliser les petits travaux et réparations courantes\nIdentifier les dysfonctionnements et prévenir les dégradations\nOrganiser et suivre les interventions techniques\nContrôler les bâtiments, équipements, extérieurs, accès et éclairages\nPlanifier les travaux, suivre les devis et contrôler leur réalisation\nVeiller à la sécurité et aux contrôles réglementaires\n\n3. Management et encadrement\n\nEncadrer et coordonner cinq collaborateurs\nPlanifier et répartir les missions et priorités\nContrôler les tâches, les consignes et la qualité\nAccompagner, motiver et fédérer les équipes\nSuivre les plannings, présences, besoins et charges de travail\nGérer les situations quotidiennes et favoriser l'esprit d'équipe\n\n4. Coordination du prestataire événementiel\n\nÊtre l'interlocuteur privilégié du prestataire\nCoordonner les équipes internes et externes\nSuperviser la préparation et la remise en état des espaces\nContrôler les délais, consignes et qualité des prestations\nAnticiper les contraintes logistiques, techniques et opérationnelles\nIntervenir rapidement en cas de problème\nAssurer la communication et gérer les imprévus\n\n5. Gestion, organisation et reporting\n\nPlanifier l'entretien, la maintenance et les interventions\nSuivre les achats, stocks, devis et dépenses\nSuperviser les travaux et entreprises extérieures\nAssurer le reporting auprès de la direction : activité, besoins, dysfonctionnements, travaux et améliorations\nOptimiser l'organisation, les coûts, la qualité et la pérennité du domaine\n\nProfil recherché\n\nExpérience significative en gestion de site, maintenance, hôtellerie, domaine, château ou établissement de prestige\nExpérience confirmée en management\nCompétences techniques et manuelles polyvalentes\nCapacité à planifier, organiser, déléguer et contrôler\nAptitude à coordonner les intervenants et prestataires\nAutonomie, sens des responsabilités et capacité de décision\nRéactivité, pragmatisme et esprit d'initiative\nOrganisation et gestion des priorités\nDiscrétion, fiabilité, rigueur et sens du service\nSens du détail et exigence de qualité\n\nQualités attendues et positionnement\n\nResponsable de terrain polyvalent(e), doté(e) d'un leadership naturel, vous disposez d'une réelle autonomie. Vous savez intervenir directement si nécessaire, mobiliser vos équipes et solliciter les prestataires spécialisés pour garantir un château entretenu, accueillant et opérationnel pour chaque événement\n\nConditions du poste\n\nStatut cadre\nRémunération : 45 000 € brut annuel + prime sur objectifs\nLogement possible",
+      "dateCreation": "2026-12-04T11:24:03.048Z",
+      "dateActualisation": "2026-12-04T11:24:03.048Z",
+      "lieuTravail": {
+        "libelle": "83 - LA LONDE LES MAURES",
+        "latitude": 43.138656,
+        "longitude": 6.23527,
+        "codePostal": "83250",
+        "commune": "83071"
+      },
+      "romeCode": "H2502",
+      "romeLibelle": "Responsable d'unité de production industrielle",
+      "appellationlibelle": "Responsable d'exploitation",
+      "entreprise": {
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "5 An(s)",
+      "langues": [
+        {
+          "libelle": "Anglais",
+          "exigence": "E"
+        }
+      ],
+      "permis": [
+        {
+          "libelle": "B - Véhicule léger",
+          "exigence": "E"
+        }
+      ],
+      "competences": [
+        {
+          "code": "122112",
+          "libelle": "Analyse de données de production",
+          "exigence": "S"
+        },
+        {
+          "code": "300312",
+          "libelle": "Mettre en place des solutions d'amélioration de la performance",
+          "exigence": "S"
+        },
+        {
+          "code": "300175",
+          "libelle": "Piloter la gestion de la production, de l'exploitation",
+          "exigence": "S"
+        }
+      ],
+      "salaire": {
+        "libelle": "Annuel de 45000.0 Euros - salaire à négocier selon profil et expérience + prime d'objectif minimum 6000 euros",
+        "commentaire": "salaire à négocier selon profil et expérience + prime d'objectif minimum 6000 euros",
+        "complement1": "Hébergement",
+        "complement2": "Primes",
+        "listeComplements": [
+          {
+            "code": "5",
+            "libelle": "Hébergement"
+          },
+          {
+            "code": "1",
+            "libelle": "Primes"
+          }
+        ]
+      },
+      "dureeTravailLibelle": "39H/semaine\nTravail selon un rythme irrégulier et des pics d'activité...",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {
+        "nom": "Agence France Travail HYERES",
+        "coordonnees1": "195 AVENUE Jean Moulin",
+        "coordonnees2": "83418 Hyères",
+        "coordonnees3": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217GMWG"
+      },
+      "agence": {
+        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217GMWG"
+      },
+      "nombrePostes": 1,
+      "accessibleTH": false,
+      "qualificationCode": "9",
+      "qualificationLibelle": "Cadre",
+      "codeNAF": "55.20Z",
+      "secteurActivite": "55",
+      "secteurActiviteLibelle": "Hébergement touristique et autre hébergement de courte durée",
+      "trancheEffectifEtab": "3 à 5 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217GMWG"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "39H/semaine\nTravail selon un rythme irrégulier et des pics d'activité",
+          " Travail le samedi",
+          " Travail les week-ends et jours fériés",
+          " Travail le dimanche",
+          " Horaires annuels"
         ]
       },
       "entrepriseAdaptee": false,
