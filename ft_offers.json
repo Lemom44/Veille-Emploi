@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:40:46.476163+00:00",
+  "generated_at": "2026-12-08T17:47:06.863447+00:00",
   "queries": [
     "directeur général",
     "directeur de business unit",
@@ -8,6 +8,122 @@
     "COO"
   ],
   "results": [
+    {
+      "id": "217JSPH",
+      "intitule": "Ref NGF     DIRECTEUR GENERAL PME FONDERIE (H/F)",
+      "description": "Ref NGF     DIRECTEUR GENERAL PME FONDERIE\nFiliale stratégique d'un Groupe bicentenaire spécialiste de l'équipement industriel, aujourd'hui acteur de référence dans la fabrication de pièces complexes en Fonte à graphite lamellaire ou sphéroïdale.\nPour de multiples applications elle conçoit, fabrique pour plus d'une centaine de clients européens des pièces en fonte en petites et moyenne séries pour la défense, les transports, la construction de machines, .\n\n Missions :\n Sur la base de la vision et des objectifs fixés par le Groupe, vous serez en charge de sa mise en œuvre au travers de la direction opérationnelle de la fonderie.\nResponsable du pilotage du site, vous serez le garant d'une part de la performance industrielle, financière et humaine (50p) et d'autre part de la satisfaction des clients, et de la compétitivité \nFonderie Schlumberger compte parmi les rares fonderies ind  \n\nProfils : \n    - Bac+ 5 ingénieur mécanicien ou métallurgiste\n    - Excellentes connaissances des procédés de fonderie, en forge, sidérurgie\n    - Pratique des outils et méthodes de la qualité : Lean,Kaizen\n    - Connaissance des processus de développement de pièces sous-traitées\n    -Pilotage d'un P & L \n    -Gestion du personnel\n    -Leadership\n    -Culture du résultat\n    -Anglais B2\n    -Allemand est un plus\n    -Excellent relationnel : relations clients\n\nPoste basé   à  Guebwiller (67)",
+      "dateCreation": "2026-12-07T23:08:32.520Z",
+      "dateActualisation": "2026-12-07T23:08:32.885Z",
+      "lieuTravail": {
+        "libelle": "68 - Guebwiller",
+        "latitude": 47.909245,
+        "longitude": 7.210887,
+        "codePostal": "68500",
+        "commune": "68112"
+      },
+      "romeCode": "M1301",
+      "romeLibelle": "Dirigeant / Dirigeante d'entreprise privée",
+      "appellationlibelle": "Président(e) Directeur(trice) Général(e)",
+      "entreprise": {
+        "nom": "CIMEM",
+        "description": "Cabinet CIMEM\nRecrutement de Cadres expérimentés et de cadres Dirigeants",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "10 An(s)",
+      "langues": [
+        {
+          "libelle": "Anglais",
+          "exigence": "E"
+        }
+      ],
+      "competences": [
+        {
+          "code": "300067",
+          "libelle": "Analyser, exploiter, structurer des données",
+          "exigence": "S"
+        },
+        {
+          "code": "300009",
+          "libelle": "Concevoir et piloter une politique de gestion des ressources humaines",
+          "exigence": "S"
+        },
+        {
+          "code": "300337",
+          "libelle": "Définir la stratégie financière d'une structure",
+          "exigence": "S"
+        },
+        {
+          "code": "300401",
+          "libelle": "Diriger et gérer un ensemble, une structure, une organisation",
+          "exigence": "S"
+        },
+        {
+          "libelle": "Mandataire social",
+          "exigence": "E"
+        },
+        {
+          "libelle": "Techniques de fonderie",
+          "exigence": "E"
+        },
+        {
+          "libelle": "Management Equipes",
+          "exigence": "E"
+        },
+        {
+          "libelle": "Gestion d'un P & L",
+          "exigence": "E"
+        }
+      ],
+      "salaire": {
+        "libelle": "Annuel de 70000.0 Euros à 90000.0 Euros"
+      },
+      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {
+        "nom": "CIMEM - M. PIERRE BOUCHER",
+        "coordonnees1": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217JSPH",
+        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217JSPH"
+      },
+      "agence": {},
+      "nombrePostes": 1,
+      "qualificationCode": "9",
+      "qualificationLibelle": "Cadre",
+      "codeNAF": "70.22Z",
+      "secteurActivite": "70",
+      "secteurActiviteLibelle": "Conseil pour les affaires et autres conseils de gestion",
+      "qualitesProfessionnelles": [
+        {
+          "libelle": "Faire preuve de leadership",
+          "description": "Capacité à mobiliser une équipe/des interlocuteurs et à les entraîner dans la poursuite d'un objectif partagé."
+        },
+        {
+          "libelle": "Organiser son travail selon les priorités et les objectifs",
+          "description": "Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser."
+        },
+        {
+          "libelle": "Avoir l'esprit d'équipe",
+          "description": "Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés."
+        }
+      ],
+      "trancheEffectifEtab": "0 salarié (n'ayant pas d'effectif au 31/12 mais ayant employé des salariés au cours de l'année de référence)",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217JSPH"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "35H/semaine\nTravail en journée"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
     {
       "id": "217HKMD",
       "intitule": "Directeur Général (H/F)",
@@ -114,7 +230,7 @@
       "intitule": "Assistant/ Assistante du Directeur général (H/F)",
       "description": "Au sein de la Direction générale, rattaché(e) au Directeur de cabinet, vous aurez pour mission de garantir la fluidité et la fonctionnalité de l'agenda, la qualité des déplacements, le traitement rigoureux des actes administratifs et la continuité des échanges avec les interlocuteurs internes et externes du Directeur général de l'Ecole Polytechnique.\n\nA ce titre, vous assurez les activités principales suivantes :\n - Assurer la gestion quotidienne d'un agenda complexe et à forte volumétrie, impliquant une coordination étroite avec le cabinet, les services de direction, les partenaires institutionnels et les tutelles.\n   - Planifier et/ou adapter la comitologie définie par le Directeur général.\n   - Organiser la logistique des réunions, rendez-vous et événements impliquant le DG: réservation de salles, transmission des informations d'accès, commandes de prestations (repas, pauses), accueil des invités, mise à disposition des documents de travail.\n   - Assurer l'interface avec le conducteur d'autorité du DG en anticipant les ajustements nécessaires à l'organisation de ses déplacements.\n   - Organiser les déplacements professionnels du Directeur Général en France comme à l'international.\n   - Assurer l'interface avec le secrétariat du Président de l'École polytechnique et d'IP Paris.\n   - Filtrer et organiser le traitement des courriers électroniques et des sollicitations adressées au Directeur général.\n   - Gérer l'ensemble du courrier entrant et sortant .\n   - Assurer le support administratif du cabinet : notes de frais, commandes de fournitures, gestion des congés.\n   - Un appui occasionnel peut être apporté aux membres du cabinet pour l'organisation de réunions ou d'autres tâche d'appui.\n   - Élaborer, relire et mettre en forme des documents administratifs ou institutionnels (correspondances, notes, relevés de décision, supports de présentation).\n   - Assurer le suivi opérationnel des actions ou décisions confiées par le Directeur Général.\n \n   Cette liste d'activités n'est ni limitative ni exhaustive ni contractuelle.\n   \n   Ce poste est à pourvoir à Palaiseau (Essonne) par voie de détachement ou par voie contractuelle.\n   \nVous bénéficierez des avantages suivants :\n * 25 jours de congés + 18 RTT\n * Télétravail (selon poste)\n * Remboursement du titre de transport : 75%\n * Services : restauration, bibliothèque, Musée, service postal, coiffeur\n * Santé : kinésithérapeute, ostéopathe gratuit\n * Équipements : piscine, courts de tennis, salle de sport... \n * Mutuelle prise en charge à 50%\n\nL'École polytechnique s'engage à un recrutement favorisant l'égalité, la diversité et l'inclusion. Toutes les candidatures sont étudiées sans aucune distinction.\n\nProfil:\nVous êtes titulaire d'un diplôme de l'enseignement supérieur et justifiez d'au moins 5 ans d'expérience dans des fonctions à responsabilités équivalentes, idéalement acquise au sein d'un environnement exigeant et dynamique. Une expérience dans le secteur de l'enseignement supérieur, de la recherche ou dans un contexte international serait un atout.\nPolyvalent(e), rigoureux(se) et réactif(ve), vous faites preuve de discrétion, d'adaptabilité et d'un grand sens du professionnalisme. Vous êtes en mesure de gérer efficacement la diversité des sollicitations et des interlocuteurs, tant internes qu'externes, et de faire preuve de discernement dans le traitement des situations rencontrées.\nLa maîtrise de l'anglais, à l'oral comme à l'écrit, est indispensable.",
       "dateCreation": "2026-12-04T09:49:23.234Z",
-      "dateActualisation": "2026-12-04T09:49:23.847Z",
+      "dateActualisation": "2026-12-08T13:26:05.339Z",
       "lieuTravail": {
         "libelle": "91 - Palaiseau",
         "latitude": 48.714495,
@@ -948,122 +1064,6 @@
       "contexteTravail": {
         "horaires": [
           "42H/semaine\nTravail selon un rythme irrégulier et des pics d'activité"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "216TNGQ",
-      "intitule": "Ref NGF     DIRECTEUR GENERAL PME FONDERIE (H/F)",
-      "description": "Ref NGF     DIRECTEUR GENERAL PME FONDERIE\nFiliale stratégique d'un Groupe bicentenaire spécialiste de l'équipement industriel, aujourd'hui acteur de référence dans la fabrication de pièces complexes en Fonte à graphite lamellaire ou sphéroïdale.\nPour de multiples applications elle conçoit, fabrique pour plus d'une centaine de clients européens des pièces en fonte en petites et moyenne séries pour la défense, les transports, la construction de machines, .\n\n Missions :\n Sur la base de la vision et des objectifs fixés par le Groupe, vous serez en charge de sa mise en œuvre au travers de la direction opérationnelle de la fonderie.\nResponsable du pilotage du site, vous serez le garant d'une part de la performance industrielle, financière et humaine (50p) et d'autre part de la satisfaction des clients, et de la compétitivité \nFonderie Schlumberger compte parmi les rares fonderies ind  \n\nProfils : \n    - Bac+ 5 ingénieur mécanicien ou métallurgiste\n    - Excellentes connaissances des procédés de fonderie, en forge, sidérurgie\n    - Pratique des outils et méthodes de la qualité : Lean,Kaizen\n    - Connaissance des processus de développement de pièces sous-traitées\n    -Pilotage d'un P & L \n    -Gestion du personnel\n    -Leadership\n    -Culture du résultat\n    -Anglais B2\n    -Allemand est un plus\n    -Excellent relationnel : relations clients\n\nPoste basé   à  Guebwiller (67)",
-      "dateCreation": "2026-11-23T23:27:15.748Z",
-      "dateActualisation": "2026-11-23T23:27:16.141Z",
-      "lieuTravail": {
-        "libelle": "68 - Guebwiller",
-        "latitude": 47.909245,
-        "longitude": 7.210887,
-        "codePostal": "68500",
-        "commune": "68112"
-      },
-      "romeCode": "M1301",
-      "romeLibelle": "Dirigeant / Dirigeante d'entreprise privée",
-      "appellationlibelle": "Président(e) Directeur(trice) Général(e)",
-      "entreprise": {
-        "nom": "CIMEM",
-        "description": "Cabinet CIMEM\nRecrutement de Cadres expérimentés et de cadres Dirigeants",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "10 An(s)",
-      "langues": [
-        {
-          "libelle": "Anglais",
-          "exigence": "E"
-        }
-      ],
-      "competences": [
-        {
-          "code": "300067",
-          "libelle": "Analyser, exploiter, structurer des données",
-          "exigence": "S"
-        },
-        {
-          "code": "300009",
-          "libelle": "Concevoir et piloter une politique de gestion des ressources humaines",
-          "exigence": "S"
-        },
-        {
-          "code": "300337",
-          "libelle": "Définir la stratégie financière d'une structure",
-          "exigence": "S"
-        },
-        {
-          "code": "300401",
-          "libelle": "Diriger et gérer un ensemble, une structure, une organisation",
-          "exigence": "S"
-        },
-        {
-          "libelle": "Mandataire social",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Techniques de fonderie",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Management Equipes",
-          "exigence": "E"
-        },
-        {
-          "libelle": "Gestion d'un P & L",
-          "exigence": "E"
-        }
-      ],
-      "salaire": {
-        "libelle": "Annuel de 70000.0 Euros à 90000.0 Euros"
-      },
-      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "nom": "CIMEM - M. PIERRE BOUCHER",
-        "coordonnees1": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/216TNGQ",
-        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/216TNGQ"
-      },
-      "agence": {},
-      "nombrePostes": 1,
-      "qualificationCode": "9",
-      "qualificationLibelle": "Cadre",
-      "codeNAF": "70.22Z",
-      "secteurActivite": "70",
-      "secteurActiviteLibelle": "Conseil pour les affaires et autres conseils de gestion",
-      "qualitesProfessionnelles": [
-        {
-          "libelle": "Faire preuve de leadership",
-          "description": "Capacité à mobiliser une équipe/des interlocuteurs et à les entraîner dans la poursuite d'un objectif partagé."
-        },
-        {
-          "libelle": "Organiser son travail selon les priorités et les objectifs",
-          "description": "Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser."
-        },
-        {
-          "libelle": "Avoir l'esprit d'équipe",
-          "description": "Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés."
-        }
-      ],
-      "trancheEffectifEtab": "0 salarié (n'ayant pas d'effectif au 31/12 mais ayant employé des salariés au cours de l'année de référence)",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216TNGQ"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "35H/semaine\nTravail en journée"
         ]
       },
       "entrepriseAdaptee": false,
@@ -2130,21 +2130,21 @@
       "employeurHandiEngage": false
     },
     {
-      "id": "210VMCF",
-      "intitule": "DIRECTRICE/DIRECTEUR GENERAL-E ADJOINT-E DES SERVICES (H/F)",
-      "description": "Directeur(trice) Général(e) Adjoint(e) des Services (DGA)\nCadre d'emplois des Attachés territoriaux (Catégorie A) ou Rédacteurs principaux expérimentés (Catégorie B) Poste à temps complet\nRejoignez Fay-aux-Loges\nSituée à 30 minutes d'Orléans et à 1h30 de Paris, la commune de Fay-aux-Loges (4 000 habitants) bénéficie d'un cadre de vie privilégié entre forêt d'Orléans, Loire et canal. Collectivité dynamique, elle compte 45 agents, 27 élus et dispose d'un budget d'environ 4 M€.\nDans le cadre du renforcement de son organisation et afin d'assurer la continuité du pilotage administratif de la commune, Fay-aux-Loges recrute son(sa) Directeur(trice) Général(e) Adjoint(e) des Services.\nCe poste constitue une opportunité professionnelle particulièrement enrichissante, avec une perspective d'évolution à court terme vers les fonctions de Directeur(trice) Général(e) des Services.\nPourquoi rejoindre Fay-aux-Loges ?\nUn poste à forte autonomie et à dimension stratégique.\n Des projets structurants pour le territoire.\nUne relation directe avec les élus et les partenaires locaux.\nUne perspective concrète d'évolution vers les fonctions de DGS.\nUne collectivité à taille humaine favorisant l'initiative et la proximité.\nVos missions\nSous l'autorité de la Directrice Générale des Services, ou directement du Maire en son absence, vous contribuez au suivi des dossiers à forts enjeux pour le développement du territoire, notamment en matière d'aménagement, de santé, d'accès aux services publics, de transition écologique et de recherche de financements.\nAccompagnement des élus et sécurisation des décisions\n- Conseiller et accompagner les élus dans leurs projets et prises de décision.\n- Assurer une veille juridique, réglementaire et financière.\n- Préparer, organiser et assurer le suivi des séances du Conseil municipal.\n- Sécuriser les actes administratifs et suivre les dossiers contentieux.\n- Alerter les élus sur les risques juridiques, techniques ou financiers.\nPilotage financier et recherche de financements\n- Participer à la préparation, à l'exécution et au suivi du budget communal.\n- Assurer le suivi financier des opérations d'investissement.\n- Rechercher, monter et suivre les dossiers de subventions auprès des partenaires institutionnels.\n- Participer à la gestion et au suivi de la dette en lien avec les organismes financiers et les services de l'État.\nConduite des projets stratégiques de la commune\n- Assurer le pilotage administratif, financier et réglementaire des projets structurants.\n- Accompagner le projet de maison de santé (gestion locative, relations avec les praticiens, suivi des baux et partenaires).\n- Conduire les opérations d'investissement de la collectivité.\n- Assurer la gestion des marchés publics : préparation des procédures, suivi des consultations et exécution administrative et financière.\n- Développer et entretenir les relations avec les partenaires institutionnels : Communauté de communes, Département, Région, État, PETR, etc.\nUrbanisme et aménagement du territoire\n- Piloter les procédures d'évolution du Plan Local d'Urbanisme (PLU).\n- Assurer les relations avec les bureaux d'études et prestataires.\n- Préparer et suivre les instances de concertation et les délibérations.\n- Veiller au respect des procédures réglementaires et au suivi administratif du dossier.\nManagement et organisation des services\n- Coordonner l'activité des services municipaux.\n- Participer à la gestion des ressources humaines et à l'application du statut de la fonction publique territoriale.\n- Accompagner les encadrants dans la gestion de leurs équipes.\n- Participer au dialogue social et à la conduite du changement.\n- Veiller à l'optimisation de l'organisation et des procédures internes.",
-      "dateCreation": "2026-07-06T17:23:36.622Z",
-      "dateActualisation": "2026-11-25T16:58:24.457Z",
+      "id": "214HTPN",
+      "intitule": "Directeur / Directrice générale des services territoriaux (H/F)",
+      "description": "Missions ou activités :\nDéterminer les conditions de faisabilité des objectifs politiques, évaluer les politiques mises en œuvre et apprécier les risques juridiques, Rh, et financiers.\nLe directeur général des services pilote la mise en œuvre des politiques publiques communales ainsi que la stratégie de gestion et d'optimisation des ressources.\nEn charge de la direction des services, vous pilotez l'organisation territoriale en cohérence avec les orientations politiques et stratégiques préalablement définies :\nFaire vivre le dialogue de gestion et assurer la bonne marche de l'administration :\n- Diriger les services municipaux ;\n- Animer le comité directeur (CODIR) et les réunions de cadres, déployer un management stimulant et responsabilisant ;\n- Organiser la fluidité de l'information et la transversalité entre les différents services municipaux ;\n- Impulser et faire vivre la méthode projet au sein de l'administration ;\n- Mettre à jour le projet d'administration et piloter sa mise en œuvre ;\n- Superviser et co-produire la politique de qualité de vie au travail ;\n- Superviser le pilotage RH et financier de la collectivité ;\n- Encadrer et planifier les ressources engagées pour la délivrance des services publics.\n Accompagner la mise en œuvre du projet politique :\n- Être une interface dynamique entre le projet politique de l'exécutif et les services municipaux ;\n- Garantir la mise en adéquation entre les ressources communales et le projet politique ;\n- Impulser puis superviser la mise en œuvre du projet politique par les services municipaux ;\n- Fournir les éléments d'éclairage et des conseils pour les arbitrages portés à Monsieur le Maire ;\n- Anticiper les risques et accompagner leur résolution ;\n- Superviser le suivi des conseils municipaux ;\n- Superviser la préparation budgétaire.\nInscrire la collectivité dans un réseau partenarial et dans un environnement mouvant :\n- Représenter la collectivité auprès des partenaires : communes voisines, Communauté de communes, Département, Région, services de l'Etat, chambres consulaires, autres institutions, associations, entreprises, etc. ;\n- Participer activement à un réseau de DGS ;\n- Mettre en perspective le fonctionnement de la collectivité par un benchmark régulier des dispositifs, procédures et politiques publiques mises en place par d'autres collectivités ;\n- Organiser une veille informationnelle sur les évolutions légales, économiques, politiques, sociales pour anticiper les impacts sur le fonctionnement de la collectivité",
+      "dateCreation": "2026-09-23T16:59:28.335Z",
+      "dateActualisation": "2026-12-08T09:45:46.387Z",
       "lieuTravail": {
-        "libelle": "45 - FAY-AUX-LOGES",
-        "latitude": 47.927263,
-        "longitude": 2.137887,
-        "codePostal": "45450",
-        "commune": "45142"
+        "libelle": "18 - SAINT-AMAND-MONTROND",
+        "latitude": 46.721404,
+        "longitude": 2.506876,
+        "codePostal": "18200",
+        "commune": "18197"
       },
-      "romeCode": "M1216",
-      "romeLibelle": "Secrétaire général / Secrétaire générale",
-      "appellationlibelle": "Adjoint / Adjointe au responsable des services généraux",
+      "romeCode": "K1422",
+      "romeLibelle": "Directeur général / Directrice générale d'établissement public",
+      "appellationlibelle": "Directeur(trice) générale des services territoriaux",
       "entreprise": {
         "nom": "MAIRIE",
         "entrepriseAdaptee": false
@@ -2154,103 +2154,67 @@
       "natureContrat": "Contrat travail",
       "experienceExige": "E",
       "experienceLibelle": "1 An(s)",
+      "formations": [
+        {
+          "codeFormation": "12534",
+          "domaineLibelle": "Aménagement territoire",
+          "niveauLibelle": "Bac+5 et plus ou équivalents",
+          "exigence": "E"
+        },
+        {
+          "niveauLibelle": "Bac+5 et plus ou équivalents",
+          "commentaire": "génie civil ou urbanisme",
+          "exigence": "E"
+        }
+      ],
+      "permis": [
+        {
+          "libelle": "B - Véhicule léger",
+          "exigence": "S"
+        }
+      ],
       "competences": [
         {
-          "code": "100118",
-          "libelle": "Fiscalité",
+          "code": "300009",
+          "libelle": "Concevoir et piloter une politique de gestion des ressources humaines",
           "exigence": "S"
         },
         {
-          "code": "300307",
-          "libelle": "Assurer la gestion administrative et financière d'une activité",
-          "exigence": "S"
-        },
-        {
-          "libelle": "Les marchés publics, l'urbanisme et le droit des",
-          "exigence": "S"
-        },
-        {
-          "libelle": "Les règles budgétaires, comptables et financière",
-          "exigence": "S"
-        },
-        {
-          "libelle": "Les techniques de rédaction administrative.",
-          "exigence": "S"
-        },
-        {
-          "libelle": "Les outils bureautiques et logiciels métiers",
-          "exigence": "S"
-        },
-        {
-          "libelle": "L'environnement institutionnel des collectivités",
-          "exigence": "S"
-        },
-        {
-          "libelle": "Le cadre juridique des actes administratifs.",
+          "code": "300337",
+          "libelle": "Définir la stratégie financière d'une structure",
           "exigence": "S"
         }
       ],
       "salaire": {
-        "commentaire": "Salaire selon expérience + prime",
-        "complement1": "Primes",
-        "complement2": "Téléphone mobile",
-        "listeComplements": [
-          {
-            "code": "1",
-            "libelle": "Primes"
-          },
-          {
-            "code": "3",
-            "libelle": "Téléphone mobile"
-          },
-          {
-            "code": "4",
-            "libelle": "Ordinateur portable"
-          },
-          {
-            "code": "7",
-            "libelle": "Complémentaire santé"
-          }
-        ]
+        "commentaire": "selon diplôme et expérience"
       },
       "dureeTravailLibelle": "35H/semaine\nTravail en journée",
       "dureeTravailLibelleConverti": "Temps plein",
       "alternance": false,
       "contact": {
-        "nom": "Agence France Travail ORLEANS EST",
-        "coordonnees1": "8 BOULEVARD EMILE BERNON",
-        "coordonnees2": "45800 Saint-Jean-de-Braye",
-        "coordonnees3": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/210VMCF"
+        "nom": "Agence France Travail SAINT AMAND MONTROND",
+        "coordonnees1": "34 RUE AUGUSTE ET CHARLES MORICAULT",
+        "coordonnees2": "18200 Saint-Amand-Montrond",
+        "coordonnees3": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/214HTPN"
       },
       "agence": {
-        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/210VMCF"
+        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/214HTPN"
       },
       "nombrePostes": 1,
+      "accessibleTH": false,
+      "deplacementCode": "3",
+      "deplacementLibelle": "Fréquents Zone départementale",
       "qualificationCode": "9",
       "qualificationLibelle": "Cadre",
       "codeNAF": "84.11Z",
       "secteurActivite": "84",
       "secteurActiviteLibelle": "Administration publique générale",
-      "qualitesProfessionnelles": [
-        {
-          "libelle": "Faire preuve de leadership",
-          "description": "Capacité à mobiliser une équipe/des interlocuteurs et à les entraîner dans la poursuite d'un objectif partagé."
-        },
-        {
-          "libelle": "Faire preuve de rigueur et de précision",
-          "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
-        },
-        {
-          "libelle": "Organiser son travail selon les priorités et les objectifs",
-          "description": "Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser."
-        }
-      ],
-      "trancheEffectifEtab": "20 à 49 salariés",
+      "trancheEffectifEtab": "200 à 249 salariés",
       "origineOffre": {
         "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/210VMCF"
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/214HTPN"
       },
-      "offresManqueCandidats": false,
+      "offresManqueCandidats": true,
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en journée"
@@ -2500,9 +2464,9 @@
     {
       "id": "217CHWL",
       "intitule": "Directeur Adjoint (H/F)",
-      "description": "L'Association d'Hygiène Sociale de Franche-Comté (AHS-FC) fondée en 1918 et reconnue d'utilité publique, est un acteur régional majeur de l'économie sociale et solidaire intervenant notamment dans le domaine du handicap, de l'action sociale et de la santé publique. Elle gère plus de 30 établissements et services et rassemble plus de 1000 salariés sur la région. Rejoindre l'AHS-FC, c'est intégrer une structure où l'humain est au coeur de chaque décision et où la solidarité n'est pas un vain mot, mais une action quotidienne.\nNous recrutons, pour notre DAME Aire Urbaine Doubs Centrale - Site ENVOL situé à Rougemont (25) :\nDirecteur.rice adjoint.e (H/F)\nCDI - Temps plein\nPoste à pourvoir à compter du 11/01/2026\nL'établissement accompagne 45 jeunes âgés de 3 à 20 ans en situation de handicap (Déficience intellectuelle, polyhandicap, TSA) selon différentes modalités dont de l'internat (365 jours), de semaine, de l'accueil de jour et dans le cadre de service d'accueil familial. L'établissement porte également un dispositif de répit auprès d'enfant en situation de handicap et relevant de mesure de protection de l'enfance. L'établissement est intégré au sein d'un Dispositif d'Accompagnement Médico-Educatif (DAME) AUDC qui est un dispositif intégré viasnt à mettre en synergie l'ensemble des moyens humains et institutionnels du territoire afin de répondre, dans une logique de parcours inclusif, aux besoins et attentes des enfants, adolescents et jeunes majeurs en situation de handicap.\nLes principales missions : Sous l'autorité du directeur du DAME à qui vous rendez compte régulièrement et en lien avec une cheffe de service, vous êtes responsable de l'établissement, de son bon fonctionnement et de son évolution. Vous êtes ainsi garant de la mise en oeuvre du projet d'établissement, d'une organisation performante visant la qualité et la continuité de l'accompagnement des enfants confiés dans une dynamique de projet à travers notamment les missions principales suivantes :\nMise en oeuvre, suivi et évaluation du projet d'établissement dans le respect du projet associatif et des objectifs du CPOM dont la transformation de l'offre à visée inclusive.\nEncadrement d'une cheffe de service placée sous votre autorité et animation, avec son appui, des équipes pluridisciplinaires de l'établissement (30 ETP au total).\nMaintien et développement d'un travail de proximité et de qualité avec les partenaires sur le territoire, notamment avec l'éducation Nationale et les partenaires oeuvrant dans l'insertion et la formation professionnelle des jeunes accompagnés.\nSupervision de la mise en oeuvre des obligations et outils de la loi 2002-2, 2005 en veillant notamment à garantir la participation et l'expression des personnes accueillies et de leur famille.\nElaboration, Mise en oeuvre et suivi de la politique de prévention des risques professionnels et mise en oeuvre et suivi de la conformité du site avec les différentes dispositions réglementaires en matière d'hygiène et de sécurité (ERP, légionnelle etc.)\nCe poste comporte la réalisation de périodes d'astreintes.",
+      "description": "L'Association d'Hygiène Sociale de Franche-Comté (AHS-FC) fondée en 1918 et reconnue d'utilité publique, est un acteur régional majeur de l'économie sociale et solidaire intervenant notamment dans le domaine du handicap, de l'action sociale et de la santé publique. Elle gère plus de 30 établissements et services et rassemble plus de 1000 salariés sur la région. Rejoindre l'AHS-FC, c'est intégrer une structure où l'humain est au coeur de chaque décision et où la solidarité n'est pas un vain mot, mais une action quotidienne.\n\nNous recrutons, pour notre DAME Aire Urbaine Doubs Centrale - Site ENVOL situé à Rougemont (25) :\nDirecteur.rice adjoint.e (H/F)\nCDI - Temps plein\nPoste à pourvoir à compter du 11/01/2026\n\nL'établissement accompagne 45 jeunes âgés de 3 à 20 ans en situation de handicap (Déficience intellectuelle, polyhandicap, TSA) selon différentes modalités dont de l'internat (365 jours), de semaine, de l'accueil de jour et dans le cadre de service d'accueil familial. L'établissement porte également un dispositif de répit auprès d'enfant en situation de handicap et relevant de mesure de protection de l'enfance. L'établissement est intégré au sein d'un Dispositif d'Accompagnement Médico-Educatif (DAME) AUDC qui est un dispositif intégré viasnt à mettre en synergie l'ensemble des moyens humains et institutionnels du territoire afin de répondre, dans une logique de parcours inclusif, aux besoins et attentes des enfants, adolescents et jeunes majeurs en situation de handicap.\nLes principales missions : Sous l'autorité du directeur du DAME à qui vous rendez compte régulièrement et en lien avec une cheffe de service, vous êtes responsable de l'établissement, de son bon fonctionnement et de son évolution. Vous êtes ainsi garant de la mise en oeuvre du projet d'établissement, d'une organisation performante visant la qualité et la continuité de l'accompagnement des enfants confiés dans une dynamique de projet à travers notamment les missions principales suivantes :\n-Mise en oeuvre, suivi et évaluation du projet d'établissement dans le respect du projet associatif et des objectifs du CPOM dont la transformation de l'offre à visée inclusive.\nEncadrement d'une cheffe de service placée sous votre autorité et animation, avec son appui, des équipes pluridisciplinaires de l'établissement (30 ETP au total).\n-Maintien et développement d'un travail de proximité et de qualité avec les partenaires sur le territoire, notamment avec l'éducation Nationale et les partenaires oeuvrant dans l'insertion et la formation professionnelle des jeunes accompagnés.\n-Supervision de la mise en oeuvre des obligations et outils de la loi 2002-2, 2005 en veillant notamment à garantir la participation et l'expression des personnes accueillies et de leur famille.\n-Elaboration, Mise en oeuvre et suivi de la politique de prévention des risques professionnels et mise en oeuvre et suivi de la conformité du site avec les différentes dispositions réglementaires en matière d'hygiène et de sécurité (ERP, légionnelle etc.)\n\nCe poste comporte la réalisation de périodes d'astreintes.\n\nLe profil : Professionnel(le) confirmé(e) diplômé(e) de niveau 6 ou de niveau 7, vous justifiez impérativement d'une expérience professionnelle significative de management au sein d'un ESMS, de préférence dans le secteur du handicap enfant et d'une très bonne connaissance de ce champ d'intervention. . Le fonctionnement d'un internat n'a pas de secret pour vous (gestion des astreintes, rythmes de vie collective, gestion de crise). Vous faites preuve d'un leadership bienveillant. Votre capacité d'écoute, de communication, votre sens de l'équité et votre stabilité émotionnelle font de vous un repère pour vos collaborateurs.\n\nRémunération : Conformément à la convention collective de 1966.",
       "dateCreation": "2026-12-01T15:24:24.418Z",
-      "dateActualisation": "2026-12-01T15:24:25.007Z",
+      "dateActualisation": "2026-12-08T09:28:37.128Z",
       "lieuTravail": {
         "libelle": "25 - Rougemont",
         "latitude": 47.479661,
@@ -2515,8 +2479,7 @@
       "appellationlibelle": "Directeur(trice) général(e) adjoint(e) établissement public",
       "entreprise": {
         "nom": "AHS-FC",
-        "description": "L'Association d'Hygiène Sociale de Franche-Comté (AHS-FC) fondée en 1918 et reconnue d'utilité publique, est un acteur régional majeur de l'économie sociale et solidaire intervenant notamment dans le domaine du handicap. Elle gère 36 établissements et rassemble 900 salariés.",
-        "entrepriseAdaptee": false
+        "description": "L'Association d'Hygiène Sociale de Franche-Comté (AHS-FC) fondée en 1918 et reconnue d'utilité publique, est un acteur régional majeur de l'économie sociale et solidaire intervenant notamment dans le domaine du handicap. Elle gère 36 établissements et rassemble 900 salariés."
       },
       "typeContrat": "CDI",
       "typeContratLibelle": "CDI",
@@ -2530,13 +2493,13 @@
           "exigence": "S"
         },
         {
-          "code": "300009",
-          "libelle": "Concevoir et piloter une politique de gestion des ressources humaines",
+          "code": "505524",
+          "libelle": "Assurer le suivi des réglementations en vigueur",
           "exigence": "S"
         },
         {
-          "code": "505524",
-          "libelle": "Assurer le suivi des réglementations en vigueur",
+          "code": "300009",
+          "libelle": "Concevoir et piloter une politique de gestion des ressources humaines",
           "exigence": "S"
         },
         {
@@ -2594,7 +2557,6 @@
         "origine": "1",
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217CHWL"
       },
-      "offresManqueCandidats": false,
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en journée",
@@ -4741,7 +4703,7 @@
       "intitule": "Infirmier Référent Chirurgie générale (F/H)",
       "description": "Qui sommes-nous ?\nBienvenue à l'Hôpital Privé Nancy-Lorraine !\nNé de la fusion entre la Polyclinique de Gentilly et la Clinique Ambroise Paré en octobre 2022, notre établissement regroupe plus de 900 professionnels de santé et offre près de 500 lits et places. Nous assurons la prise en charge de plusieurs activités chirurgicales et médicales : services de médecine polyvalente, de réanimation, de chimiothérapie ambulatoire, d'un pôle cancérologie, d'un parcours de soins spécifique en pathologie cardio-vasculaires, d'un SSR Cardiologique, d'un centre de dialyse et d'un service premiers soins &quot;MEDICA&quot;.\nDécouvrez les spécificités de notre établissement sur notre site : https://www.elsan.care/fr/hopital-prive-nancy-lorraine&gt;\nNotre santé autrement\nNos valeurs fondamentales façonnent chaque aspect de notre travail, plaçant l'humanité, l'innovation et la collaboration au cœur de tout ce que nous faisons :\n\nL'attention à l'autre : nous valorisons l'acte de soin comme une relation à l'autre ;\nLe lien social : nous offrons, à tous et partout, des soins de qualité innovants et humains ;\nL'esprit d'équipe : nous encourageons et entretenons la coopération des collaborateurs.\n\nUn poste pour quel service ?\nNotre service de Chirurgie recherche un Infirmier Référent (F/H) en CDI. Ce poste est basé à Nancy (54000).\nSous la responsabilité de la Cadre de santé du service, vous participer à l'organisation des soins ainsi que la qualité de prise en charge des patients.\nEt vos missions ?\nØ Organisation des soins: coordonner la prise en charge des patients de l'entrée à la sortie, gérer les flux des lits, anticiper les sorties, prioriser et accompagner l'équipe soignante, participer à la lutte contre les infections nosocomiales et organiser la répartition des soignants selon l'activité. Ø Organisation du service: relayer les informations et notes de services, assurer le suivi du matériel, superviser les traçabilités (chariot d'urgence, dispositifs médicaux, stupéfiants), les péremptions, les inventaires et les commandes pharmacie.\nØ Tutorat: accueillir et accompagner les nouveaux professionnels et les étudiants (planning des tuteurs, acquisition des compétences, bilan de stage, évaluations).\nØ Qualité et sécurité des soins: diffuser les protocoles et bonnes pratiques, participer au suivi du PAQS, aux audits, au suivi des FEI et à l'élaboration des protocoles de soins.\nØ Soutient opérationnel: apporter un appui clinique et organisationnel aux équipes et participer directement aux soins en cas de surcharge d'activité ou d'absentéisme imprévu.\nEt si on parlait des petits plus du poste ?\nØ Poste en CDI 35h semaine : du lundi au vendredi (statut agent de maîtrise)\nØ Salaire en fonction du profil\nØ Prime de fin d'année (correspondant 1.5 mois de salaire)\nØ Primes SEGUR 1 et 2\nØ Un très bon accueil dans l'équipe, avec le tutorat adéquate pour une prise de poste idéale\nØ Restaurant d'entreprise\nØ Un accès à l'offre CE\nØ Parking\nVotre profil ?Ø Vous êtes infirmier diplômé d'Etat (F/H)\nØ Maîtrise des protocoles, des procédures d'urgence, des dispositifs médicaux et des logiciels métiers\nØ Connaissance des règles d'hygiène, de sécurité, d'éthique et déontologie\nØ Qualités attendues: sens relationnel, rigueur et organisation, pédagogie, discrétion professionnelle, travail en équipe pluridisciplinaire, gestion du stress et de l'urgence, capacité à rendre compte\nSi vous souhaitez donner un nouvel élan à votre carrière, et rejoindre l'aventure « HPNL », n'hésitez plus et Postulez !\nNous menons une politique Diversité engagée. Afin de garantir l'équité de traitement et le respect de tous, tous nos postes sont ouverts aux personnes en situation de handicap.",
       "dateCreation": "2026-12-07T13:27:40.352Z",
-      "dateActualisation": "2026-12-07T13:27:40.706Z",
+      "dateActualisation": "2026-12-08T08:53:18.756Z",
       "lieuTravail": {
         "libelle": "54 - Nancy",
         "latitude": 48.682081,
@@ -4761,6 +4723,33 @@
       "natureContrat": "Contrat travail",
       "experienceExige": "E",
       "experienceLibelle": "5 An(s)",
+      "competences": [
+        {
+          "code": "121814",
+          "libelle": "Protocoles de soins",
+          "exigence": "S"
+        },
+        {
+          "code": "121815",
+          "libelle": "Apporter un appui technique au personnel",
+          "exigence": "S"
+        },
+        {
+          "code": "300449",
+          "libelle": "Expliquer et faire respecter les règles et procédures",
+          "exigence": "S"
+        },
+        {
+          "code": "300243",
+          "libelle": "Contrôler les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE)",
+          "exigence": "S"
+        },
+        {
+          "code": "300058",
+          "libelle": "Concevoir des protocoles de soins",
+          "exigence": "S"
+        }
+      ],
       "salaire": {
         "commentaire": "Selon profil"
       },
@@ -5501,7 +5490,7 @@
       "intitule": "DIRECTEUR DE BUSINESS UNIT H/F",
       "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nContexte et Enjeux du Poste\nDans le cadre de la réorganisation de nos activités, nous recherchons notre Directeur de Business Unit Pôle connectique.\n\n\nRattaché au Directeur Général et membre du Comité de Direction, vous définissez et déployez la stratégie commerciale et opérationnelle de votre entité. Vous disposez d'une large autonomie dans le pilotage de votre activité et êtes pleinement responsable de sa performance économique, tant en matière de développement du chiffre d'affaires que de rentabilité.\n\n\nMissions \nDéveloppement commercial\n\n\nDéfinir et piloter la stratégie de développement des comptes stratégiques (grossistes et enseignes de distribution), en France, principalement, et à l'export, en mobilisant les équipes commerciales pour renforcer les partenariats et assurer une croissance durable et rentable.\n\n\nDéfinition de l'offre\n\n\nConstruire et faire évoluer l'offre produits en s'appuyant sur les expertises complémentaires des équipes (sourcing, Supply Chain, R&D, Design, opérations, marketing, commerce).\n\n\nMarketing opérationnel et Digital\n\n\nPiloter la stratégie de promotion de l'offre auprès des réseaux de distribution et sur les canaux digitaux, en coordonnant les actions marketing et en garantissant la qualité des données produits.\n\n\nManagement\n\n\nEncadrer, fédérer et accompagner une équipe pluridisciplinaire de 25 collaborateurs, en favorisant leur engagement, leur montée en compétence et l'atteinte des objectifs collectifs.\n\n\nComité de Direction\n\n\nContribuer activement aux orientations stratégiques de l'entreprise et aux décisions clés qui accompagnent son développement et sa performance.\n\n- Parcours commercial confirmé en gestion de grands comptes et réseaux de distribution B2B / B2C.\n\n\n- Expertise en connectique ou biens techniques fortement appréciée.\n\n\n- Capacité reconnue à mobiliser, fédérer et accompagner des équipes pluridisciplinaires.\n\n\n- Tempérament opérationnel, sens du terrain, culture du résultat et vision stratégique transversale.\n\n\n- Maitrise de l'anglais.\n\n\n- Mobilité pour présences régulières sur le site de Vendée et déplacements auprès des grands comptes (France et ponctuellement Europe).\n\n\nCe que nous proposons\n\n\n- Rémunération (Fixe + Variable) entre 80 et 100 K€\n\n\n- Statut Cadre Dirigeant / Forfait jours\n\n\n- Véhicule de fonction + téléphone + ordinateur portable\n\n\n- Tickets restaurant : 9 € (60 % pris en charge par l'employeur)\n\n\n- Protection sociale : mutuelle prise en charge à 50 % et prévoyance conventionnelle\n\n\n- Prime annuelle sur les résultats du Groupe\n\n\nPourquoi nous rejoindre ?\nRejoindre ERARD, c'est intégrer une PME industrielle française ancrée dans son territoire.\n\n\nVous rejoindrez une organisation structurée offrant un accompagnement à la prise de poste adapté pour maîtriser rapidement nos enjeux opérationnels et prendre pleinement la mesure du périmètre.",
       "dateCreation": "2026-11-24T00:02:10.940Z",
-      "dateActualisation": "2026-11-26T09:35:06.591Z",
+      "dateActualisation": "2026-12-08T09:06:37.401Z",
       "lieuTravail": {
         "libelle": "38 - Chavanoz",
         "latitude": 45.777235,
@@ -5521,7 +5510,7 @@
       "typeContratLibelle": "CDI",
       "natureContrat": "Contrat travail",
       "experienceExige": "E",
-      "experienceLibelle": "1 An(s)",
+      "experienceLibelle": "10 An(s)",
       "competences": [
         {
           "code": "115028",
@@ -5675,6 +5664,53 @@
           "Déplacements professionnels"
         ]
       },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
+      "id": "9599135",
+      "intitule": "Directeur de Business Unit ESN/Conseil en Ingénierie  H/F",
+      "description": "Notre client :\n\nNotre client est est un acteur international spécialisé dans l'accompagnement des industriels des Life Sciences, avec une forte expertise autour de la qualité, de la conformité, de la qualification/validation et de l'ingénierie industrielle.\n\nIl travaille principalement avec de grands groupes pharmaceutiques, mais également avec des acteurs de taille plus modeste. Le groupe accompagne ses clients sur des sujets allant du renfort d'expertise et du support technique jusqu'à la prise en charge de périmètres industriels complets.\n\nIl recherche son futur Business Unit Belgique francophone H/F, qui compte environ 140 à 150 consultants\n\nVos missions :\n\nAvec un rôle très intrapreunarial, vos missions seront les suivantes :\n\n- Piloter le P&L et la performance globale de la BU\n- Manager et faire monter en puissance les Business Managers (un senior/coach et un junior)\n- Développer et fidéliser les grands comptes existants, principalement dans l'industrie pharmaceutique\n- Développer le foisonnement et identifier de nouvelles opportunités au sein des comptes\n- Structurer et vendre des projets forfaitaires et industriels d'ampleur\n- Développer les activités de centres de services et les offres à forte valeur ajoutée\n- Coordonner les activités avec la Project Unit afin de garantir la qualité du delivery\n- Animer les équipes et assurer la coordination entre les différentes fonctions de la BU\n- Participer directement au développement commercial et aux rendez-vous stratégiques\n- Accompagner la croissance de la BU tout en maintenant la qualité de service et la satisfaction client\n- Prendre en compte les spécificités locales de la Belgique, notamment sur les sujets RH, administratifs et la gestion du parc automobile\n\nLe périmètre comprend notamment 2 Business Managers, une équipe Talent Acquisition composée d'une personne expérimentée et d'une junior, les fonctions RH de proximité.\n\nLa Project Unit compte également 4 personnes, avec lesquelles le Directeur travaille de manière fonctionnelle sur les sujets de delivery et de développement des activités forfaitaires.\n\nRémunérations et avantages :\n\n- Rémunération annuelle fixe comprise entre 80KEUR et 100KEUR (selon profil)\n- Rémunération variable a 100% d'atteinte pouvant atteindre 50KEUR soit un package a 100% de 150kEUR annuelle sur 13.9 mois)\n- Possibilité a moyen terme d'association\n- Véhicule de fonction\n  \n Le profil recherché :\n\n- Le profil traditionnel serait un Directeur de BU / Directeur d'activité ayant déjà piloté ce type d'environnement dans l'industrie ou dans le monde du projet, avec une vraie maîtrise du time & material, des activités forfaitaires, de la gestion de comptes et du développement commercial.\n- Le profil « coup de coeur » serait davantage issu de l'industrie pharmaceutique, avec une expérience dans le pilotage de missions de validation d'usines, d'activités industrielles ou de grands projets, et une forte appétence pour le business et le management transversal.\n\nAu-delà du parcours, notre client recherche surtout un profil avec un véritable ADN entrepreneurial, très opérationnel et capable de mettre les mains dans le business.\n\nIl faut quelqu'un de pragmatique, autonome, débrouillard, capable d'arbitrer, de prendre des décisions et de faire avancer les sujets sans attendre.\n\nUne vraie capacité à structurer, organiser et développer une activité est indispensable, tout comme l'envie de manager et de fédérer les équipes.\n\nLocalisation attendue pour le profil :\n\n- Belgique francophone\n- Déplacements occasionnels en France et en Suisse selon les besoins de la gouvernance\n- Échanges réguliers avec les différentes directions et BU du groupe\n\nAvantages salariaux : Bureaux exceptionnels, Prévoyance santé, Ordinateur professionnel, Primes et intéressements, RTT, Team buildings, Téléphone pro, Véhicule de fonction",
+      "dateCreation": "2026-12-08T14:35:34.077Z",
+      "dateActualisation": "2026-12-08T14:35:34.077Z",
+      "lieuTravail": {
+        "libelle": "Belgique"
+      },
+      "romeCode": "M1303",
+      "romeLibelle": "Directeur / Directrice de filiale",
+      "appellationlibelle": "Directeur / Directrice de filiale",
+      "entreprise": {
+        "nom": "M&J TRUSTED PARTNERS"
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "5 An(s)",
+      "salaire": {
+        "libelle": "Annuel de 90000.0 Euros à 150000.0 Euros - VF / RTT ",
+        "commentaire": "VF / RTT "
+      },
+      "alternance": false,
+      "contact": {},
+      "nombrePostes": 1,
+      "qualificationCode": "9",
+      "qualificationLibelle": "Cadre",
+      "codeNAF": "70.22Z",
+      "secteurActivite": "70",
+      "secteurActiviteLibelle": "Conseil pour les affaires et autres conseils de gestion",
+      "origineOffre": {
+        "origine": "2",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9599135",
+        "partenaires": [
+          {
+            "nom": "TALENTPLUG",
+            "url": "http://app.mytalentplug.com/redirection.aspx?ojid=1dw0aHFHqgbe79qa+tOqFA==",
+            "logo": "https://www.francetravail.fr/logos/img/partenaires/talentplug80.png"
+          }
+        ]
+      },
+      "contexteTravail": {},
       "entrepriseAdaptee": false,
       "employeurHandiEngage": false
     },
@@ -6765,7 +6801,7 @@
       "intitule": "Chef de Projet Nouvelle Usine H/F",
       "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nMISSION :\n\n\nPiloter la conception, la construction et la mise en service de la nouvelle usine, dans le respect du planning, du budget et des exigences réglementaires et qualité, en assurant l'interface avec l'architecte, la maîtrise d'œuvre (MOE) et l'ensemble des parties prenantes internes et externes.\n\n\n1.Missions principales\n\n\n- Pilotage du planning global du projet - élaboration, suivi et mise à jour du planning directeur (études, autorisations, travaux, réception), coordination des jalons avec l'ensemble des intervenants. Le planning intègre l'ensemble du chantier : bâtiment, équipements et investissements machines, qualification/validation et organisation.\n\n\n-Recueil des besoins métiers et co-construction de l'organisation physique - animation de réunions avec l'ensemble des responsables de service (production, qualité, logistique, maintenance, HSE, R&D, industrialisation, IT) pour recueillir leurs contraintes, leurs volumes cibles et leur vision, et traduire ces éléments dans les scénarios d'implantation, de flux et de dimensionnement soumis à la direction et à l'architecte.\n\n\n-Relation avec l'architecte et la maîtrise d'œuvre (MOE) - interface privilégiée avec les architectes, bureaux d'études et la MOE, suivi des phases d'études (APS, APD, PRO, DCE), validation des livrables et arbitrage technique.\n\n\n-Gestion du budget et des marchés de travaux - élaboration et suivi du budget d'investissement, montage et pilotage des appels d'offres travaux, négociation et gestion des marchés/contrats avec les entreprises.\n\n\n- Gestion administrative du projet - suivi des autorisations administratives (permis de construire, dossier ICPE, etc.), gestion documentaire, respect des règles sécurité et environnement et conformité réglementaire et contractuelle.\n\n\n-Gestion des risques projet - identification, anticipation et traitement des risques liés au planning, au coût, à la qualité, à la sécurité et à la dimension environnementale du chantier.\n\n\n2.Fonctions détaillées\n\n\n- Élaborer et actualiser le planning directeur du projet, en cohérence avec l'objectif de mise en service de la nouvelle usine.\n\n\n- Piloter les réunions de chantier et de coordination avec l'architecte, la MOE, les bureaux d'études et les entreprises.\n\n\n- Suivre l'avancement des études (APS/APD/PRO/DCE) et valider les livrables techniques en lien avec les équipes internes concernées.\n\n\n- Construire, comparer et présenter à la direction les scénarios d'implantation et de flux (dimensionnement des zones, flux matières et personnes, stockage, utilités, évolutivité) issus des besoins métiers.\n\n\n- Consolider le cahier des charges fonctionnel du bâtiment et des équipements et en assurer la traçabilité jusqu'à la réception (matrice besoins / solutions retenues / arbitrages).\n\n\n- Établir avec la qualité l'analyse d'impact du transfert et piloter le plan de validation (qualifications QI/QO/QP des locaux, utilités et équipements, revalidation des procédés, mise à jour documentaire).\n\n\n- Piloter le plan d'investissement machines : chiffrage avec les métiers, consultations, commandes, suivi des délais fournisseurs, réception, installation et qualification.\n\n\n- Élaborer et suivre le plan de conduite du changement et de communication interne, et le plan de formation aux nouveaux postes et équipements en lien avec les RH.\n\n\n- Consolider dans un planning unique et détaillé les jalons bâtiment, équipements, qualité/validation, recrutement/formation et démarrage, et en assurer le reporting périodique à la direction.\n\n\n- Assurer la planification et le suivi de l'ensemble des processus règlementaires nécessaires de l'environnement DM pour changer et déménager les équipement",
       "dateCreation": "2026-10-23T01:03:11.520Z",
-      "dateActualisation": "2026-12-03T14:11:42.530Z",
+      "dateActualisation": "2026-12-08T09:00:20.968Z",
       "lieuTravail": {
         "libelle": "13 - Ciotat",
         "latitude": 43.173533,
@@ -6785,7 +6821,7 @@
       "typeContratLibelle": "CDI",
       "natureContrat": "Contrat travail",
       "experienceExige": "E",
-      "experienceLibelle": "1 An(s)",
+      "experienceLibelle": "5 An(s)",
       "competences": [
         {
           "code": "123969",
@@ -7346,7 +7382,7 @@
       "intitule": "Directeur d'usine (H/F)",
       "description": "\n\n            Le groupe Domino RH se distingue depuis 24 ans sur le marché des solutions RH. Pour nous, RH signifie Richesses Humaines. Nous considérons chaque personnalité comme une valeur ajoutée que nous accompagnons dans son parcours de vie professionnelle chez nos clients.\n\n\n\n Avec 850 collaborateurs permanents, 170 agences en France et à l'étranger et 315 MEUR de CA, nos activités travail temporaire et recrutement se structurent en 4 branches : tertiaire \" Staff \", médico-social \" Care \", BTP, Transport Logistique, Industrie \" Missions \" et deux cabinets de recrutement \" HC Resources \" et \" Nextep HR \". À cela s'ajoute une offre de diversification RH : portage salarial, formation, évaluation, management de transition.\n\n            \n\n            Pour un de nos clients grand groupe, nous recherchons un directeur d'usine en Isère.\n\nPlus spécifiquement, il s'agit d'une usine à taille humaine (moins de 50 salariés) produisant des emballages et isolants avec des lignes de production mécanisées\n\nVotre mission sera d'organiser, coordonner les ressources techniques et humaines nécessaires à la réalisation des résultats attendus et à la satisfaction des clients (qualité et délais de livraison). Vous serez aussi chargé de maintenir un bon climat social de l'usine. \n\n\n\n Le Directeur d'Usine à sa sous sa responsabilité, l'ensemble des activités opérationnelles du site : \n\n- Fonction Logistique \n\n- Fonction QHSE \n\n- Fonction Production / Maintenance \n\n- Fonction Industrialisation \n\n\n\nIl aura également le pilotage de la performance de 3 sites en France avec Directeur d'Usine respectifs directement rattachés. \n\n\n\nEn tant que DU du site en Isère, vos missions seront les suivantes : \n\n\n\n- Responsable de l'amélioration continue du site, \n\n- Propose et mets en oeuvre les plans de progrès de l'usine dans le cadre du budget alloué, les partage à l'encadrement et s'assure du respect des engagements pris,\n\n- Optimise la production, la maintenance, les achats dans le respect des délais, de la qualité et des objectifs budgétaires. S'attache à faire en sorte que les plannings de production et/ou de commercialisation soient honorés, que les équipements soient tenus en parfait état de fonctionnement, que le système d'information soit parfaitement renseigné, \n\n- Anime les instances représentatives du personnel du site et structure le dialogue social propre à sécuriser le personnel,\n\n- Participe à l'élaboration du budget du site et pilote les investissements retenus pour le site dans le cadre du budget défini,\n\n- Promeut en toute circonstance l'image du groupe, sa stratégie et ses valeurs.\n\n\n\nDans le pilotage des 3 sites, vos missions seront : \n\n- QHSE : veille au bon déploiement des politiques du Groupe sur l'ensemble des sites (formation, déploiement, suivi des procédures, analyse des accidents, investigation etc...)\n\n- Pilotage des activités de production : répartir les activités de production entre les sites (cohérence avec aspects techniques)\n\n- Management : manager et piloter les DU\n\n- Amélioration continue : participer à la stratégie technique, projets transversaux, projets d'amélioration de la sécurité, qualité...\n\n            \n\n            - Ecole d'ingénieur obligatoire\n\n- Minimum 10 ans d'expérience professionnelle dans l'environnement industriel, si possible dans l'industrie automobile. \n\n- Expérience en direction d'usine\n\n-       Leadership avéré auprès des équipes\n\n- Autonomie et rigueur, avec de solides qualités managériales\n\n- Connaissance de SAP, du système QHSE\n\n- Anglais courant \n\n        ",
       "dateCreation": "2026-09-02T12:18:11.549Z",
-      "dateActualisation": "2026-12-01T12:12:04.848Z",
+      "dateActualisation": "2026-12-08T12:12:00.897Z",
       "lieuTravail": {
         "libelle": "26 - Drôme"
       },
@@ -7383,7 +7419,7 @@
       "intitule": "Directeur d'usine (H/F)",
       "description": "\n\n            Le groupe Domino RH se distingue depuis 24 ans sur le marché des solutions RH. Pour nous, RH signifie Richesses Humaines. Nous considérons chaque personnalité comme une valeur ajoutée que nous accompagnons dans son parcours de vie professionnelle chez nos clients.\n\n\n\n Avec 850 collaborateurs permanents, 170 agences en France et à l'étranger et 315 MEUR de CA, nos activités travail temporaire et recrutement se structurent en 4 branches : tertiaire \" Staff \", médico-social \" Care \", BTP, Transport Logistique, Industrie \" Missions \" et deux cabinets de recrutement \" HC Resources \" et \" Nextep HR \". À cela s'ajoute une offre de diversification RH : portage salarial, formation, évaluation, management de transition.\n\n            \n\n            Pour un de nos clients grand groupe, nous recherchons un directeur d'usine en Isère.\n\nPlus spécifiquement, il s'agit d'une usine à taille humaine (moins de 50 salariés) produisant des emballages et isolants avec des lignes de production mécanisées\n\nVotre mission sera d'organiser, coordonner les ressources techniques et humaines nécessaires à la réalisation des résultats attendus et à la satisfaction des clients (qualité et délais de livraison). Vous serez aussi chargé de maintenir un bon climat social de l'usine. \n\n\n\n Le Directeur d'Usine à sa sous sa responsabilité, l'ensemble des activités opérationnelles du site : \n\n- Fonction Logistique \n\n- Fonction QHSE \n\n- Fonction Production / Maintenance \n\n- Fonction Industrialisation \n\n\n\nIl aura également le pilotage de la performance de 3 sites en France avec Directeur d'Usine respectifs directement rattachés. \n\n\n\nEn tant que DU du site en Isère, vos missions seront les suivantes : \n\n\n\n- Responsable de l'amélioration continue du site, \n\n- Propose et mets en oeuvre les plans de progrès de l'usine dans le cadre du budget alloué, les partage à l'encadrement et s'assure du respect des engagements pris,\n\n- Optimise la production, la maintenance, les achats dans le respect des délais, de la qualité et des objectifs budgétaires. S'attache à faire en sorte que les plannings de production et/ou de commercialisation soient honorés, que les équipements soient tenus en parfait état de fonctionnement, que le système d'information soit parfaitement renseigné, \n\n- Anime les instances représentatives du personnel du site et structure le dialogue social propre à sécuriser le personnel,\n\n- Participe à l'élaboration du budget du site et pilote les investissements retenus pour le site dans le cadre du budget défini,\n\n- Promeut en toute circonstance l'image du groupe, sa stratégie et ses valeurs.\n\n\n\nDans le pilotage des 3 sites, vos missions seront : \n\n- QHSE : veille au bon déploiement des politiques du Groupe sur l'ensemble des sites (formation, déploiement, suivi des procédures, analyse des accidents, investigation etc...)\n\n- Pilotage des activités de production : répartir les activités de production entre les sites (cohérence avec aspects techniques)\n\n- Management : manager et piloter les DU\n\n- Amélioration continue : participer à la stratégie technique, projets transversaux, projets d'amélioration de la sécurité, qualité...\n\n            \n\n            - Ecole d'ingénieur obligatoire\n\n- Minimum 10 ans d'expérience professionnelle dans l'environnement industriel, si possible dans l'industrie automobile. \n\n- Expérience en direction d'usine\n\n-       Leadership avéré auprès des équipes\n\n- Autonomie et rigueur, avec de solides qualités managériales\n\n- Connaissance de SAP, du système QHSE\n\n- Anglais courant \n\n        ",
       "dateCreation": "2026-09-01T12:12:04.075Z",
-      "dateActualisation": "2026-12-01T12:11:56.646Z",
+      "dateActualisation": "2026-12-08T12:11:55.226Z",
       "lieuTravail": {
         "libelle": "38 - Isère"
       },
@@ -7547,7 +7583,7 @@
       "intitule": "Responsable d'usine d'épuration des eaux (H/F)",
       "description": "Notre client situé à ORCHIES travaille dans le domaine de la collecte et du traitement des eaux usées.\nPourquoi rejoindre cette entreprise ?\nNotre client, une organisation à l'échelle humaine et leader de son secteur, offre des défis passionnants qui permettent à ses employés de s'épanouir pleinement.Quels défis captivants l'attendent dans votre rôle de mécanicien (F/H) ?\nRattaché(e) au Directeur du centre de travaux :\nEn tant que mécanicien (F/H), vous assurerez le bon fonctionnement des équipements par des interventions techniques variées et précises. Vous intervenait sur la maintenance de l'ensemble des pièces mécaniques relatives à la gestion de l'eau potable et de l'assainissement.\n\n- Exécuter des interventions de maintenance curative sur chantier et atelier en diagnostiquant et réparant des pompes et moteurs hydrauliques\n\n- Utiliser différentes techniques, telles que le tournage, sablage, usinage, fraisage et soudage, pour la réparation des équipements\n\n- Effectuer l'entretien régulier des machines de l'atelier, y compris les compresseurs, afin de garantir leur performance optimale\n\nVoici les détails de l'opportunité :\n- Contrat: Intérim\n- Durée: 3/mois\n- Salaire: 14.99 euros/heure\n\n\nEn nous rejoignant, vous bénéficierez des avantages Fast TT, incluant garantie de salaire, avantages sociaux et opportunités de formation, pour une expérience intérimaire exceptionnelle.",
       "dateCreation": "2026-12-02T08:55:01.887Z",
-      "dateActualisation": "2026-12-07T04:00:53.023Z",
+      "dateActualisation": "2026-12-08T04:01:50.158Z",
       "lieuTravail": {
         "libelle": "59 - Orchies",
         "codePostal": "59310",
@@ -7910,7 +7946,7 @@
       "intitule": "Chef de cour - Usine de Montluel (H/F)",
       "description": "Groupe cimentier français présent dans 12 pays, Vicat emploie près de 10 000 collaboratrices et collaborateurs et réalise un chiffre d'affaires consolidé de près de 4 milliards d'euros, dont 65 % à l'international.\n\nDans la lignée de Louis Vicat, inventeur du ciment artificiel en 1817, l'entreprise familiale, créée il y a 166 ans et résolument tournée vers l'avenir, développe une offre performante de matériaux, produits et services adaptée à l'évolution constante des métiers de la construction.\n\nCimenteries, carrières de granulats, centrales à béton, usines de produits de second œuvre : partout où il est implanté, le groupe Vicat s'attache au développement des territoires, de l'emploi local et au respect de l'environnement.\n\nGrâce à l'expertise technique, l'engagement et la passion de ses équipes, Vicat cultive, sur le long terme, des relations de confiance avec ses clients et partenaires. Contribuer aux évolutions dans l'art de construire avec nos clients, tel est l'objectif que nous visons tous les jours, sur tous les projets et tous les terrains.\n\nActeur reconnu de la transition énergétique et solidaire, et de l'économie circulaire, le Groupe agit pour un développement durable par des actions concrètes : axer notre R&D, nos investissements et nos process sur la décarbonation, diminuer nos consommations d'énergies, renforcer notre démarche d'économie circulaire, préserver la biodiversité et promouvoir l'égalité professionnelle, la diversité et l'inclusion sur nos lieux d'implantation, dans le respect des Objectifs de Développement Durable de l'ONU.\n\nVicat Matériaux Formulés, filiale du Groupe, est un acteur majeur de la chimie de la construction, spécialisé dans la production de mortiers industriels (carrelage, enduits de façade, mortiers de maçonnerie et spéciaux). \n\nAvec plus de 350 collaboratrices et collaborateurs répartis sur 7 sites industriels, 10 dépôts logistiques et le siège social situé à L'Isle-d'Abeau (38), Vicat Matériaux Formulés poursuit sa croissance et renforce son développement en s'appuyant sur l'innovation, la qualité et la proximité avec ses clients.\n\nDans le cadre de son développement, Vicat Matériaux Formulés recherche un Chef de Cour (H/F), basé(e) à Montluel (01).\n\nMissions : \n  Dans le respect des règles en vigueur en matière de Qualité, Sécurité et Environnement :\n- Organiser les flux de déplacements et de stationnement des véhicules de transport pénétrant sur le site, et des engins de manutention destinés aux opérations de logistique.\n- Gérer les chargements et déchargements au moyen de chariots élévateurs, des produits finis ou matières premières « palettisés ».\n- Contrôler les préparations, les chargements et les déchargements réalisés par d'autres membres de l'équipe.\n- Participer au rapport quotidien (reporting sur le fonctionnement de l'activité logistique)\n\nLe poste est rattaché au responsable d'exploitation du site.\n\nProfil\n          Niveau BEP / CAP.\n\n-       Expérience significative dans le domaine de la logistique, du transport et de la conduite des engins de manutention (une expérience en conduite de chariot double fourche ou de grosse capacité serait un plus).\n\n-       Pratique minimale mais indispensable de l'informatique, Excel (connaissance SAP serait un plus).\n\n-       Aptitude à la conduite des chariots élévateurs CACES 1/3/4/5.\n\n-       Rigueur.\n\n-       Autonomie.\n\n-       Autorité naturelle.\n\n-       Sens de la diplomatie.\n\n-       Esprit d'équipe et sens du service.\n\n-       Bonnes qualités relationnelles\nInformations complémentaires\n        Travail en journée « décalée », du lundi au vendredi, par épisode le samedi pour des opérations ponctuelles d'inventaire.\n        Logistique d'extérieur.\n        Basé à Montluel (01).\n        Poste à pourvoir rapidement.",
       "dateCreation": "2026-11-18T15:39:42.334Z",
-      "dateActualisation": "2026-12-04T21:46:16.112Z",
+      "dateActualisation": "2026-12-07T21:47:55.121Z",
       "lieuTravail": {
         "libelle": "01 - Montluel",
         "latitude": 45.853157,
@@ -7975,7 +8011,7 @@
         "origine": "1",
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216PKQX"
       },
-      "offresManqueCandidats": true,
+      "offresManqueCandidats": false,
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en horaires décalés"
@@ -8959,7 +8995,7 @@
       "intitule": "Responsable d'exploitation d'Usine de Traitement des Eaux (H/F)",
       "description": "Description du poste :\n\nVous avez une expérience en exploitation industrielle et souhaitez relever un nouveau défi dans le secteur de l'environnement ?\n\nNous recrutons pour le compte de notre client, acteur spécialisé dans la gestion des services liés à l'eau et à l'environnement, un chargé d'exploitation (H/F) en CDI pour son site de Saint-Laurent-du-Var.\n\nVéritable relais du Responsable d'Exploitation, vous jouez un rôle central dans le pilotage quotidien de la station de traitement des eaux. À la fois manager de terrain, référent technique et coordinateur des opérations, vous contribuez à garantir la performance des installations, la continuité de service et l'optimisation des process.\n\nUn poste à responsabilités, alliant management, expertise technique et amélioration continue.\n\nVOS MISSIONS\nRattaché(e) au Responsable d'Exploitation, vous participez activement à la gestion et à l'optimisation de l'ensemble des activités du site.\nPilotage de l'exploitation et performance des installations\nSuperviser le fonctionnement quotidien des différentes unités de traitement.\nAnalyser les données issues de la supervision, les résultats du laboratoire et les indicateurs de performance.\nÉlaborer et suivre les bilans d'exploitation périodiques.\nAjuster les paramètres de fonctionnement et définir les actions correctives nécessaires en cas de dysfonctionnement.\nIdentifier les axes d'amélioration techniques, énergétiques et économiques.\nParticiper aux études de développement, d'innovation et d'optimisation des procédés.\nManagement et coordination des équipes\nOrganiser, planifier et coordonner l'activité quotidienne des équipes d'exploitation.\nEncadrer et accompagner les collaborateurs dans la réalisation de leurs missions.\nVeiller à la bonne répartition des interventions et au respect des objectifs opérationnels.\nCoordonner les activités avec les équipes de maintenance et les différents services supports.\nAssurer le relais du Responsable d'Exploitation et prendre en charge ses fonctions en son absence.\nGestion technique et maintenance\nSuperviser le suivi des opérations de maintenance préventive et corrective.\nVeiller à la disponibilité et à la fiabilité des équipements.\nParticiper à la gestion des fournisseurs et au suivi des prestations.\nAssurer le suivi des activités sous-traitées et veiller à la bonne coordination des intervenants.\nContribuer à l'amélioration des méthodes et des procédures d'exploitation.\nQualité, sécurité et environnement\n\nDescription du profil :\n\nVOTRE PROFIL\nVous êtes issu(e) d'une formation Bac +2 à Bac +3 en électromécanique, génie des procédés, traitement des eaux ou domaine technique équivalent.\n\nVous justifiez d'au moins 5 ans d'expérience dans l'exploitation d'installations industrielles ou de traitement des eaux, idéalement avec une première expérience en coordination ou management d'équipe.\n\nVos compétences techniques :\n\nBonne maîtrise des procédés de traitement des eaux.\nConnaissance des procédés membranaires appréciée.\nCapacité à analyser des données d'exploitation et à piloter des indicateurs de performance.\nConnaissances des enjeux réglementaires environnementaux : ICPE, aspects et impacts environnementaux.\nSensibilité aux problématiques de gestion des équipements, de maintenance et d'efficacité énergétique.\nVos qualités personnelles :\n\nVous avez le sens des responsabilités et savez prendre des décisions.\nVous êtes organisé(e), rigoureux(se) et autonome.\nVous disposez de réelles aptitudes à l'encadrement et à l'animation d'équipe.\nVous savez gérer les priorités et faire face aux imprévus.\nVotre aisance relationnelle vous permet de travailler avec différents interlocuteurs.\nÀ noter : le poste implique un dispositif d'astreinte.\n\nCE QUE NOUS VOUS PROPOSONS\nContrat : CDI.\nLocalisation : Saint-Laurent-du-Var (06).\nUn poste à responsabilités au sein d'un site industriel dédié au traitement des eaux.\nUne fonction polyvalente associant management, expertise technique et pilotage de la performance.\nLa possibilité de contribuer à des projets d'amélioration et d'optimisation des installations.\nUne rémunération attractive selon profil et expérience.\nDes avantages complémentaires : 13e mois, primes, mutuelle, prévoyance et dispositifs d'épargne salariale.\nENVIE DE PRENDRE LES COMMANDES D'UNE EXPLOITATION ?\n\nVous souhaitez évoluer vers un poste alliant management, expertise technique et responsabilités opérationnelles ?\n\nVous avez envie de mettre votre expérience au service d'une activité essentielle à la préservation de l'environnement ?\n\nNous attendons votre candidature pour vous présenter cette belle opportunité professionnelle !",
       "dateCreation": "2026-11-15T03:26:03.118Z",
-      "dateActualisation": "2026-11-15T03:26:03.118Z",
+      "dateActualisation": "2026-12-08T03:22:13.207Z",
       "lieuTravail": {
         "libelle": "06 - Nice",
         "codePostal": "06000",
@@ -9257,6 +9293,134 @@
       "employeurHandiEngage": false
     },
     {
+      "id": "216CKHH",
+      "intitule": "Chargé de qualité usine (H/F)",
+      "description": "La Compagnie des Signaux renforce ses équipes et recrute un Chargé de qualité usine (H/F) en CDI, pour son site de Riom (63).\n\nRattaché au Responsable Qualité du site, vous intervenez en tant que Chargé de qualité au sein de l'équipe Qualité de l'l'usine de Riom composée de 10 personnes, afin de vous assurer de la conformité des produits livrés à la production interne ou chez les clients.\n\nVous principales missions incluent :\n- Définir, planifier et mettre en œuvre les activités de contrôle qualité (FAI, FAT, . ) en interne et avec le client, en collaboration avec les différents services \n- Garantir la conformité des produits et process aux exigences définies, et assurer le suivi des plans d'action jusqu'à leur résolution \n- Piloter le processus de gestion des non-conformités et des claims clients dans sa globalité, en garantissant la coordination des acteurs et l'efficacité du traitement \n- Animer les démarches de résolution de problèmes et participer aux actions d'amélioration continue\n- Assurer l'interface avec les équipes techniques en cas de problématiques liées au design ou aux procédés \n- Piloter le processus de dérogation : autoriser, formaliser et tracer l'acceptation des produits non conformes \n- Contribuer aux activités d'assurance qualité, notamment dans le cadre de la préparation et de la réalisation des audits \n\nModalités de travail : \n- Temps complet\n- Télétravail partiel possible (jusqu'à 2 jours par semaine)\n\nLocalisation du poste : \n- Au cœur de la Zone d'Activité Portes de Riom Sud : 32 avenue George Gershwin, 63200 Riom \n- Accès facilité : \n- En voiture depuis l'autoroute A71/A72 et la N9\n- En train depuis la gare Riom - Châtel-Guyon\n\nPourquoi nous rejoindre ?\n- Contribuer au développement d'un secteur d'avenir et participer à l'évolution d'un mode de transport plus durable et plus respectueux de l'environnement, répondant aux grands enjeux du XXIème siècle\n- Participer à ce marché de la signalisation ferroviaire en forte croissance dont la large palette de métiers qui le compose (Système, Hardware, Software, Communication, Cybersécurité, .) permet d'envisager nombre de parcours professionnels et d'expériences au service la sécurité et l'efficacité des transports\n- Evoluer au sein d'une entreprise responsable et engagée en faveur de grandes causes telles que la préservation de l'environnement (une entreprise qui s'engage à réduire de 100% ses propres émissions de CO2 d'ici à 2030, et d'ici à 2050 les émissions de CO2 de l'ensemble de sa chaîne de valeur), la diversité, l'égalité des chances et l'emploi des personnes en situation de handicap \n- Intégrer une entreprise bienveillante, à taille humaine et multiculturelle, qui prône un équilibre entre la vie professionnelle et la vie privée\n- Rejoindre un employeur qui décroche depuis 8 ans la labellisation HappyTrainees et dont le taux de recommandation des stagiaires et alternants s'élève à 90% en 2025\n- Bénéficier d'une politique de télétravail partiel, d'un plan de formation et d'un accompagnement de votre carrière dans l'objectif de développer vos compétences et de construire votre avenir professionnel",
+      "dateCreation": "2026-11-05T14:33:36.059Z",
+      "dateActualisation": "2026-12-08T17:48:34.812Z",
+      "lieuTravail": {
+        "libelle": "63 - Riom",
+        "latitude": 45.894005,
+        "longitude": 3.115169,
+        "codePostal": "63200",
+        "commune": "63300"
+      },
+      "romeCode": "H1502",
+      "romeLibelle": "Responsable qualité en industrie",
+      "appellationlibelle": "Responsable en qualité industrielle",
+      "entreprise": {
+        "nom": "COMPAGNIE DES SIGNAUX",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "5 An(s)",
+      "formations": [
+        {
+          "niveauLibelle": "Bac+5 et plus ou équivalents",
+          "exigence": "S"
+        }
+      ],
+      "langues": [
+        {
+          "libelle": "Anglais",
+          "exigence": "S"
+        },
+        {
+          "libelle": "Français",
+          "exigence": "S"
+        }
+      ],
+      "competences": [
+        {
+          "code": "124680",
+          "libelle": "Procédures de contrôle qualité",
+          "exigence": "S"
+        },
+        {
+          "libelle": "Normes IPCA-A610 & IPC-A620",
+          "exigence": "E"
+        },
+        {
+          "libelle": "SAP",
+          "exigence": "S"
+        },
+        {
+          "libelle": "Windows et Microsoft Office",
+          "exigence": "E"
+        },
+        {
+          "libelle": "Normes ISO-9001 (ISO 22163 serait un plus)",
+          "exigence": "E"
+        },
+        {
+          "libelle": "Expérience en industrie",
+          "exigence": "E"
+        }
+      ],
+      "salaire": {
+        "commentaire": "A négocier",
+        "complement1": "CSE",
+        "complement2": "Restauration",
+        "listeComplements": [
+          {
+            "code": "9",
+            "libelle": "CSE"
+          },
+          {
+            "code": "8",
+            "libelle": "Restauration"
+          },
+          {
+            "code": "7",
+            "libelle": "Complémentaire santé"
+          }
+        ]
+      },
+      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {},
+      "agence": {},
+      "nombrePostes": 1,
+      "deplacementCode": "1",
+      "deplacementLibelle": "Jamais Zone départementale",
+      "qualificationCode": "9",
+      "qualificationLibelle": "Cadre",
+      "codeNAF": "27.90Z",
+      "secteurActivite": "27",
+      "secteurActiviteLibelle": "Fabrication d'autres matériels électriques",
+      "qualitesProfessionnelles": [
+        {
+          "libelle": "Organiser son travail selon les priorités et les objectifs",
+          "description": "Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser."
+        },
+        {
+          "libelle": "Avoir l'esprit d'équipe",
+          "description": "Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés."
+        },
+        {
+          "libelle": "Faire preuve de rigueur et de précision",
+          "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
+        }
+      ],
+      "trancheEffectifEtab": "250 à 499 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216CKHH"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "35H/semaine\nTravail en journée"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
       "id": "9426369",
       "intitule": "Conducteur d'usine d'Eau potable (H/F/D)",
       "description": "Vous êtes sensible aux enjeux environnementaux et souhaitez contribuer à la préservation de la ressource en eau ? Vous recherchez une entreprise à taille humaine, engagée dans des missions de service public et portée par des valeurs fortes de proximité, de transparence, de qualité et d'ancrage territorial ?\nNotre client spécialisé dans la gestion et le traitement de l'eau recherche dans le cadre de son développement un(e) Conducteur d'Usine d'eau potable :\nVotre mission :\nRattaché(e) au Responsable d'Usine et sein d'une équipe de 3 personnes, vous participez à la production d'eau potable en quantité et en qualité dans le respect des réglementations en vigueur. Vous assurez la conduite des unités de production d'eau potable et la gestion des ressources, dans le cadre des objectifs définis.\nPrincipales activités :\nRéaliser les opérations de pilotage des unités de production d'eau potable et de surpression (prélèvements, analyses, réglages, etc.).\nGérer les ressources : suivi de la qualité des eaux brutes et choix des ressources à utiliser.\nGérer les ventes en eau, les secours en eau et les niveaux de réservoir.\nMaîtriser la qualité de l'eau produite (conduite des procédés physico-chimiques, métrologie, etc.).\nRéaliser les campagnes de relevés des niveaux de nappes, et participer aux réunions d'analyse hydrogéologique des données.\nConsulter les données des outils de pilotage (Supervision, bilans, etc.) et alerter en cas d'écarts.\nGérer les alarmes et défauts.\nSuivre les lavages des réservoirs et des ouvrages du process, assurer les opérations préparatoires et contrôler les opérations sous-traitées.\nRéaliser des opérations de maintenance et d'entretien des installations : maintenance préventive et curative des installations (électriques, pneumatiques, hydrauliques, mécaniques, télégestion) :\nDiagnostic de pannes\nRéalisation de travaux de dépannage\nGraissage, vidange\nIntervention mécanique\nRéaliser les opérations de maintenance prévues dans le cadre du programme annuel de renouvellement du matériel.\nParticiper à la gestion de l'approvisionnement des réactifs chimiques (soude, acide, javel).\nParticiper à la maîtrise des coûts d'exploitation (bilans techniques, tableaux de bord), et au suivi et mise à jour des documents qualité.\nAssurer les astreintes sur les installations de production en roulement avec les salariés de l'équipe.\nLes avantages :\n36 jours de congés payés\n20 jours de RTT\nHoraires de journée : 8h-12h/13hh\nPrime d'astreinte\nTitre restaurant (dont 7.32 de participation de l'entreprise)\nMutuelle et prévoyance\nIntéressement et participation\nAvantages CSE (chèques vacances, sport, culture)\nStatut : Technicien\nConditions de travail et avantages :\n27 à 36K avec voiture de service\nTitres restaurants à 12,20€ dont 7,32€ de participation employeur\nMutuelle & Prévoyance\nIntéressement & participation\nAvantages CSE (chèques vacances, sport, culture, ...)\nStatut : Technicien\nHoraires de travail : 08hh00 / 13hh00\n36 jours de congés payés ( pour une année pleine ) + 20 jours de repos\nPoste soumis à l'astreinte (prime astreinte)\nRejoignez une entreprise engagée\nEn intégrant cette entreprise, vous participerez au développement et à la modernisation d'infrastructures essentielles au service des citoyens et à la préservation de l'environnement. Vous évoluerez dans un environnement technique stimulant, au sein d'une structure à taille humaine qui valorise l'expertise, l'initiative et l'engagement de chacun.\nSAMSIC, société socialement responsable, s'engage au quotidien pour l'emploi des personnes en situation de handicap.",
@@ -9331,95 +9495,6 @@
         ]
       },
       "contexteTravail": {},
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "216ZGDK",
-      "intitule": "RESPONSABLE PRODUCTION (H/F)",
-      "description": "L'entreprise est spécialisée dans la découpe de viandes de volailles.\n\nVOS MISSIONS :\n- Manager et accompagner les équipes, assurer le suivi de la fabrication\n-Intervenir en renfort de votre équipe sur l'opérationnel en fonction des besoins.\n-Garantir le respect des impératifs de qualité, d'hygiène et de sécurité.\n-Réaliser et ajuster le planning de l'équipe et de l'atelier au quotidien.\n-Remonter les informations relatives à l'activité de l'entreprise.\n\nVOTRE PROFIL :\n- Formation en agroalimentaire ou expérience significative en production\n- Expérience en management d'équipe\n- Connaissance des normes d'hygiène et de sécurité\n- Sens de l'organisation, réactivité et leadership\n- Capacité à travailler sur le terrain\n\nAUTRE INFORMATION :\n- CDI après une période d'intérim.\n- Rémunération selon profil",
-      "dateCreation": "2026-11-30T08:29:28.927Z",
-      "dateActualisation": "2026-11-30T08:29:29.398Z",
-      "lieuTravail": {
-        "libelle": "32 - Seissan",
-        "latitude": 43.492716,
-        "longitude": 0.591903,
-        "codePostal": "32260",
-        "commune": "32426"
-      },
-      "romeCode": "K2316",
-      "romeLibelle": "Responsable d'usine de production d'eau potable",
-      "appellationlibelle": "Responsable d'usine de production d'eau potable",
-      "entreprise": {
-        "nom": "JOB & Vous",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "MIS",
-      "typeContratLibelle": "Intérim - 6 Mois",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "6 Mois",
-      "competences": [
-        {
-          "code": "100015",
-          "libelle": "Cadre réglementaire environnemental",
-          "exigence": "S"
-        },
-        {
-          "code": "300243",
-          "libelle": "Contrôler les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE)",
-          "exigence": "S"
-        },
-        {
-          "code": "105456",
-          "libelle": "Identifier des non-conformités",
-          "exigence": "S"
-        },
-        {
-          "code": "108770",
-          "libelle": "Vérifier le fonctionnement des équipements et des installations, identifier les anomalies et les actions préventives ou correctives",
-          "exigence": "S"
-        }
-      ],
-      "salaire": {
-        "libelle": "Mensuel de 2000.0 Euros à 2700.0 Euros"
-      },
-      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {},
-      "agence": {},
-      "nombrePostes": 1,
-      "qualificationCode": "4",
-      "qualificationLibelle": "Ouvrier qualifié (P3,P4,OHQ)",
-      "codeNAF": "78.20Z",
-      "secteurActivite": "78",
-      "secteurActiviteLibelle": "Activités des agences de travail temporaire",
-      "qualitesProfessionnelles": [
-        {
-          "libelle": "Faire preuve de leadership",
-          "description": "Capacité à mobiliser une équipe/des interlocuteurs et à les entraîner dans la poursuite d'un objectif partagé."
-        },
-        {
-          "libelle": "Faire preuve de rigueur et de précision",
-          "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
-        },
-        {
-          "libelle": "Organiser son travail selon les priorités et les objectifs",
-          "description": "Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser."
-        }
-      ],
-      "trancheEffectifEtab": "50 à 99 salariés",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216ZGDK"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "35H/semaine\nTravail en journée"
-        ]
-      },
       "entrepriseAdaptee": false,
       "employeurHandiEngage": false
     },
@@ -11115,11 +11190,78 @@
       "employeurHandiEngage": true
     },
     {
+      "id": "217KSDS",
+      "intitule": "Directeur/Responsable de la qualité (F/H)",
+      "description": "Quelle influence exercerez-vous en tant qu'Assistant(e) contrôleur qualité (F/H) ?\nVous garantissez la conformité des processus opérationnels et accompagnez les équipes dans le déploiement des exigences qualité et sécurité sur le terrain \nVous réalisez des audits internes en atelier et en entrepôt afin d'évaluer l'application des procédures relatives aux EPI à la consignation et au stockage\nVous mettez à jour simplifiez et formalisez les procédures modes opératoires et consignes de sécurité applicables aux postes de travail \nVous identifiez les écarts analysez leurs causes avec les équipes opérationnelles et pilotez la mise en œuvre des actions correctives \nVous contrôlez l'actualisation des registres obligatoires relatifs aux habilitations aux CACES aux vérifications périodiques et aux accueils sécurité\n Vous sensibilisez les opérateurs et opératrices ainsi que les responsables d'équipe aux exigences de la norme ISO 45001\n\nEt voici les modalités de l'offre :\n- Contrat: CDD\n\n- Durée: 3/mois\n\n- Salaire: 32000 euros/an à plus selon profil",
+      "dateCreation": "2026-12-08T16:32:42.106Z",
+      "dateActualisation": "2026-12-08T16:32:42.339Z",
+      "lieuTravail": {
+        "libelle": "34 - Saint-Jean-de-Védas",
+        "latitude": 43.575676,
+        "longitude": 3.826933,
+        "codePostal": "34430",
+        "commune": "34270"
+      },
+      "romeCode": "H1502",
+      "romeLibelle": "Responsable qualité en industrie",
+      "appellationlibelle": "Directeur / Directrice qualité en industrie",
+      "entreprise": {
+        "nom": "RANDSTAD",
+        "description": "Chez Randstad, nous croyons que chaque emploi est une opportunité pour un talent de réaliser son potentiel . Notre mission consiste à accompagner les candidats à trouver leur place dans le monde du travail . CDI , CDD, intérim ? Nous sommes là !\n\nDe par nos compétences en Tertiaire & Services, nous sommes en mesure de trouver les meilleurs talents pour les entreprises.",
+        "logo": "https://api.francetravail.fr/exp-rechercheoffre/v1/logo-entreprise/l0Rt2BWxYEI1lep85WWYIHEZ2q2uSJlm",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDD",
+      "typeContratLibelle": "CDD - 3 Mois",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "3 An(s)",
+      "formations": [
+        {
+          "codeFormation": "31664",
+          "domaineLibelle": "Qualité gestion industrielle",
+          "niveauLibelle": "Bac+2 ou équivalents",
+          "exigence": "E"
+        }
+      ],
+      "salaire": {
+        "libelle": "Annuel de 32000.0 Euros"
+      },
+      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {
+        "nom": "RANDSTAD - Mme Valerie BONNET",
+        "coordonnees1": "https://www.randstad.fr/offre/001-750-R000223_01R/A?utm_medium=jobboard_organic&utm_source=france-travail&utm_campaign=offres",
+        "urlPostulation": "https://www.randstad.fr/offre/001-750-R000223_01R/A?utm_medium=jobboard_organic&utm_source=france-travail&utm_campaign=offres"
+      },
+      "agence": {},
+      "nombrePostes": 1,
+      "qualificationCode": "6",
+      "qualificationLibelle": "Employé qualifié",
+      "codeNAF": "78.20Z",
+      "secteurActivite": "78",
+      "secteurActiviteLibelle": "Activités des agences de travail temporaire",
+      "trancheEffectifEtab": "100 à 199 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217KSDS"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "35H/semaine\nTravail en journée"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
       "id": "217HHNS",
       "intitule": "Directeur(trice) R&D F/H",
       "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nNotre ambition : transformer les avancées technologiques en solutions qui changent la chirurgie.\n\n\nDans ce cadre, nous cherchons notre futur(e) Directeur(trice) R&D pour prendre les commandes de projets de développement produits et industriels ambitieux en implants orthopédiques, instrumentation, navigation et robotique chirurgicale.\n\n\nVotre mission : piloter, innover, impulser !\n\n\nMembre du Comité de Direction, vous donnez le cap et transformez les idées en réalisations concrètes:\n\n\n- transformer la roadmap en projets concrets et en résultats ;\n\n- piloter des projets R&D à forts enjeux, de la conception à la mise sur le marché ;\n\n- accélérer nos développements en robotique chirurgicale ;\n\n- fédérer et faciliter la collaboration entre R&D, Production, Qualité et Réglementaire ;\n\n- embarquer et faire grandir une équipe d'ingénieurs, de techniciens et d'experts.\n\nIngénieur(e) de formation, vous avez déjà piloté une équipe R&D dans des environnements industriels à haut niveau d'exigence, de traçabilité et de maîtrise des risques.\n\n\nVotre expérience idéale :\n\n\n- expérience confirmée en management d'équipes R&D et de projets multidisciplinaires ;\n\n- expérience des dispositifs médicaux de classe III ;\nmaîtrise du développement, de la validation et de l'industrialisation de produits à fortes contraintes réglementaires ;\n\n- une expérience en orthopédie, robotique ou environnement chirurgical serait un vrai plus ;\n\n- anglais professionnel indispensable.\n \n\n\nVous aimez la technologie, l'industrie et les défis qui ne sont pas déjà écrits ?\n\n\nRejoignez le mouvement !",
       "dateCreation": "2026-12-05T00:02:03.946Z",
-      "dateActualisation": "2026-12-07T08:43:59.480Z",
+      "dateActualisation": "2026-12-08T00:02:15.248Z",
       "lieuTravail": {
         "libelle": "26 - Valence",
         "latitude": 44.933273,
@@ -11133,14 +11275,13 @@
       "entreprise": {
         "nom": "AMPLITUDE SAS",
         "description": "Fondée en 1997 à Valence, Amplitude est un leader mondial de la conception, du développement et de la fabrication d'implants orthopédiques.\n\n\nNous proposons une large gamme d'implants pour le genou et la hanche, ainsi que des solutions personnalisées pour répondre aux besoins spécifiques de chaque patient.\n\n\nPrésente sur l'ensemble des continents, Amplitude s'appuie sur une o",
-        "logo": "https://api.francetravail.fr/exp-rechercheoffre/v1/logo-entreprise/8b61b321-50d1-46e2-aa07-1d0fec6aff3f",
-        "entrepriseAdaptee": false
+        "logo": "https://api.francetravail.fr/exp-rechercheoffre/v1/logo-entreprise/8b61b321-50d1-46e2-aa07-1d0fec6aff3f"
       },
       "typeContrat": "CDI",
       "typeContratLibelle": "CDI",
       "natureContrat": "Contrat travail",
       "experienceExige": "E",
-      "experienceLibelle": "1 An(s)",
+      "experienceLibelle": "5 An(s)",
       "salaire": {
         "libelle": "Annuel de 90000.0 Euros à 100001.0 Euros"
       },
@@ -11164,7 +11305,6 @@
         "origine": "1",
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217HHNS"
       },
-      "offresManqueCandidats": false,
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en journée"
@@ -11930,7 +12070,7 @@
       "intitule": "Directeur Etudes (H/F)",
       "description": "Dans le cadre de notre structuration et pour supporter notre croissance, nous recherchons, un(e) Directeur/trice d'Études (F/H), au sein de notre agence de Villeurbanne (69). \n\nEn tant que garant de l'ensemble de la phase de conception sur nos projets Clés en Mains de bâtiments complexes, vous pilotez la conception technique TCE en lien avec l'ensemble des équipes Etudes associées. Travaillant en en étroite collaboration avec les Directeurs de Projets et les équipes Travaux, vous assurez la bonne interface entre les attentes du client et la réalité technique du projet.\n\nImpliqué(e) de la phase de conception à la réalisation, vos missions seront de :\n\n * Participer aux phases montages d'offres et de chiffrage des projets,\n * Définir, avec une équipe de spécialistes, les orientations techniques du projet,\n * Piloter la conception et définir un référentiel technique commun,\n\n * Identifier, évaluer et piloter les risques techniques liés aux études, avec le soutien du PMO régional,\n * Coordonner les interlocuteurs internes et externes et assurer le suivi des livrables (qualité/coût/délais),\n * Garantir la continuité entre conception et exécution jusqu'à la livraison du projet et s'assurer du respect des normes et des objectifs de performance,\n * Capitaliser les retours d'expérience et proposer des solutions innovantes dans une logique de veille technologique continue.\n\n\nIngénieur(e) de formation (Bac+5), vous justifiez d'au moins 10 ans d'expérience en ingénierie ou en entreprise générale, avec une solide maîtrise du pilotage d'études techniques pluridisciplinaires sur des projets de bâtiments avec des lots techniques complexes. \n\nVotre leadership, votre rigueur et votre sens du collectif font de vous un pilier pour structurer et animer les équipes projet. La connaissance des environnements TCE, la pratique de la gestion analytique, ainsi qu'un bon niveau d'anglais sont des atouts pour réussir à ce poste.",
       "dateCreation": "2026-11-21T16:39:18.119Z",
-      "dateActualisation": "2026-11-23T08:47:05.418Z",
+      "dateActualisation": "2026-12-07T21:46:21.436Z",
       "lieuTravail": {
         "libelle": "69 - Lyon 1er Arrondissement",
         "latitude": 45.767688,
@@ -11984,7 +12124,7 @@
         "origine": "1",
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216SBSW"
       },
-      "offresManqueCandidats": false,
+      "offresManqueCandidats": true,
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en journée"
@@ -13427,119 +13567,6 @@
       "employeurHandiEngage": false
     },
     {
-      "id": "215LVPB",
-      "intitule": "Directeur de Région (H/F)",
-      "description": "Un groupe leader sur son secteur recrute en CDI !\n\nNotre client est un acteur incontournable et référent sur le marché de la vente et de la location de matériel de manutention et de levage.\nPorté par une très forte dynamique de croissance en Région centre France, il structure son organisation et recherche son Directeur de Région (H/F).\n\nVéritable patron de votre périmètre, vous prenez les commandes de 3 sites clés (Tremblay en France, Maurepas et Orléans).\n\nVous alliez excellence opérationnelle, pilotage financier, conquête commerciale et management d'équipes pluri-disiplinaires pour accompagner cette forte progression.\n\nRattaché(e) au Directeur Commercial Adjoint du groupe, vous pilotez l'activité dans toutes ses dimensions :\n- Gestion des 3 Centres de Profit : Responsable des comptes de résultat, vous suivez les indicateurs de performance, optimisez la rentabilité de la location/vente, garantissez une gestion rigoureuse des budgets et rendez compte à votre direction.\n\n- Pilotage Commercial et Stratégique : Vous assumez également le rôle de Chef des Ventes. Vous managez et animez les équipes commerciale sur le terrain. Vous pilotez en direct les comptes stratégiques et impulsez la dynamique de croissance sur la région.\n\n- Management : Au-delà de la force commerciale composée de 9 personnes, vous managez également le Responsable d'Exploitation, 3 fonctions support et une cinquantaine de personnes au niveau technique. Vous veillez à la cohésion, à la sécurité et à la montée en compétences des équipes sur les 3 sites.\n\n- Satisfaction clients : Vous êtes le garant d'une qualité de service irréprochable, particulièrement sur le site embarqué où la proximité et la réactivité avec le client industriel sont des enjeux quotidiens.\n\nPackage salarial et conditions de travail :\n- Statut cadre avec forfait de 218 jours\n- Véhicule de fonction\n- Rattachement au site de Tremblay en France\n- Package salarial de 95 à 115 K€ annuels (en fonction du profil) comprenant :\n                  - Salaire fixe\n                  - Commissions\n                  -  Participation aux bénéfices\n\nPour réussir sur ce poste complet, vous devez impérativement justifier d'une expérience réussie en direction de centre de profit, idéalement acquise dans le secteur de la manutention, du levage, ou de l'environnement industriel/technique.\n\nVotre profil :\n- De formation ingénieur : Vous justifiez de 5 ans d'expérience opérationnelle avec une forte fibre business.\n- De formation universitaire / École de Commerce : Vous bénéficiez d'au moins 5 ans d'expérience dans des fonctions similaires (direction multisites de centres de profit)\n\nLe point non négociable : au delà de votre forte appétence commerciale et de votre rigueur de gestionnaire, vous possédez une solide culture technique et industrielle.\n\nLes ambitions de l'entreprise :\n- Développer l'entreprise en faisant grandir les compétences de nos collaborateurs.\n- Valoriser les carrières professionnelles avec un objectif de croissance.\n\nSi vous souhaitez intégrer une entreprise où règne l'esprit d'équipe et où les nouveaux défis ne sont pas rares, alors postulez dès à présent !",
-      "dateCreation": "2026-10-20T18:58:31.276Z",
-      "dateActualisation": "2026-11-24T10:00:04.661Z",
-      "lieuTravail": {
-        "libelle": "93 - Tremblay-en-France",
-        "latitude": 48.951202,
-        "longitude": 2.570859,
-        "codePostal": "93290",
-        "commune": "93073"
-      },
-      "romeCode": "H1512",
-      "romeLibelle": "Directeur / Directrice de zone en industrie pharmaceutique",
-      "appellationlibelle": "Directeur / Directrice des opérations régionales",
-      "entreprise": {
-        "nom": "LL CONSEILS ET STRATEGIE RH",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "5 An(s)",
-      "permis": [
-        {
-          "libelle": "B - Véhicule léger",
-          "exigence": "S"
-        }
-      ],
-      "competences": [
-        {
-          "code": "126019",
-          "libelle": "Renseigner des supports de suivi d'activité",
-          "exigence": "S"
-        },
-        {
-          "code": "300338",
-          "libelle": "Appliquer un cadre juridique ou réglementaire",
-          "exigence": "S"
-        },
-        {
-          "code": "300440",
-          "libelle": "Animer, coordonner une équipe",
-          "exigence": "S"
-        },
-        {
-          "code": "402000",
-          "libelle": "Faire preuve d'agilité dans son action selon les contextes",
-          "exigence": "S"
-        },
-        {
-          "code": "122509",
-          "libelle": "Mettre en place des partenariats stratégiques",
-          "exigence": "S"
-        }
-      ],
-      "salaire": {
-        "libelle": "Annuel de 90000.0 Euros à 115000.0 Euros - Package salarial comprenant fixe et primes",
-        "commentaire": "Package salarial comprenant fixe et primes",
-        "complement1": "Primes",
-        "complement2": "Intéressement / participation",
-        "listeComplements": [
-          {
-            "code": "1",
-            "libelle": "Primes"
-          },
-          {
-            "code": "10",
-            "libelle": "Intéressement / participation"
-          },
-          {
-            "code": "2",
-            "libelle": "Véhicule"
-          },
-          {
-            "code": "3",
-            "libelle": "Téléphone mobile"
-          },
-          {
-            "code": "4",
-            "libelle": "Ordinateur portable"
-          }
-        ]
-      },
-      "dureeTravailLibelle": "35H50/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {},
-      "agence": {},
-      "nombrePostes": 1,
-      "accessibleTH": false,
-      "deplacementCode": "4",
-      "deplacementLibelle": "Quotidiens Zone régionale",
-      "qualificationCode": "9",
-      "qualificationLibelle": "Cadre",
-      "codeNAF": "70.22Z",
-      "secteurActivite": "70",
-      "secteurActiviteLibelle": "Conseil pour les affaires et autres conseils de gestion",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/215LVPB"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "35H50/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
       "id": "205XLYQ",
       "intitule": "Directeur technique (H/F)",
       "description": "Pour soutenir notre croissance et piloter l'excellence de notre production, \n\nVos Missions: Sous la direction générale, vous êtes le garant de la réussite technique et opérationnelle de nos projets. \n\nVos responsabilités couvrent l'ensemble de la chaîne de valeur: \n\n- Management du Bureau d'Études: Vous supervisez l'équipe de dessinateurs et calculateurs pour garantir un chiffrage précis et une conception optimale des structures.\n\n- Pilotage de la Production: Vous orchestrez l'activité de l'usine en optimisant l'utilisation de notre parc machine haute performance.\n\n- Gestion des Flux et Délais: Vous assurez la fluidité de l'approvisionnement des aciers (nuances S235, S275, S355) et veillez au respect de nos délais de fabrication rigoureux.\n\n- Qualité et Sécurité: Vous maintenez les standards de qualité QUALIBAT et veillez à la sécurité optimale des équipes en usine et sur chantier. \n\n- Interface Technique: Vous apportez vos conseils avisés aux chargés d'affaires et assurez le suivi logistique jusqu'à l'expédition directe sur chantier. \n\nPOSTE A POURVOIR FIN DU 2ND SEMESTRE 2026",
@@ -13715,11 +13742,167 @@
       "employeurHandiEngage": false
     },
     {
+      "id": "217KPKS",
+      "intitule": "Responsable achat industriel H/F",
+      "description": "La société RTS Chapuis, spécialisée dans la conception et la fabrication de brancards destinés aux pompiers et aux ambulances, développe et produit des équipements techniques répondant aux exigences des professionnels du secours et du transport sanitaire.\n\nDans le cadre de son développement, RTS Chapuis recherche un(e) Responsable Achats Industriels afin de piloter et d'optimiser ses achats et de contribuer à la performance de son activité industrielle.\n\nVos missions\n\nRattaché(e) à la direction, vous serez en charge de :\nDéfinir et mettre en œuvre la stratégie achats de l'entreprise.\nIdentifier, sélectionner et négocier avec les fournisseurs et sous-traitants.\nAssurer les achats de matières premières, composants industriels et fournitures techniques.\nNégocier les prix, les délais de livraison et les conditions commerciales.\nGarantir la qualité des approvisionnements et le respect des délais.\nSuivre et évaluer la performance des fournisseurs.\nOptimiser les coûts d'achat et rechercher de nouvelles sources d'approvisionnement.\nAnticiper les besoins de production en lien avec les équipes internes.\nAssurer le suivi des commandes et gérer les éventuels litiges fournisseurs.\n\nProfil recherché\n\nFormation supérieure Bac +3 à Bac +5, idéalement Master Achats, Logistique ou équivalent.\nExpérience professionnelle d'au moins 5 ans dans les achats industriels.\n\nBonne connaissance des fournisseurs, des composants et des environnements industriels.\nSolides compétences en négociation et en gestion des achats.\nAutonomie, rigueur, organisation et esprit d'initiative.\nBon relationnel et capacité à travailler en équipe.\nMaîtrise des outils informatiques et idéalement d'un ERP.\n\nVous souhaitez rejoindre une entreprise industrielle à taille humaine et participer à son développement ?\n\nRejoignez RTS Chapuis et mettez vos compétences au service d'une entreprise qui contribue chaque jour à l'équipement des professionnels du secours !",
+      "dateCreation": "2026-12-08T15:36:07.457Z",
+      "dateActualisation": "2026-12-08T15:36:07.457Z",
+      "lieuTravail": {
+        "libelle": "69 - ST BONNET DE MURE",
+        "latitude": 45.690412,
+        "longitude": 5.028646,
+        "codePostal": "69720",
+        "commune": "69287"
+      },
+      "romeCode": "M1102",
+      "romeLibelle": "Directeur / Directrice des achats",
+      "appellationlibelle": "Responsable achats industriels",
+      "entreprise": {
+        "nom": "R.T.S. CHAPUIS",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "5 An(s)",
+      "formations": [
+        {
+          "niveauLibelle": "Bac+3, Bac+4 ou équivalents",
+          "exigence": "S"
+        },
+        {
+          "codeFormation": "34024",
+          "domaineLibelle": "Achat",
+          "niveauLibelle": "Bac+5 et plus ou équivalents",
+          "exigence": "S"
+        }
+      ],
+      "permis": [
+        {
+          "libelle": "A - Moto",
+          "exigence": "S"
+        },
+        {
+          "libelle": "B - Véhicule léger",
+          "exigence": "S"
+        }
+      ],
+      "competences": [
+        {
+          "code": "117333",
+          "libelle": "Attribuer un marché",
+          "exigence": "S"
+        },
+        {
+          "code": "300315",
+          "libelle": "Identifier et sélectionner des fournisseurs, sous-traitants, prestataires",
+          "exigence": "S"
+        }
+      ],
+      "salaire": {
+        "commentaire": "selon profil"
+      },
+      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {
+        "nom": "Agence France Travail SAINT PRIEST",
+        "coordonnees1": "LES ILOTS VERTS - BATIMENT C 100 AVENUE ARISTIDE BRIAND",
+        "coordonnees2": "69800 Saint-Priest",
+        "coordonnees3": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217KPKS"
+      },
+      "agence": {
+        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217KPKS"
+      },
+      "nombrePostes": 1,
+      "accessibleTH": false,
+      "deplacementCode": "2",
+      "deplacementLibelle": "Ponctuels Zone départementale",
+      "qualificationCode": "6",
+      "qualificationLibelle": "Employé qualifié",
+      "codeNAF": "32.50A",
+      "secteurActivite": "32",
+      "secteurActiviteLibelle": "Fabrication de matériel médico-chirurgical et dentaire",
+      "trancheEffectifEtab": "10 à 19 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217KPKS"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "35H/semaine\nTravail en journée"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
+      "id": "217JSTJ",
+      "intitule": "Responsable Industrialisation H/F",
+      "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nDans le cadre de notre croissance, nous recherchons un(e) Industrial Manager H/F pour définir et déployer la stratégie industrielle de l'entreprise, piloter la chaîne industrielle dans son ensemble et accompagner le développement de nos activités.\n\n\nUn poste clé, alliant vision stratégique, management et proximité terrain.\n\n\nVos missions :\n\n\nRattaché(e) au PDG du Groupe, vous êtes un(e) véritable pilier de la performance industrielle de l'entreprise, vous pilotez l'ensemble de la chaîne de valeur industrielle, de l'industrialisation des produits jusqu'à la production série.\n\n\n \n\n\nÀ ce titre, vous :\n\n\nStratégie industrielle et industrialisation\n\n\n\n- Définissez et déployez la stratégie industrielle de l'entreprise en lien avec la Direction Générale.\n- Pilotez l'industrialisation des nouveaux produits, équipements et procédés de fabrication.\n- Intégrez les contraintes industrielles dès les phases de conception des produits.\n- Supervisez la mise en place des moyens de production, bancs d'essais et outillages.\n- Pilotez les transferts de prototypes vers la fabrication série.\n- Garantissez la réalisation des qualifications industrielles et des First Article Inspections (FAI).\n -Assurez la standardisation, l'amélioration continue des méthodes et procédés industriels.\n- Réalisez les analyses de risques industriels et définissez les plans d'actions associés.\n- Garantissez la fiabilité des données techniques au sein de l'ERP (articles, nomenclatures, gammes, instructions de travail).\n- Assurez une veille technologique, réglementaire et industrielle.\n \n\n\nPilotage de la production\n\n\n- Pilotez la performance globale de la production.\nArbitrez les priorités de fabrication en fonction des enjeux clients et industriels.\n- Contribuez à la résolution des problématiques opérationnelles.\n- Optimisez les coûts de production, les cycles et les ressources.\n- Définissez et suivez les indicateurs clés de performance industrielle.\n\n\nPilotage des achats et approvisionnements\n\n\n- Sécurisez les approvisionnements stratégiques.\n- Développez et entretenez les relations avec les fournisseurs clés.\n- Participez aux négociations stratégiques.\n- Anticipez et gérez les risques liés à la supply chain.\n- Contribuez à l'amélioration continue des performances fournisseurs.\n \n\n\nManagement et gouvernance\n\n\n- Encadrez les équipes Industrialisation (1 personne) , Achats/Approvisionnements 1 personne) et Opérations (4 personnes dont le responsable des opérations).\n- Développez les compétences et accompagnez la montée en expertise de vos collaborateurs.\n- Assurez la cohésion des équipes et participez aux recrutements.\n- Animez les plans d'actions et les projets d'amélioration continue.\n- Participez activement au CODIR/COPIL de l'entreprise.- Assurez un reporting régulier auprès de la Direction Générale.\n \n\nProfil recherché :\n\n\n \n\n\n- Formation Ingénieur généraliste, mécanique, production industrielle ou équivalent. Expérience confirmée dans le pilotage industriel au sein d'un environnement aéronautique, spatial ou industriel exigeant.\n\n\n- Expérience significative en management d'équipes pluridisciplinaires.\n\n\n- Solide connaissance des enjeux industriels liés à la fabrication d'équipements mécaniques, hydrauliques ou pneumatiques.\n\n\n- Expérience appréciée dans les environnements réglementés et certifiés.\n\n\n \n\n\nCompétences techniques\n\n\n- Industrialisation de produits aéronautiques et spatiaux.\n\n\n- Gestion de production et Supply Chain.\n\n\n- Méthodes industrielles et amélioration continue.\n\n\n- Analyse des coûts de revient et performance industrielle.\n\n\n- Pilotage des investissements industriels.\n\n\n- Gestion de projets industriels.\n\n\n- Qualification industr",
+      "dateCreation": "2026-12-08T00:02:05.176Z",
+      "dateActualisation": "2026-12-08T00:02:06.590Z",
+      "lieuTravail": {
+        "libelle": "32 - Isle-Jourdain",
+        "latitude": 43.613416,
+        "longitude": 1.081607,
+        "codePostal": "32600",
+        "commune": "32160"
+      },
+      "romeCode": "H2510",
+      "romeLibelle": "Directeur / Directrice de production industrielle",
+      "appellationlibelle": "Directeur industriel / Directrice industrielle",
+      "entreprise": {
+        "nom": "EQUIP'AERO INDUSTRIE",
+        "description": "GROUPE DOMUSA : PARTENAIRE MRO ET OEM LEADER SUR LE MARCHÉ DE L'AVIATION.\n \nRéponses et solutions sur mesure selon vos besoins.\n\n\nNous apportons nos capacités MRO hautement diversifiées, et nos compétences OEM et R&D avec des produits techniques performants , avec des solutions dédiées répondant aux besoins spécifiques de nos clients partenaires.\nNotre désir est de fournir",
+        "logo": "https://api.francetravail.fr/exp-rechercheoffre/v1/logo-entreprise/mHjgxdDEPeOeEKqfrmBYiMb7DagKrJQ0",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "E",
+      "experienceLibelle": "5 An(s)",
+      "salaire": {
+        "commentaire": "Selon profil"
+      },
+      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {
+        "nom": "EQUIP'AERO INDUSTRIE - X Anastasia SILVESTRINI",
+        "coordonnees1": "https://www.lindustrie-recrute.fr/candidat/offre/843612?utm_source=NQ==",
+        "urlPostulation": "https://www.lindustrie-recrute.fr/candidat/offre/843612?utm_source=NQ=="
+      },
+      "agence": {},
+      "nombrePostes": 1,
+      "qualificationCode": "9",
+      "qualificationLibelle": "Cadre",
+      "codeNAF": "30.30Z",
+      "secteurActivite": "30",
+      "secteurActiviteLibelle": "Construction aéronautique et spatiale",
+      "trancheEffectifEtab": "10 à 19 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217JSTJ"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "35H/semaine\nTravail en journée"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
       "id": "217JNMX",
       "intitule": "Chef d'équipe électricité tertiaire/industrielle H/F",
       "description": "Dans le cadre du développement de son activité, nous recherchons pour notre client, un Chef d'équipe chantier électricité à Figeac - 46100.\n\nSous la supervision du Responsable d'affaires et en soutien aux équipes d'intervention, vous aurez pour missions de :\n\nRéaliser les travaux d'installation et de mise en service des équipements électriques,\nPlanifier la répartition des tâches,\nSuperviser et contrôler l'exécution des travaux,\nAccompagner les collègues dans les interventions quotidiennes,\nOrganisation des travaux sur chantier tout en veillant à leur bonne réalisation dans le respect des délais, des objectifs et ce, en toute sécurité (consignes QSE).\n Savoir être : \n\nAutonomie\nRigueur\nEsprit d'équipe\nRéactivité",
       "dateCreation": "2026-12-07T17:19:01.170Z",
-      "dateActualisation": "2026-12-07T17:19:01.383Z",
+      "dateActualisation": "2026-12-08T09:15:27.649Z",
       "lieuTravail": {
         "libelle": "46 - Figeac",
         "latitude": 44.610028,
@@ -13739,6 +13922,13 @@
       "natureContrat": "Contrat travail",
       "experienceExige": "E",
       "experienceLibelle": "2 An(s)",
+      "competences": [
+        {
+          "code": "300435",
+          "libelle": "Optimiser les effectifs, l'adéquation et l'allocation des ressources",
+          "exigence": "S"
+        }
+      ],
       "salaire": {
         "libelle": "Horaire de 12.51 Euros à 14.0 Euros"
       },
@@ -13765,161 +13955,6 @@
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "217JCQC",
-      "intitule": "Adjoint(e) Directeur des Opérations (H/F)",
-      "description": "Acteur français innovant du Smart Energy en forte croissance (8 M€ de CA, 50 collaborateurs), notre entreprise renforce son organisation. Pour accompagner nos projets structurants, nous recrutons un(e) Adjoint au Directeur des Opérations.\n\n* Résumé du Poste \nAu sein de la société OTODO, acteur innovant dans le domaine du SMART ENERGY, l'adjoint(e) au directeur des opérations prend en charge le pilotage des activités de production et des projets stratégiques de la direction des opérations,  il/elle est le garant  des processus d'installation de dispositifs d'économie d'énergie chez les clients, du support des clients et de la bonne conduite des projets associés. Il/elle est responsable : de la planification des travaux, de la communication vers les clients, du pilotage des sous-traitants, de l'application et de l'amélioration des process d'installation, de support, et du reporting.\n\n* Missions principales :\nSuivre au quotidien les différents flux et activités :  \nDéploiement (suivi des performances de déploiement en rapport avec les objectifs de la direction des opérations ainsi que les objectifs commerciaux), relations sous-traitants (suivi contractuel, suivi performance et charge, suivi logistique), la bonne remontée des installations et de leurs statuts dans nos outils \nReporting opérationnel de la direction des opérations vers la Direction Otodo \nSuivre les projets associés aux activités de la direction des opérations : déploiement, support client, certifications, logistique \nRecueil des retours clients et installateurs pour améliorer les outils et processus opérationnels \nOrganisation des comités de suivi avec les sous-traitants (installation et support) \n\n* Mission Annexe :\nParticipation à l'amélioration continue des outils, procédures et supports documentaires dédiés aux sous-traitants et aux clients \nCompétences Requises \nConnaissances fortes des environnements et contraintes liés au déploiement de solutions connectées ou de solutions télécom chez des clients particuliers France entière \nCapacité à reporter de l'activité au niveau Direction lors des comités de pilotage \nExcellentes compétences organisationnelles et de gestion du temps \nCapacité à gérer plusieurs projets simultanément avec rigueur \nAisance relationnelle et sens du service client \nCapacité à travailler en autonomie tout en collaborant efficacement avec les équipes\n\nCompétences Techniques :\nMaîtrise des outils bureautiques (Word, Outlook, PowerPoint) \nMaîtrise impérative d'EXCEL \nFamiliarité avec les ERP ou outils de gestion de projet \nCapacité à apprendre rapidement de nouveaux outils numériques \n\nQualités Personnelles: \nEsprit d'initiative et proactivité \nCapacité à remonter les alertes et à proposer des solutions \nDiscrétion et respect de la confidentialité \nBonne gestion du stress et des priorités",
-      "dateCreation": "2026-12-07T14:23:55.530Z",
-      "dateActualisation": "2026-12-07T14:23:55.530Z",
-      "lieuTravail": {
-        "libelle": "37 - Tours - Quelques déplacements sur Paris",
-        "latitude": 47.42215,
-        "longitude": 0.683116,
-        "codePostal": "37000",
-        "commune": "37261"
-      },
-      "romeCode": "H1512",
-      "romeLibelle": "Directeur / Directrice de zone en industrie pharmaceutique",
-      "appellationlibelle": "Directeur / Directrice des opérations régionales",
-      "entreprise": {
-        "nom": "OTODO",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "3 An(s) - Dans un poste similaire",
-      "experienceCommentaire": "Dans un poste similaire",
-      "formations": [
-        {
-          "niveauLibelle": "Bac+3, Bac+4 ou équivalents",
-          "commentaire": "en informatique ou électronique",
-          "exigence": "E"
-        }
-      ],
-      "salaire": {
-        "libelle": "Annuel de 50000.0 Euros à 60000.0 Euros - Selon profil",
-        "commentaire": "Selon profil"
-      },
-      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "nom": "Agence France Travail SAINT PIERRE DES CORPS",
-        "coordonnees1": "55 AVENUE GEORGES POMPIDOU",
-        "coordonnees2": "37700 Saint-Pierre-des-Corps",
-        "coordonnees3": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217JCQC"
-      },
-      "agence": {
-        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217JCQC"
-      },
-      "nombrePostes": 1,
-      "accessibleTH": false,
-      "deplacementCode": "2",
-      "deplacementLibelle": "Ponctuels Zone départementale",
-      "qualificationCode": "6",
-      "qualificationLibelle": "Employé qualifié",
-      "codeNAF": "62.01Z",
-      "secteurActivite": "62",
-      "secteurActiviteLibelle": "Programmation informatique",
-      "trancheEffectifEtab": "20 à 49 salariés",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217JCQC"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "35H/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "217HZYJ",
-      "intitule": "DIRECTEUR SAV (H/F)",
-      "description": "Concessionnaire Massey Ferguson depuis 30 ans, le groupe Artois Motoculture, spécialiste dans la distribution, l'entretien et la réparation de matériels agricoles, est en pleine croissance avec l'ouverture de nouvelles bases et le renforcement de ses équipes.  Dans le cadre de notre développement, nous recherchons un(e) Directeur(rice) Technique. \n\nUn partenariat fort avec les constructeurs : Notre engagement ne s'arrête pas à la vente de matériel.\nNous entretenons une relation étroite, durable et stratégique avec le plus grand constructeur agricole, qui nous font confiance pour représenter leur savoir-faire sur le terrain.\nEn tant que Directeur Technique, vous serez un interlocuteur clé de ce partenaire, garant de la bonne application des procédures constructeur, du respect de leurs standards techniques, et du retour d'expérience terrain pour l'amélioration continue des produits.\nC'est une mission de confiance, de coordination et de vision commune.\n\nLe challenge que nous vous proposons :\n- Gestion des activités techniques.\n- Superviser l'ensemble des interventions en atelier et en itinérance (dépannages, révisions, mises en service).\n- Garantir la qualité des prestations techniques et assurer la satisfaction client.\n- Suivre l'évolution des technologies et mettre en place des formations techniques adaptées pour les équipes.\n- Veiller au respect des normes de sécurité et des réglementations en vigueur.\n\nManagement et gestion des équipes : \n- Encadrer, animer et motiver les techniciens et chefs d'atelier.\n- Organiser le travail et répartir les ressources en fonction des priorités.\n- Mettre en place un suivi de performance des techniciens et valoriser les compétences.\n- Gérer les recrutements et participer à l'intégration des nouveaux collaborateurs.\n\nPilotage de la rentabilité et de la performance : \n- Optimiser la gestion des ressources (matériel, pièces détachées, main-d'œuvre).\n- Suivre les indicateurs de performance des ateliers (chiffre d'affaires, taux de service, rentabilité).\n- Définir et mettre en œuvre des actions pour améliorer la productivité et réduire les coûts.\n- Participer aux négociations avec les fournisseurs et partenaires techniques.\n\nRelation clients et service après-vente : \n- Être garant de la satisfaction client et gérer les réclamations complexes.\n- Assurer un suivi des interventions majeures avec les clients.\n- Collaborer avec les équipes commerciales pour optimiser l'offre de services et proposer des contrats d'entretien.\n- Vous serez l'interlocuteur privilégié de nos chefs d'atelier sur chaque base, un maillon central de notre stratégie SAV.\n\nVos avantages: \n- Véhicule de fonction\n- Carte carburant\n- Ordinateur portable\n-Téléphone professionnel\n\nVotre profil :\nFormation d'ingénieur ou équivalent\nMinimum 5 ans d'expérience dans un poste similaire, en concession ou chez un constructeur\nExpertise reconnue en machinisme agricole\nFibre managériale forte, leadership naturel\nVision orientée résultats, satisfaction client, innovation technique\n\nCe que nous apprécions chez vous :\nVotre sens de l'organisation et votre capacité à prioriser\nVotre réactivité face aux imprévus du terrain\nVotre goût pour la transmission, la montée en compétences des équipes\nVotre aisance à communiquer avec tous les interlocuteurs : techniciens, clients, fournisseurs, constructeurs",
-      "dateCreation": "2026-12-07T13:46:06.187Z",
-      "dateActualisation": "2026-12-07T13:46:06.187Z",
-      "lieuTravail": {
-        "libelle": "62 - STE CATHERINE",
-        "latitude": 50.304925,
-        "longitude": 2.763476,
-        "codePostal": "62223",
-        "commune": "62744"
-      },
-      "romeCode": "H2510",
-      "romeLibelle": "Directeur / Directrice de production industrielle",
-      "appellationlibelle": "Directeur / Directrice technique en production",
-      "entreprise": {
-        "nom": "ARTOIS MOTOCULTURE",
-        "description": "ARTOIS MOTOCULTURE est une entreprise spécialisée dans la vente, l'entretien et la réparation d'équipements agricoles. Implantée au coeur de la région d'Artois, notre société accompagne les particuliers, les professionnels et les collectivités dans le choix et l'entretien de leurs machines pour garantir performance et durabilité.",
-        "url": "https://www.artoismotoculture.fr/recrutement/",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "5 An(s)",
-      "competences": [
-        {
-          "code": "402023",
-          "libelle": "Adapter, planifier et coordonner les phases du processus de production",
-          "exigence": "S"
-        }
-      ],
-      "salaire": {
-        "commentaire": "selon le profil et l'expérience",
-        "complement1": "Véhicule",
-        "complement2": "Ordinateur portable",
-        "listeComplements": [
-          {
-            "code": "2",
-            "libelle": "Véhicule"
-          },
-          {
-            "code": "4",
-            "libelle": "Ordinateur portable"
-          },
-          {
-            "code": "3",
-            "libelle": "Téléphone mobile"
-          }
-        ]
-      },
-      "dureeTravailLibelle": "39H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "nom": "ARTOIS MOTOCULTURE - Mme Emelyne DESLIERS",
-        "coordonnees1": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217HZYJ",
-        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217HZYJ"
-      },
-      "agence": {},
-      "nombrePostes": 1,
-      "accessibleTH": false,
-      "qualificationCode": "9",
-      "qualificationLibelle": "Cadre",
-      "codeNAF": "46.61Z",
-      "secteurActivite": "46",
-      "secteurActiviteLibelle": "Commerce de gros (commerce interentreprises) de matériel agricole",
-      "trancheEffectifEtab": "10 à 19 salariés",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217HZYJ"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "39H/semaine\nTravail en journée"
         ]
       },
       "entrepriseAdaptee": false,
