@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:58:01.659655+00:00",
+  "generated_at": "2026-12-12T21:42:22.279116+00:00",
   "queries": [
     "directeur général",
     "directeur de business unit",
@@ -2031,101 +2031,6 @@
       "origineOffre": {
         "origine": "1",
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/215YMTH"
-      },
-      "offresManqueCandidats": false,
-      "contexteTravail": {
-        "horaires": [
-          "35H/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "215YHSM",
-      "intitule": "Directeur Général des Services Techniques (H/F)",
-      "description": "Missions / conditions d'exercice :\n-Accompagner le Président et la Direction Générale des Services dans l'élaboration de la stratégie globale ;\n-Piloter les Pôles Techniques, accompagner les directeurs dans leurs responsabilités et développer une culture de coopération, de transversalité, d'initiative, d'innovation et d'intelligence collective ;\n-Définir la politique managériale en contribuant au projet d'administration ;\n-Assurer le pilotage technique, juridique et financier de la direction, superviser les marchés publics relevant du périmètre d'intervention, participer aux arbitrages budgétaires et veiller à l'optimisation des moyens des directions techniques;\n-Analyser le fonctionnement et proposer des actions dans un but d'optimisation des ressources tant humaines que financières ;\n-Développer les démarches favorisant l'émergence de nouvelles pratiques et de solutions innovantes et contribuer à la professionnalisation des pratiques et à l'amélioration continue des processus de décision et de pilotage ;\n-Accompagner les élus dans la définition des projets techniques ;\n-Impulser et développer des projets transversaux ;\n-Définir, programmer et piloter les investissements de la collectivité en développant une approche globale conciliant qualité d'usage, performance environnementale, maîtrise des coûts, recherche de financements et soutenabilité financière des projets ;\n-Conduire les projets structurants du mandat, notamment la modernisation des équipements ou ouvrages techniques (STEP, réservoirs, déchèteries.), la maintenance et la valorisation durable du patrimoine bâti, les opérations d'aménagement (ZAC, ZAE.) et le développement des mobilités ;\n-Garantir la gestion des infrastructures dans une logique de performance et de sobriété budgétaire ;\n-Evaluer les politiques publiques et les projets de la Communauté de Communes ;\n-Participer aux instances de gouvernance de la Communauté de Communes.\n-Piloter la gestion de crise liée aux événements climatiques (inondations, tempêtes, canicules, incendies.) et assurer la continuité des services publics et la mise en sécurité des populations.",
-      "dateCreation": "2026-11-02T18:15:21.313Z",
-      "dateActualisation": "2026-12-11T15:44:41.481Z",
-      "lieuTravail": {
-        "libelle": "66 - ARGELES SUR MER",
-        "latitude": 42.549104,
-        "longitude": 3.021044,
-        "codePostal": "66700",
-        "commune": "66008"
-      },
-      "romeCode": "I1101",
-      "romeLibelle": "Directeur / Directrice de la gestion technique des bâtiments",
-      "appellationlibelle": "Directeur(trice) des services techniques de collectivité",
-      "entreprise": {
-        "nom": "CC DES ALBERES, DE LA COTE VERMEILLE ET ",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDD",
-      "typeContratLibelle": "CDD - 36 Mois",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "5 An(s)",
-      "formations": [
-        {
-          "codeFormation": "50132",
-          "domaineLibelle": "Master",
-          "niveauLibelle": "Bac+5 et plus ou équivalents",
-          "exigence": "E"
-        }
-      ],
-      "permis": [
-        {
-          "libelle": "B - Véhicule léger",
-          "exigence": "E"
-        }
-      ],
-      "competences": [
-        {
-          "code": "116647",
-          "libelle": "Préconiser des programmes d'entretien",
-          "exigence": "S"
-        },
-        {
-          "code": "300435",
-          "libelle": "Optimiser les effectifs, l'adéquation et l'allocation des ressources",
-          "exigence": "S"
-        },
-        {
-          "code": "300148",
-          "libelle": "Elaborer des actions ou des règles de prévention",
-          "exigence": "S"
-        },
-        {
-          "code": "123083",
-          "libelle": "Evaluer les besoins et les impératifs d'exploitation d'une infrastructure",
-          "exigence": "S"
-        }
-      ],
-      "salaire": {
-        "commentaire": "Rémunération statutaire (catégorie A) "
-      },
-      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "coordonnees1": "https://www.emploi-territorial.fr/offre/o066261014000885-directeur-general-services-techniques",
-        "urlPostulation": "https://www.emploi-territorial.fr/offre/o066261014000885-directeur-general-services-techniques"
-      },
-      "agence": {},
-      "nombrePostes": 1,
-      "accessibleTH": false,
-      "deplacementCode": "3",
-      "deplacementLibelle": "Fréquents Zone départementale",
-      "qualificationCode": "8",
-      "qualificationLibelle": "Agent de maîtrise",
-      "codeNAF": "84.11Z",
-      "secteurActivite": "84",
-      "secteurActiviteLibelle": "Administration publique générale",
-      "trancheEffectifEtab": "250 à 499 salariés",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/215YHSM"
       },
       "offresManqueCandidats": false,
       "contexteTravail": {
@@ -5285,6 +5190,134 @@
       "employeurHandiEngage": false
     },
     {
+      "id": "217GLYM",
+      "intitule": "Infirmier général/Infirmière générale de Nuit en SMR - CDI à 100% (H/F)",
+      "description": "LA CLAUZE, LE SMR QUI VA CHANGER VOTRE VIE AU TRAVAIL !\n\nLe SMR La Clauze recrute un/une Infirmier ou Infirmière de nuit en CDI à temps complet afin de renforcer nos équipes, à partir du 01/01/2027.\n\nSitué à 30 minutes d'Albi et 45 minutes de Rodez, La Clauze est un établissement de santé privé à but non lucratif reconnu pour l'excellence de ses soins (classement optimal HAS, ScopeSanté, IFAQ). Notre structure accueille 74 patients polypathologies (36 lits), dans les unités spécialisées en soins palliatifs (12 lits), de gériatrie (36 lits) et en troubles du comportement (13 lits). Organisé en unités de soins à taille humaine, vous travaillez avec une équipe conséquente (22 IDE, 42 AS, 4 Médecins, 15 Rééducateurs), avec un planning favorable limitant les WE. \n\nVotre poste :\nNous recrutons un/une Infirmier général de nuit pour un CDI.\nVous participez à la dispensation des soins de base et relationnels, de nature préventive, curative ou palliative, visant à promouvoir, maintenir et restaurer l'état de santé du patient âgé, à l'éducation à la santé et à son accompagnement.\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  \nPourquoi rejoindre La Clauze ?\n\nRejoignez un établissement qui s'engage pour vous.\n\n- Pour votre sérénité au quotidien :\nNotre force, c'est de vous garantir un environnement de travail stable. Avec des équipes polyvalentes et une politique active de Qualité de Vie au Travail, vous pouvez vous concentrer sur votre cœur de métier. L'ambiance familiale et l'investissement constant dans du matériel de qualité contribuent à un quotidien professionnel plus serein.\n\n- Pour le sens du travail bien fait :\nVous rejoindrez des équipes compétentes et structurées, qui partagent un haut niveau de pratique sur des thématiques clés comme la lutte contre la douleur, la prévention des chutes ou la bientraitance. C'est la garantie de pouvoir exercer votre métier avec le professionnalisme que vous visez.\n\n- Pour votre équilibre de vie :\nNous sommes conscients que votre bien-être personnel est essentiel. Le cadre verdoyant et calme de l'établissement, allié à la proximité des bassins de vie d'Albi et Rodez, vous offre un équilibre de vie de grande qualité.\n\nRémunération et Avantages :\n- Rémunération selon la convention collective CCN 51 FEHAP, avec reprise de votre ancienneté.\n- Prime décentralisée.\n- Participation aux frais kilométriques jusqu'à 220€ par mois (selon distance et puissance fiscale, à partir de 10 km du domicile).\n- Mutuelle d'entreprise.\n- Repas sur place possible.\n- Avantages du CSE (chèques vacances, chèque cadeau anniversaire...).\n\nDate de prise de poste souhaitée : 1er janvier 2027",
+      "dateCreation": "2026-12-04T11:04:33.207Z",
+      "dateActualisation": "2026-12-09T20:47:21.755Z",
+      "lieuTravail": {
+        "libelle": "12 - Saint-Jean-Delnous",
+        "latitude": 44.043752,
+        "longitude": 2.491963,
+        "codePostal": "12170",
+        "commune": "12230"
+      },
+      "romeCode": "J1502",
+      "romeLibelle": "Cadre de santé d'unité de soins ou de service paramédical",
+      "appellationlibelle": "Infirmier général / Infirmière générale",
+      "entreprise": {
+        "nom": "Association La Clauze",
+        "entrepriseAdaptee": false
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "D",
+      "experienceLibelle": "Débutant accepté",
+      "formations": [
+        {
+          "niveauLibelle": "Bac+3, Bac+4 ou équivalents",
+          "commentaire": "Diplôme d'Etat d'Infirmier",
+          "exigence": "E"
+        }
+      ],
+      "competences": [
+        {
+          "code": "121814",
+          "libelle": "Protocoles de soins",
+          "exigence": "S"
+        },
+        {
+          "code": "121815",
+          "libelle": "Apporter un appui technique au personnel",
+          "exigence": "S"
+        },
+        {
+          "code": "300449",
+          "libelle": "Expliquer et faire respecter les règles et procédures",
+          "exigence": "S"
+        },
+        {
+          "code": "300243",
+          "libelle": "Contrôler les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE)",
+          "exigence": "S"
+        },
+        {
+          "code": "300058",
+          "libelle": "Concevoir des protocoles de soins",
+          "exigence": "S"
+        }
+      ],
+      "salaire": {
+        "libelle": "Mensuel de 3397.14 Euros à 4195.07 Euros - - Participation aux frais kilométriques jusqu'à 220€ par mois (selon distance et puissance fiscale, à partir de 10 km du domicile).",
+        "commentaire": "- Participation aux frais kilométriques jusqu'à 220€ par mois (selon distance et puissance fiscale, à partir de 10 km du domicile).",
+        "complement1": "Complémentaire santé",
+        "complement2": "CSE",
+        "listeComplements": [
+          {
+            "code": "7",
+            "libelle": "Complémentaire santé"
+          },
+          {
+            "code": "9",
+            "libelle": "CSE"
+          },
+          {
+            "code": "14",
+            "libelle": "Indemnité transports"
+          }
+        ]
+      },
+      "dureeTravailLibelle": "35H/semaine\nTravail de nuit...",
+      "dureeTravailLibelleConverti": "Temps plein",
+      "alternance": false,
+      "contact": {
+        "nom": "Agence France Travail RODEZ",
+        "coordonnees1": "245 RUE DU DR THEODOR MATHIEU",
+        "coordonnees2": "12000 Rodez",
+        "coordonnees3": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217GLYM"
+      },
+      "agence": {
+        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217GLYM"
+      },
+      "nombrePostes": 1,
+      "deplacementCode": "1",
+      "deplacementLibelle": "Jamais",
+      "qualificationCode": "6",
+      "qualificationLibelle": "Employé qualifié",
+      "codeNAF": "86.10Z",
+      "secteurActivite": "86",
+      "secteurActiviteLibelle": "Activités hospitalières",
+      "qualitesProfessionnelles": [
+        {
+          "libelle": "Organiser son travail selon les priorités et les objectifs",
+          "description": "Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser."
+        },
+        {
+          "libelle": "Faire preuve de rigueur et de précision",
+          "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
+        },
+        {
+          "libelle": "Faire preuve d'autonomie",
+          "description": "Capacité à prendre en charge son activité sans devoir être encadré de façon continue (le cas échéant, à solliciter les autres acteurs de l'entreprise)."
+        }
+      ],
+      "trancheEffectifEtab": "100 à 199 salariés",
+      "origineOffre": {
+        "origine": "1",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217GLYM"
+      },
+      "offresManqueCandidats": false,
+      "contexteTravail": {
+        "horaires": [
+          "35H/semaine\nTravail de nuit",
+          " Travail les week-ends et jours fériés"
+        ]
+      },
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
       "id": "216TNMD",
       "intitule": "DIRECTEUR DE BUSINESS UNIT H/F",
       "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nContexte et Enjeux du Poste\nDans le cadre de la réorganisation de nos activités, nous recherchons notre Directeur de Business Unit Pôle connectique.\n\n\nRattaché au Directeur Général et membre du Comité de Direction, vous définissez et déployez la stratégie commerciale et opérationnelle de votre entité. Vous disposez d'une large autonomie dans le pilotage de votre activité et êtes pleinement responsable de sa performance économique, tant en matière de développement du chiffre d'affaires que de rentabilité.\n\n\nMissions \nDéveloppement commercial\n\n\nDéfinir et piloter la stratégie de développement des comptes stratégiques (grossistes et enseignes de distribution), en France, principalement, et à l'export, en mobilisant les équipes commerciales pour renforcer les partenariats et assurer une croissance durable et rentable.\n\n\nDéfinition de l'offre\n\n\nConstruire et faire évoluer l'offre produits en s'appuyant sur les expertises complémentaires des équipes (sourcing, Supply Chain, R&D, Design, opérations, marketing, commerce).\n\n\nMarketing opérationnel et Digital\n\n\nPiloter la stratégie de promotion de l'offre auprès des réseaux de distribution et sur les canaux digitaux, en coordonnant les actions marketing et en garantissant la qualité des données produits.\n\n\nManagement\n\n\nEncadrer, fédérer et accompagner une équipe pluridisciplinaire de 25 collaborateurs, en favorisant leur engagement, leur montée en compétence et l'atteinte des objectifs collectifs.\n\n\nComité de Direction\n\n\nContribuer activement aux orientations stratégiques de l'entreprise et aux décisions clés qui accompagnent son développement et sa performance.\n\n- Parcours commercial confirmé en gestion de grands comptes et réseaux de distribution B2B / B2C.\n\n\n- Expertise en connectique ou biens techniques fortement appréciée.\n\n\n- Capacité reconnue à mobiliser, fédérer et accompagner des équipes pluridisciplinaires.\n\n\n- Tempérament opérationnel, sens du terrain, culture du résultat et vision stratégique transversale.\n\n\n- Maitrise de l'anglais.\n\n\n- Mobilité pour présences régulières sur le site de Vendée et déplacements auprès des grands comptes (France et ponctuellement Europe).\n\n\nCe que nous proposons\n\n\n- Rémunération (Fixe + Variable) entre 80 et 100 K€\n\n\n- Statut Cadre Dirigeant / Forfait jours\n\n\n- Véhicule de fonction + téléphone + ordinateur portable\n\n\n- Tickets restaurant : 9 € (60 % pris en charge par l'employeur)\n\n\n- Protection sociale : mutuelle prise en charge à 50 % et prévoyance conventionnelle\n\n\n- Prime annuelle sur les résultats du Groupe\n\n\nPourquoi nous rejoindre ?\nRejoindre ERARD, c'est intégrer une PME industrielle française ancrée dans son territoire.\n\n\nVous rejoindrez une organisation structurée offrant un accompagnement à la prise de poste adapté pour maîtriser rapidement nos enjeux opérationnels et prendre pleinement la mesure du périmètre.",
@@ -5720,6 +5753,48 @@
             "nom": "PMEJOB",
             "url": "https://www.jobposting.pro/emploi-2774137-120",
             "logo": "https://www.francetravail.fr/logos/img/partenaires/pmejob80.png"
+          }
+        ]
+      },
+      "contexteTravail": {},
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
+      "id": "9731014",
+      "intitule": "Channel Manager - Business Unit Infrastructure IT (H/F)",
+      "description": "CHANNEL MANAGER - RESPONSABLE D'UNITÉ BUSINESS INFRASTRUCTURE IT\n\nRejoignez un acteur majeur de la distribution IT en Île-de-France en tant que Channel Manager pour piloter une Business Unit dédiée aux offres d'infrastructure. Ce poste en CDI, basé à Paris Ouest, s'adresse à un leader expérimenté capable de développer des partenariats stratégiques et d'accélérer la croissance sur les solutions Cloud, Serveurs et Réseaux.\n\nMISSIONS PRINCIPALES\n\n * Piloter la stratégie commerciale et marketing de la Business Unit Infrastructure IT.\n * Manager une équipe de sales, presales, consultants, architectes...\n * Développer et animer un réseau de partenaires (revendeurs, intégrateurs, distributeurs) pour maximiser les ventes.\n * Négocier et conclure des accords avec les fournisseurs et clients clés.\n * Assurer le suivi des performances financières et opérationnelles de l'unité.\n * Collaborer avec les équipes techniques pour adapter l'offre aux besoins du marché.\n\nVous justifiez d'une expérience confirmée dans la distribution IT, avec une expertise pointue sur les infrastructures (Cloud, Serveurs, Réseaux). Votre leadership, votre sens du relationnel et votre capacité à manager des équipes pluridisciplinaires seront des atouts majeurs.\n\nCONDITIONS\n\n * Contrat : CDI\n * Localisation : Paris Ouest\n * Package motivant\n\nUne opportunité unique pour un professionnel ambitieux souhaitant évoluer au sein d'un environnement dynamique et innovant.",
+      "dateCreation": "2026-12-12T09:02:45.663Z",
+      "dateActualisation": "2026-12-12T09:02:45.663Z",
+      "lieuTravail": {
+        "libelle": "75 - Paris",
+        "commune": "75056"
+      },
+      "romeCode": "D1503",
+      "romeLibelle": "Chef / Cheffe de rayon de produits non alimentaires",
+      "appellationlibelle": "Chef / Cheffe de rayon téléphonie",
+      "entreprise": {
+        "nom": "DANITIS"
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "D",
+      "experienceLibelle": "Débutant accepté",
+      "salaire": {
+        "libelle": "Annuel de 100000.0 Euros à 100000.0 Euros"
+      },
+      "alternance": false,
+      "contact": {},
+      "nombrePostes": 1,
+      "origineOffre": {
+        "origine": "2",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9731014",
+        "partenaires": [
+          {
+            "nom": "XTRAMILE",
+            "url": "https://api-v2-multidiff.xtramile.io/collect/5ab844daa3b7bad621a27ffc0a92871a",
+            "logo": "https://www.francetravail.fr/logos/img/partenaires/xtramile80.png"
           }
         ]
       },
@@ -6477,76 +6552,6 @@
       "employeurHandiEngage": false
     },
     {
-      "id": "215PGDP",
-      "intitule": "Chef de Projet Nouvelle Usine H/F",
-      "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nMISSION :\n\n\nPiloter la conception, la construction et la mise en service de la nouvelle usine, dans le respect du planning, du budget et des exigences réglementaires et qualité, en assurant l'interface avec l'architecte, la maîtrise d'œuvre (MOE) et l'ensemble des parties prenantes internes et externes.\n\n\n1.Missions principales\n\n\n- Pilotage du planning global du projet - élaboration, suivi et mise à jour du planning directeur (études, autorisations, travaux, réception), coordination des jalons avec l'ensemble des intervenants. Le planning intègre l'ensemble du chantier : bâtiment, équipements et investissements machines, qualification/validation et organisation.\n\n\n-Recueil des besoins métiers et co-construction de l'organisation physique - animation de réunions avec l'ensemble des responsables de service (production, qualité, logistique, maintenance, HSE, R&D, industrialisation, IT) pour recueillir leurs contraintes, leurs volumes cibles et leur vision, et traduire ces éléments dans les scénarios d'implantation, de flux et de dimensionnement soumis à la direction et à l'architecte.\n\n\n-Relation avec l'architecte et la maîtrise d'œuvre (MOE) - interface privilégiée avec les architectes, bureaux d'études et la MOE, suivi des phases d'études (APS, APD, PRO, DCE), validation des livrables et arbitrage technique.\n\n\n-Gestion du budget et des marchés de travaux - élaboration et suivi du budget d'investissement, montage et pilotage des appels d'offres travaux, négociation et gestion des marchés/contrats avec les entreprises.\n\n\n- Gestion administrative du projet - suivi des autorisations administratives (permis de construire, dossier ICPE, etc.), gestion documentaire, respect des règles sécurité et environnement et conformité réglementaire et contractuelle.\n\n\n-Gestion des risques projet - identification, anticipation et traitement des risques liés au planning, au coût, à la qualité, à la sécurité et à la dimension environnementale du chantier.\n\n\n2.Fonctions détaillées\n\n\n- Élaborer et actualiser le planning directeur du projet, en cohérence avec l'objectif de mise en service de la nouvelle usine.\n\n\n- Piloter les réunions de chantier et de coordination avec l'architecte, la MOE, les bureaux d'études et les entreprises.\n\n\n- Suivre l'avancement des études (APS/APD/PRO/DCE) et valider les livrables techniques en lien avec les équipes internes concernées.\n\n\n- Construire, comparer et présenter à la direction les scénarios d'implantation et de flux (dimensionnement des zones, flux matières et personnes, stockage, utilités, évolutivité) issus des besoins métiers.\n\n\n- Consolider le cahier des charges fonctionnel du bâtiment et des équipements et en assurer la traçabilité jusqu'à la réception (matrice besoins / solutions retenues / arbitrages).\n\n\n- Établir avec la qualité l'analyse d'impact du transfert et piloter le plan de validation (qualifications QI/QO/QP des locaux, utilités et équipements, revalidation des procédés, mise à jour documentaire).\n\n\n- Piloter le plan d'investissement machines : chiffrage avec les métiers, consultations, commandes, suivi des délais fournisseurs, réception, installation et qualification.\n\n\n- Élaborer et suivre le plan de conduite du changement et de communication interne, et le plan de formation aux nouveaux postes et équipements en lien avec les RH.\n\n\n- Consolider dans un planning unique et détaillé les jalons bâtiment, équipements, qualité/validation, recrutement/formation et démarrage, et en assurer le reporting périodique à la direction.\n\n\n- Assurer la planification et le suivi de l'ensemble des processus règlementaires nécessaires de l'environnement DM pour changer et déménager les équipement",
-      "dateCreation": "2026-10-23T01:03:11.520Z",
-      "dateActualisation": "2026-12-08T09:00:20.968Z",
-      "lieuTravail": {
-        "libelle": "13 - Ciotat",
-        "latitude": 43.173533,
-        "longitude": 5.605153,
-        "codePostal": "13600",
-        "commune": "13028"
-      },
-      "romeCode": "M1402",
-      "romeLibelle": "Responsable en organisation en entreprise",
-      "appellationlibelle": "Chef / Cheffe de projet en organisation",
-      "entreprise": {
-        "nom": "EUROS",
-        "description": "Présentation de l'entreprise\n\n\nEUROS, spécialiste en chirurgie articulaire et rachidienne depuis plus de 30 ans, développe des implants performants et innovants, conçus pour répondre aux besoins des équipes chirurgicales et améliorer le bien-être des patients. Basée à La Ciotat, notre maîtrise complète de la chaîne de production, du design à la fabrication, garantit la qualité",
-        "entrepriseAdaptee": false
-      },
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "E",
-      "experienceLibelle": "5 An(s)",
-      "competences": [
-        {
-          "code": "123969",
-          "libelle": "Proposer des améliorations pour optimiser les processus",
-          "exigence": "S"
-        },
-        {
-          "code": "300366",
-          "libelle": "Recueillir et analyser les besoins client",
-          "exigence": "S"
-        }
-      ],
-      "salaire": {
-        "commentaire": "Selon profil"
-      },
-      "dureeTravailLibelle": "35H/semaine\nTravail en journée",
-      "dureeTravailLibelleConverti": "Temps plein",
-      "alternance": false,
-      "contact": {
-        "nom": "EUROS - X Diana NIRISSIAN",
-        "coordonnees1": "https://www.lindustrie-recrute.fr/candidat/offre/826601?utm_source=NQ==",
-        "urlPostulation": "https://www.lindustrie-recrute.fr/candidat/offre/826601?utm_source=NQ=="
-      },
-      "agence": {},
-      "nombrePostes": 1,
-      "qualificationCode": "9",
-      "qualificationLibelle": "Cadre",
-      "codeNAF": "32.50A",
-      "secteurActivite": "32",
-      "secteurActiviteLibelle": "Fabrication de matériel médico-chirurgical et dentaire",
-      "trancheEffectifEtab": "50 à 99 salariés",
-      "origineOffre": {
-        "origine": "1",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/215PGDP"
-      },
-      "offresManqueCandidats": true,
-      "contexteTravail": {
-        "horaires": [
-          "35H/semaine\nTravail en journée"
-        ]
-      },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
       "id": "217JJFT",
       "intitule": "Responsable Planificateur usine (H/F)",
       "description": "Dans un environnement industriel exigeant, marqué par des enjeux de performance, de continuité d'activité et de maîtrise des coûts, le Responsable Planificateur Usine pilote et coordonne l'ensemble des activités de planification de la production.\n\nVos missions principales sont:\n\nPilotage et planification de la production :\n- Elaborer, structurer et ajuster le planning de production en fonction des objectifs et des contraintes opérationnelles ;\n- Planifier les interventions en cas d'arrêt d'usine (pannes, usure des équipements, maintenance) ;\n- Anticiper les besoins en ressources (main d'œuvre, équipements, matières premières) ;\n- Hiérarchiser les opérations afin d'optimiser la performance et les coûts ;\n- Adapter l'organisation du travail et les horaires en fonction des besoins de production\n- Assurer la coordination des flux de production et le lien interservices.\n\nCoordination opérationnelle et gestion des équipes :\n- Organiser et coordonner les activités des équipes de production (jusqu'à 30 opérateurs) ;\n- Affecter les ressources humaines aux différent postes et opérations ;\n- Assurer un rôle d'accompagnement des équipes et des chefs d'équipe ;\n- Participer aux réunions de coordination et produire des comptes rendus réguliers ;\n- Assurer le relais managérial en l'absence du directeur d'usine.\n\nSuivi de la performance et reporting :\n- Définir et suivre les indicateurs de performance (KPI) de production\n- Produire des reportings réguliers (hebdomadaires, mensuels, annuels) ;\n- Analyser les données de production (techniques, économiques et sociales) ;\n- Identifier les écarts et proposer des actions correctives ;\n- Contribuer à la rentabilité opérationnelle de l'activité.\n\nAmélioration continue :\n- Impulser et piloter une démarche d'amélioration continue ;\n- Optimiser les processus et procédure de production ;\n- Mettre en place des outils et méthodes visant à améliorer la performance industrielle ;\n- Participer à l'évolution des pratiques et à la modernisation de l'outil de production ;\n- Assurer une veille réglementaire et technologique.\n\nQHSE :\n- Veiller au respect des procédures HSE et des normes en vigueur ;\n- Contrôler la conformité des opérations de production ;\n- Identifier les dysfonctionnements et non-conformités ;\n- Analyser les causes et lettre en place des actions correctives ;\n- Sensibiliser les équipes aux règles de sécurité (SST).\n\nGestion des flux, stocks et procédés spécifiques :\n- Participer à la gestion des stocks et des approvisionnements ;\n- Suivre les consommations prévisionnelles (matières, produits chimiques, carburant, etc) ;\n- Intervenir dans la planification des procédés industriels (ex : lixiviation/élution)\n- Veiller à la cohérence entre production et contraintes environnementale.\n\n\nCompétences:\n\nSavoir-faire:\n- Planification industrielle et gestion des flux de production\n- Analyser de données et suivi de performance (KPI)\n- Gestion des ressources et optimisation des coûts\n- Maitrise des outils informatiques et de gestion (type GMAE/ Excel)\n- Connaissance en qualité, sécurité et environnement (QHSE)\n\nSavoir-être:\n- Leadership et capacité à fédérer des équipes\n- Rigueur et sens de l'organisation\n- Réactivité et capacité d'adaptation face aux imprévus\n- Esprit d'analyse et de prise de décision\n- Autonomie et sens des responsabilités\n\nProfil recherché: \n- Bac + 3 à Bac+5 en production industrielle, logistique, génie industriel ou équivalent\n- Une spécialisation en géologie ou environnement industriel constitue un atout\n- Minimum 2 ans d'expériences en environnement industriel",
@@ -6720,7 +6725,7 @@
       "intitule": "Référent fonderie (H/F)",
       "description": "Vos missions principales\nExpertise technique & Développement\n\nDéfinir les designs « fonderie » pour les nouvelles pièces en collaboration avec le Bureau d'Études\nOptimiser les processus fonderie en partenariat avec la simulation numérique\nAssurer la mise au point des nouveaux produits et définir les paramètres de production\nGarantir l'application des bonnes pratiques fonderie sur l'ensemble des sites\nSupport opérationnel\n\nApporter un support technique aux sites pour résoudre les problématiques Qualité et Productivité\nManager et participer aux projets d'industrialisation\nRéaliser des audits process et rédiger des rapports d'essais\nAutorité d'arrêt de production en cas de problème sécurité/qualité\n Formation & Accompagnement\n\nDispenser des formations techniques aux équipes\nAccompagner et encadrer alternants et stagiaires\nParticiper aux réunions commerciales clients en support technique\nVeille & Innovation\n\nAssurer la veille technologique en fonderie aluminium\nParticiper aux projets R&D avec les partenaires (écoles, centres techniques, laboratoires)\nContribuer à l'innovation et au développement de nouvelles solutions\nProfil recherché\nFormation supérieure en métallurgie, fonderie ou domaine connexe\nExpertise en métallurgie des alliages d'aluminium (fusion, maintien, préparation métallurgique)\nMaîtrise des procédés de fonderie (gravité coquille, basse pression, haute pression)\nConnaissance des techniques de noyautage (boîte froide/chaude, impression 3D)\nExpérience en parachèvement (finition, grenaillage, tribofinition)\nCompétences en gestion de projet et résolution de problèmes\nMaîtrise de l'anglais et des outils CAO\nConnaissance des normes IATF 16949, ISO 45001, ISO 14001\nQualités personnelles :\n\nEsprit analytique et rigueur\nExcellentes capacités de communication et de pédagogie\nAptitude à convaincre et à arbitrer\nCréativité et esprit d'innovation\nCuriosité intellectuelle et ouverture d'esprit\nCapacité à vulgariser des sujets techniques complexes\nLe Groupe SAB\nSAB est un groupe industriel familial depuis 1975  reconnu pour son expertise dans l'usinage de pièces techniques. Nous avons développé une offre complète couvrant l'ensemble de la chaîne de production : fonderie aluminium, usinage de précision, peinture industrielle et assemblage.\n\nAvec plus de 500 collaborateurs repartis sur 8 sites en France + 1 site au Mexique, nous accompagnons nos clients de la conception à l'industrialisation grâce à nos savoir-faire :\n\nFonderie Aluminium (Coquille Gravité, Basse Pression, Sous Pression)\nUsinage de précision sur tous types de séries\nPeinture industrielle\nAssemblage et finition\nContrôle qualité et robotisation\nPrototypage rapide (Impression 3D)\nPourquoi nous rejoindre ?\nUne entreprise à taille humaine, des projets innovants et des opportunités de développement de compétences dans un environnement industriel moderne.\n\n \n\nVos avantages\nHoraire de journée\nCSE\nTicket restaurants (10€ par jour avec 60% pris en charge par l'employeur)\nPrime de cooptation évolutive\nAccès au dispositif 1% patronal (Action Logement)\nRejoignez-nous et participez à façonner l'avenir de l'industrie avec le Groupe SAB!\n\nDans le cadre de sa politique diversité, le Groupe SAB étudie, à compétences égales, toutes candidatures dont celles de personnes en situation de handicap.",
       "dateCreation": "2026-11-26T09:38:21.089Z",
-      "dateActualisation": "2026-11-26T09:38:21.089Z",
+      "dateActualisation": "2026-12-12T21:46:40.693Z",
       "lieuTravail": {
         "libelle": "01 - MONTMERLE SUR SAONE",
         "latitude": 46.07928,
@@ -6826,7 +6831,7 @@
         "origine": "1",
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216WZXP"
       },
-      "offresManqueCandidats": false,
+      "offresManqueCandidats": true,
       "contexteTravail": {
         "horaires": [
           "35H/semaine\nTravail en journée"
@@ -7295,6 +7300,48 @@
             "nom": "AEROCONTACT",
             "url": "https://www.aerocontact.com/emploi-aeronautique/responsable-s-and-op-et-planification-usine-fh~1207497.html?fromref=poleemploi",
             "logo": "https://www.francetravail.fr/logos/img/partenaires/aerocontact80.png"
+          }
+        ]
+      },
+      "contexteTravail": {},
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
+      "id": "9733179",
+      "intitule": "Opérateur de fonderie (H/F)",
+      "description": "Start People recrute un opérateur de fonderie (H/F) pour l'un de ses clients situé à Vendôme, dans le cadre d'une longue mission d'intérim. Au quotidien, vous intervenez sur le sablage et l'ébarbage de pièces.",
+      "dateCreation": "2026-12-12T12:00:21.210Z",
+      "dateActualisation": "2026-12-12T12:00:21.210Z",
+      "lieuTravail": {
+        "libelle": "41 - Vendôme",
+        "codePostal": "41100",
+        "commune": "41269"
+      },
+      "romeCode": "H2510",
+      "romeLibelle": "Directeur / Directrice de production industrielle",
+      "appellationlibelle": "Responsable de fonderie",
+      "entreprise": {},
+      "typeContrat": "MIS",
+      "typeContratLibelle": "Intérim - 1 Mois",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "D",
+      "experienceLibelle": "Débutant accepté",
+      "salaire": {},
+      "alternance": false,
+      "contact": {},
+      "nombrePostes": 1,
+      "codeNAF": "78.10Z",
+      "secteurActivite": "78",
+      "secteurActiviteLibelle": "Activités des agences de placement de main-d'œuvre",
+      "origineOffre": {
+        "origine": "2",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9733179",
+        "partenaires": [
+          {
+            "nom": "DIRECTEMPLOI",
+            "url": "https://www.directemploi.com/candidatOffre/57363939?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi",
+            "logo": "https://www.francetravail.fr/logos/img/partenaires/directemploi80.png"
           }
         ]
       },
@@ -9159,6 +9206,48 @@
       "employeurHandiEngage": false
     },
     {
+      "id": "9731688",
+      "intitule": "Électromécanicien - Usine d'Eau Potable - Annet sur marne (H/F)",
+      "description": "Qui sommes-nous ?\n\nLTD est un cabinet de recrutement et une agence de travail temporaire spécialisés dans les métiers des VRD, des Travaux Publics et de l'Eau & Environnement.\n\nNotre conviction : pour bien recruter, il faut parler le même langage que les candidats. Nos consultants connaissent vos métiers, vos outils et vos installations, et vous accompagnent vers les opportunités qui vous correspondent vraiment.\n\nNotre client\n\nPour l'un de nos clients, groupe international de référence dans la gestion de l'eau, des déchets et de l'énergie, nous recherchons un(e) Technicien(ne) de Maintenance Électromécanique (H/F) pour rejoindre une nouvelle cellule technique dédiée à la maintenance et aux travaux neufs.\n\n\nLe poste : \n\nLe métier d'Électromécanicien en usine d'eau potable\n\nChaque jour, l'usine produit l'eau qui coule au robinet de milliers d'habitants. Pour que rien ne s'arrête, il faut quelqu'un qui connaît chaque pompe, chaque moteur et chaque capteur. Ce quelqu'un, c'est vous.\n\nL'Électromécanicien intervient sur l'ensemble des installations d'eau potable, de la production à la distribution. Entre maintenance, dépannage et participation à l'exploitation de l'usine, il garantit la fiabilité des équipements et la continuité du service.\n\nVos missions\n\nDiagnostiquer et dépanner\n\n- Diagnostiquer les pannes\n- Dépanner, réparer ou remplacer les pièces défectueuses\n- Contrôler et tester le fonctionnement des équipements (pompes, moteurs') et des instruments de mesure\n- Réaliser les consignations électriques, mécaniques et fluidiques\n\nMaintenir et renouveler\n\n- Poser ou renouveler des équipements\n- Utiliser les outils informatiques de gestion de la maintenance (GMAO)\n- Participer à l'élaboration du plan de maintenance\n- Contribuer au plan de renouvellement et de modernisation des installations\n\nParticiper à l'exploitation\n\n- Participer à l'exploitation des usines de production d'eau potable\n- Gérer l'approvisionnement en réactifs et en matériels\n- Assurer le réglage et le suivi de la production\n\nAstreinte\n\n- Assurer l'astreinte selon l'organisation de l'équipe\n\n\n\n\nProfil recherché : \n\nVotre profil\n\n- BTS Maintenance des Systèmes, Contrôle Industriel et Régulation Automatique, ou équivalent\n- Expérience significative en maintenance ou en usine\n- \n\nVos atouts\n\n- Rigueur dans vos interventions et le suivi de vos réglages\n- Organisation pour gérer maintenance et exploitation en parallèle\n- Autonomie sur les installations\n- Esprit d'analyse pour remonter vite à l'origine d'une panne\n- Esprit d'équipe au sein d'une équipe à taille humaine\n- Sens du service : la continuité de l'eau potable, c'est votre priorité\n\nVous vous reconnaissez ?\n\nEnvoyez-nous votre CV !\n\nMême si votre profil ne colle pas à 100 % à cette annonce, contactez-nous : nous accompagnons en continu des électromécaniciens vers de nouvelles opportunités.",
+      "dateCreation": "2026-12-12T11:21:31.253Z",
+      "dateActualisation": "2026-12-12T11:21:31.253Z",
+      "lieuTravail": {
+        "libelle": "77 - Annet-sur-Marne",
+        "codePostal": "77410",
+        "commune": "77005"
+      },
+      "romeCode": "K2316",
+      "romeLibelle": "Responsable d'usine de production d'eau potable",
+      "appellationlibelle": "Responsable d'usine de production d'eau potable",
+      "entreprise": {
+        "nom": "LTd"
+      },
+      "typeContrat": "CDI",
+      "typeContratLibelle": "CDI",
+      "natureContrat": "Contrat travail",
+      "experienceExige": "D",
+      "experienceLibelle": "Débutant accepté",
+      "salaire": {},
+      "complementExercice": "Temps plein",
+      "alternance": false,
+      "contact": {},
+      "nombrePostes": 1,
+      "origineOffre": {
+        "origine": "2",
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9731688",
+        "partenaires": [
+          {
+            "nom": "PMEJOB",
+            "url": "https://www.jobposting.pro/emploi-2775210-120",
+            "logo": "https://www.francetravail.fr/logos/img/partenaires/pmejob80.png"
+          }
+        ]
+      },
+      "contexteTravail": {},
+      "entrepriseAdaptee": false,
+      "employeurHandiEngage": false
+    },
+    {
       "id": "9426369",
       "intitule": "Conducteur d'usine d'Eau potable (H/F/D)",
       "description": "Vous êtes sensible aux enjeux environnementaux et souhaitez contribuer à la préservation de la ressource en eau ? Vous recherchez une entreprise à taille humaine, engagée dans des missions de service public et portée par des valeurs fortes de proximité, de transparence, de qualité et d'ancrage territorial ?\nNotre client spécialisé dans la gestion et le traitement de l'eau recherche dans le cadre de son développement un(e) Conducteur d'Usine d'eau potable :\nVotre mission :\nRattaché(e) au Responsable d'Usine et sein d'une équipe de 3 personnes, vous participez à la production d'eau potable en quantité et en qualité dans le respect des réglementations en vigueur. Vous assurez la conduite des unités de production d'eau potable et la gestion des ressources, dans le cadre des objectifs définis.\nPrincipales activités :\nRéaliser les opérations de pilotage des unités de production d'eau potable et de surpression (prélèvements, analyses, réglages, etc.).\nGérer les ressources : suivi de la qualité des eaux brutes et choix des ressources à utiliser.\nGérer les ventes en eau, les secours en eau et les niveaux de réservoir.\nMaîtriser la qualité de l'eau produite (conduite des procédés physico-chimiques, métrologie, etc.).\nRéaliser les campagnes de relevés des niveaux de nappes, et participer aux réunions d'analyse hydrogéologique des données.\nConsulter les données des outils de pilotage (Supervision, bilans, etc.) et alerter en cas d'écarts.\nGérer les alarmes et défauts.\nSuivre les lavages des réservoirs et des ouvrages du process, assurer les opérations préparatoires et contrôler les opérations sous-traitées.\nRéaliser des opérations de maintenance et d'entretien des installations : maintenance préventive et curative des installations (électriques, pneumatiques, hydrauliques, mécaniques, télégestion) :\nDiagnostic de pannes\nRéalisation de travaux de dépannage\nGraissage, vidange\nIntervention mécanique\nRéaliser les opérations de maintenance prévues dans le cadre du programme annuel de renouvellement du matériel.\nParticiper à la gestion de l'approvisionnement des réactifs chimiques (soude, acide, javel).\nParticiper à la maîtrise des coûts d'exploitation (bilans techniques, tableaux de bord), et au suivi et mise à jour des documents qualité.\nAssurer les astreintes sur les installations de production en roulement avec les salariés de l'équipe.\nLes avantages :\n36 jours de congés payés\n20 jours de RTT\nHoraires de journée : 8h-12h/13hh\nPrime d'astreinte\nTitre restaurant (dont 7.32 de participation de l'entreprise)\nMutuelle et prévoyance\nIntéressement et participation\nAvantages CSE (chèques vacances, sport, culture)\nStatut : Technicien\nConditions de travail et avantages :\n27 à 36K avec voiture de service\nTitres restaurants à 12,20€ dont 7,32€ de participation employeur\nMutuelle & Prévoyance\nIntéressement & participation\nAvantages CSE (chèques vacances, sport, culture, ...)\nStatut : Technicien\nHoraires de travail : 08hh00 / 13hh00\n36 jours de congés payés ( pour une année pleine ) + 20 jours de repos\nPoste soumis à l'astreinte (prime astreinte)\nRejoignez une entreprise engagée\nEn intégrant cette entreprise, vous participerez au développement et à la modernisation d'infrastructures essentielles au service des citoyens et à la préservation de l'environnement. Vous évoluerez dans un environnement technique stimulant, au sein d'une structure à taille humaine qui valorise l'expertise, l'initiative et l'engagement de chacun.\nSAMSIC, société socialement responsable, s'engage au quotidien pour l'emploi des personnes en situation de handicap.",
@@ -9189,45 +9278,6 @@
           {
             "nom": "DIRECTEMPLOI",
             "url": "https://www.directemploi.com/candidatOffre/57239253?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi",
-            "logo": "https://www.francetravail.fr/logos/img/partenaires/directemploi80.png"
-          }
-        ]
-      },
-      "contexteTravail": {},
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "8618367",
-      "intitule": "Technicien usine Eau Potable (H/F)",
-      "description": "Au sein du territoire Essonne et pour son service local Eau Potable Seine Essonne, le technicien usine est placé sous l'autorité du responsable d'équipe et aura pour mission :\nprocéder à l'exploitation courante des forages, des réservoirs et des installations d'une usine de production d'eau potable (chloration, déferrisation, traitement du baryum) ;\nprocéder à l'entretien courant des matériels et équipements d'une usine de production d'eau potable ;\ndétecter les anomalies de fonctionnement sur les installations d'une usine de production d'eau potable, les signaler et proposer des actions correctives ;\nprocéder aux réglages des installations d'une usine de production d'eau potable ;\nmanœuvrer les équipements des installations d'une usine de production d'eau potable ;\nprélever des échantillons sur les installations d'eau ;\nréaliser sur site des tests simples de qualité d'eau potable ;\nparticiper aux visites périodiques des ouvrages ;\nassurer la surveillance des chantiers de travaux neufs et de renouvellements ;\nassurer la mise en sécurité des installations avant et pendant les chantiers (consignations, manoeuvres, .) ;\nassurer le suivi des procédures qualité et la vérification de leur mise en application sur le terrain ;\nassurer la traçabilité et l'enregistrement des actions menées ;\nréaliser la maintenance de 1er niveau sur les usines (forages, réservoirs, station de pompage, déferrisation) et en coordination le suivi des travaux réalisés par le Service Maintenance.\nassurer l'astreinte",
-      "dateCreation": "2026-11-06T13:44:44.003Z",
-      "dateActualisation": "2026-11-26T14:31:20.458Z",
-      "lieuTravail": {
-        "libelle": "91 - Étampes",
-        "codePostal": "91150",
-        "commune": "91223"
-      },
-      "romeCode": "K2316",
-      "romeLibelle": "Responsable d'usine de production d'eau potable",
-      "appellationlibelle": "Responsable d'usine de production d'eau potable",
-      "entreprise": {},
-      "typeContrat": "CDI",
-      "typeContratLibelle": "CDI",
-      "natureContrat": "Contrat travail",
-      "experienceExige": "D",
-      "experienceLibelle": "Débutant accepté",
-      "salaire": {},
-      "alternance": false,
-      "contact": {},
-      "nombrePostes": 1,
-      "origineOffre": {
-        "origine": "2",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/8618367",
-        "partenaires": [
-          {
-            "nom": "DIRECTEMPLOI",
-            "url": "https://www.directemploi.com/candidatOffre/56393186?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi",
             "logo": "https://www.francetravail.fr/logos/img/partenaires/directemploi80.png"
           }
         ]
@@ -12221,7 +12271,7 @@
       "intitule": "Directeur Maintenance H/F",
       "description": "Nous recherchons un Directeur Maintenance (H/F) pour piloter l'ensemble des activités techniques des établissements de notre partenaire.\n\nEn lien direct avec la direction, vous bénéficierez d'une réelle autonomie pour organiser vos services, manager vos équipes (3 responsables de services) et proposer des solutions innovantes afin d'améliorer la performance de l'établissement.\n\nVos missions :\n\nPiloter la maintenance et les infrastructures :\n- Définir et organiser les opérations de maintenance préventive et curative des bâtiments, équipements, réseaux,  installations et espaces verts.\n- Superviser les interventions techniques et assurer la gestion des urgences.\n- Organiser les opérations d'hivernage et de déshivernage des infrastructures.\n- Garantir la conformité réglementaire, la sécurité et le bon fonctionnement des équipements.\n\nManager et fédérer les équipes:\n- Encadrer, coordonner et accompagner les équipes techniques et espaces verts.\n- Gérer les recrutements, la formation, la planification et le développement des compétences.\n- Veiller au respect des procédures, des règles de sécurité et au port des équipements de protection individuelle.\n- Favoriser la cohésion, l'autonomie et la montée en compétences des collaborateurs.\n\nValoriser les espaces et accompagner le développement:\n- Superviser l'entretien et l'embellissement des parcs, jardins et espaces extérieurs.\n- Participer aux projets d'aménagement, de rénovation et de modernisation des infrastructures.\n- Être force de proposition pour améliorer la qualité des équipements, le cadre de séjour et la satisfaction client.\n\nPiloter les budgets et optimiser la performance\n- Élaborer et suivre les budgets de fonctionnement, de maintenance et d'investissement.\n- Optimiser les coûts, les ressources matérielles et énergétiques.\n- Gérer les relations avec les prestataires et fournisseurs, les stocks, les commandes et le parc de véhicules.\n Vous justifiez d'une expérience significative dans une fonction similaire, idéalement dans l'hôtellerie de plein air, l'hôtellerie, les villages vacances ou un environnement multisite.\n\nVous disposez d'une solide expertise technique et d'une expérience confirmée en management d'équipes. Votre leadership, votre autonomie et votre sens de l'organisation vous permettent de conjuguer vision stratégique et efficacité opérationnelle.\nVous êtes reconnu(e) pour votre réactivité, votre capacité à gérer les priorités, votre aptitude à piloter des projets et des budgets, ainsi que votre sens du service et de la satisfaction client.\n\nCe qui vous est proposé :\n- Un poste à responsabilités, avec une réelle autonomie dans l'organisation et la gestion de vos activités.\n- Des projets concrets et stimulants, au coeur du développement et de l'amélioration des établissements.\n- Un environnement de travail privilégié, dans un cadre touristique où la qualité des espaces et des équipements est essentielle.\n- Une fonction polyvalente et valorisante, alliant management, expertise technique, gestion budgétaire et conduite de projets.\n- Une rémunération attractive, définie selon votre expérience et accompagnée des avantages proposés par l'établissement.\n\nLe poste nécessite une disponibilité adaptée à la saisonnalité de l'activité, notamment certains week-ends et jours fériés, ainsi que le logement sur site en pleine saison.\n\nEnvie de relever le défi ?\nVous souhaitez vous investir dans un établissement en développement dans un cadre ensoleillé, familial et doté de valeurs, exercer des responsabilités variées et contribuer directement à la qualité de l'expérience client ?\n\nNous recherchons un véritable leader de terrain, capable de fédérer ses équipes, de porter des projets ambitieux et de faire de la performance technique un atout majeur pour l'établissement.",
       "dateCreation": "2026-11-26T14:18:45.341Z",
-      "dateActualisation": "2026-11-27T10:06:30.973Z",
+      "dateActualisation": "2026-12-12T21:46:25.115Z",
       "lieuTravail": {
         "libelle": "34 - Agde",
         "latitude": 43.283903,
@@ -12293,7 +12343,7 @@
         "origine": "1",
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216XMQY"
       },
-      "offresManqueCandidats": false,
+      "offresManqueCandidats": true,
       "contexteTravail": {
         "horaires": [
           "37H/semaine\nTravail en horaires décalés"
@@ -13536,48 +13586,6 @@
           "Déplacements professionnels"
         ]
       },
-      "entrepriseAdaptee": false,
-      "employeurHandiEngage": false
-    },
-    {
-      "id": "9655552",
-      "intitule": "CFO / COO de transition - Freelance (H/F)",
-      "description": "Taux journalier (TJM): 700\n\nL'entreprise\nNotre client est un éditeur SaaS BtoB, spécialiste de la modération de contenus en ligne par intelligence artificielle. Il compte une soixantaine de clients de premier plan et une équipe d'une trentaine de collaborateurs.\n\nLe contexte\nDans le cadre d'un remplacement (congé maternité), nous recherchons un(e) CFO/COO de transition, rattaché(e) directement au CEO. Vous aurez un double rôle : piloter les opérations et l'organisation interne, et superviser les fonctions finance, RH et juridique.\n\nVos missions\n\nVolet opérations (COO)\n\n * \n\n   Coordonner les projets transverses et les mener à terme\n\n * \n\n   Organiser le CODIR et en définir l'ordre du jour\n\n * \n\n   Animer les rituels d'entreprise hebdomadaires\n\n * \n\n   Animer la réunion pipeline hebdomadaire avec les équipes sales et Customer Success\n\n * \n\n   Faire un point régulier avec le CEO et le CTO\n\n * \n\n   Piloter le projet de formation à l'IA de l'ensemble des collaborateurs\n\nVolet finance, RH et juridique (CFO)\n\n * \n\n   Encadrer la Finance Lead et superviser les reportings financiers\n\n * \n\n   Envoyer les reportings mensuels et trimestriels aux investisseurs et aux banques\n\n * \n\n   Encadrer la Head of HR et suivre ses sujets\n\n * \n\n   Assurer l'appui juridique, en lien avec l'avocate de l'entreprise\n\n   Démarrage : fin janvier / début février 2027\n\n   Modalités :\n\n * \n\n   Durée : jusqu'à fin septembre 2027 (environ 8 mois)\n\n * \n\n   Rythme : 3 jours par semaine (demi-journées possibles)\n\n * \n\n   Expérience confirmée de CFO, DAF, COO ou secrétaire général, idéalement en start-up ou scale-up tech\n\n * \n\n   Expérience du management de transition ou des missions à temps partagé\n\n * \n\n   Pratique du reporting aux investisseurs et aux banques\n\n * \n\n   Capacité à piloter à la fois des sujets opérationnels, financiers et humains\n\n * \n\n   Leadership, sens de l'organisation et goût pour l'animation d'équipes\n\n * \n\n   Une connaissance de Pennylane, de l'univers SaaS ou des usages de l'IA générative est un plus",
-      "dateCreation": "2026-12-10T09:04:56.081Z",
-      "dateActualisation": "2026-12-10T09:04:56.081Z",
-      "lieuTravail": {
-        "libelle": "75 - Paris",
-        "commune": "75056"
-      },
-      "romeCode": "E1124",
-      "romeLibelle": "Social media manager - Responsable des médias sociaux",
-      "appellationlibelle": "Chef / Cheffe de projet social media optimization (SMO)",
-      "entreprise": {
-        "nom": "Collective.work"
-      },
-      "typeContrat": "LIB",
-      "typeContratLibelle": "Profession libérale",
-      "natureContrat": "Emploi non salarié",
-      "experienceExige": "D",
-      "experienceLibelle": "Débutant accepté",
-      "salaire": {
-        "commentaire": "700 € par jour"
-      },
-      "alternance": false,
-      "contact": {},
-      "nombrePostes": 1,
-      "origineOffre": {
-        "origine": "2",
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9655552",
-        "partenaires": [
-          {
-            "nom": "XTRAMILE",
-            "url": "https://api-v2-multidiff.xtramile.io/collect/43518c6e92f6b8d0ce82e4baf338de06",
-            "logo": "https://www.francetravail.fr/logos/img/partenaires/xtramile80.png"
-          }
-        ]
-      },
-      "contexteTravail": {},
       "entrepriseAdaptee": false,
       "employeurHandiEngage": false
     },
